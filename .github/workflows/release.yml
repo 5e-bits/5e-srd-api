@@ -52,6 +52,7 @@ jobs:
     if: needs.route.outputs.deploy-type == 'database'
     permissions:
       contents: read
+      actions: read
       packages: write
     uses: ./.github/workflows/database-release.yml
     with:
