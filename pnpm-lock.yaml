@@ -224,8 +224,8 @@ importers:
         specifier: ^10.6.0
         version: 10.6.0
       '@redocly/cli':
-        specifier: ^2.84.0
-        version: 2.84.0
+        specifier: ^2.87.0
+        version: 2.87.0
       '@types/cors':
         specifier: ^2.8.19
         version: 2.8.19
@@ -2504,8 +2504,8 @@ packages:
     peerDependencies:
       '@redis/client': ^6.4.0
 
-  '@redocly/cli@2.84.0':
-    resolution: {integrity: sha512-0RmjaLv9QrydTLMEKXvQTasLy4uFQRbrAIwjgRhOB1uiI3O3H7AbEmSIyvHh3r7ARx/bm9+uD154jmh+HfBG0Q==}
+  '@redocly/cli@2.87.0':
+    resolution: {integrity: sha512-A9JrwT846WC6ONTtkvxzxE1TXJjMqZQrDRcSTA9VOq9IZyt7oi/W5R+fgLc/aD7MdaQAe8V4s6ogBslAxtiSyQ==}
     engines: {node: '>=22.12.0 || >=20.19.0 <21.0.0', npm: '>=10'}
     hasBin: true
 
@@ -12154,7 +12154,7 @@ snapshots:
     dependencies:
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
 
-  '@redocly/cli@2.84.0': {}
+  '@redocly/cli@2.87.0': {}
 
   '@reduxjs/toolkit@2.15.0(@types/react@19.3.3)(react-redux@9.3.1(@types/react@19.3.3)(react@19.3.1)(redux@4.2.1))(react@19.3.1)':
     dependencies:
