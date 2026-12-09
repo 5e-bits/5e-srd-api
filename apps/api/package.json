@@ -45,7 +45,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@faker-js/faker": "^10.6.0",
-    "@redocly/cli": "^2.84.0",
+    "@redocly/cli": "^2.87.0",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/graphql-depth-limit": "^1.1.6",
@@ -64,7 +64,7 @@
     "openapi-to-postmanv2": "^6.4.6",
     "prettier": "^3.10.1",
     "supertest": "^7.3.2",
-    "tsc-alias": "^1.9.11",
+    "tsc-alias": "^1.9.12",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",
     "vitest": "^5.1.2"
