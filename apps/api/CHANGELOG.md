@@ -5,6 +5,14 @@
 
 * **api:** set up Sentry releases ([#1337](https://github.com/5e-bits/5e-srd-api/issues/1337)) ([0d07384](https://github.com/5e-bits/5e-srd-api/commit/0d073848f9378bc711c412e87184377ab864c141))
 
+## [7.3.10](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.9...5e-srd-api-v7.3.10) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump @apollo/server from 5.5.2 to 5.5.4 ([#1538](https://github.com/5e-bits/5e-srd-api/issues/1538)) ([16e187a](https://github.com/5e-bits/5e-srd-api/commit/16e187aafa3d0a83f5dcfe5a0c3debd38d906709))
+* **deps:** bump @sentry/node from 11.19.0 to 11.23.0 in the sentry group ([#1535](https://github.com/5e-bits/5e-srd-api/issues/1535)) ([38c6329](https://github.com/5e-bits/5e-srd-api/commit/38c63291f6be3c3c51f08938d677e0ada5238f23))
+
 ## [7.3.9](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.8...5e-srd-api-v7.3.9) (2026-11-28)
 
 
