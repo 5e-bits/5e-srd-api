@@ -409,8 +409,8 @@ importers:
         specifier: ^5.5.7
         version: 5.5.7(eslint-config-prettier@10.1.9(eslint@10.15.0(jiti@1.21.7)(supports-color@8.1.1)))(eslint@10.15.0(jiti@1.21.7)(supports-color@8.1.1))(prettier@3.10.1)
       glob:
-        specifier: ^15.0.0
-        version: 15.0.0
+        specifier: ^15.0.1
+        version: 15.0.1
       globals:
         specifier: ^17.15.0
         version: 17.15.0
@@ -5267,8 +5267,8 @@ packages:
     resolution: {integrity: sha512-OwXjVP2svY5EyLY75Vek96C8qK43gqrt4xsZ+qSILdnaEiJPXkd62mcfUSNx/TQErQRdu5uM5kF67sfONragKw==}
     engines: {node: 18 || 20 || >=22}
 
-  glob@15.0.0:
-    resolution: {integrity: sha512-tiRK5MxAsWTadBLU7T3r2hanLM785BdqH9cfQ9wSTQNU+yULR5gTNiHjB1jpp88qIbX1U+rdrCUXhNv9A2G91g==}
+  glob@15.0.1:
+    resolution: {integrity: sha512-mQfY9fTZDtdq7E4kkuYRAeJgOQiT3/DbPB1fXy1+xCYngvQE8O4W6wB2QY6oEY3fZjfu/4gjx63l8JUjnBfBfw==}
     engines: {node: 20 || >=22}
 
   glob@7.2.3:
@@ -15300,7 +15300,7 @@ snapshots:
       minipass: 7.1.3
       path-scurry: 3.0.0
 
-  glob@15.0.0:
+  glob@15.0.1:
     dependencies:
       minimatch: 11.0.9
       path-scurry: 4.1.0
