@@ -281,8 +281,8 @@ importers:
         specifier: ^7.3.2
         version: 7.3.2(supports-color@5.5.0)
       tsc-alias:
-        specifier: ^1.9.11
-        version: 1.9.11
+        specifier: ^1.9.12
+        version: 1.9.12
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -8388,8 +8388,8 @@ packages:
       '@swc/wasm':
         optional: true
 
-  tsc-alias@1.9.11:
-    resolution: {integrity: sha512-UeNl29LWBH/Hi2eRY8vL3rreMvIlZnrbX2Gmyf8ybmYkwkX1OGlM50/YOvE09JGIA3heIokAJrzSG8KEghy/gA==}
+  tsc-alias@1.9.12:
+    resolution: {integrity: sha512-HjJkH/nESV8uTmxuuqJ69/qddm1ZEP5ODDw3VWjkfcd/SIgBzLRHZDOjYdMn0PhXNpDOF6Z1oOEkFdkTLDZ3sA==}
     engines: {node: '>=16.20.2'}
     hasBin: true
 
@@ -19000,7 +19000,7 @@ snapshots:
       v8-compile-cache-lib: 3.0.1
       yn: 3.1.1
 
-  tsc-alias@1.9.11:
+  tsc-alias@1.9.12:
     dependencies:
       chokidar: 3.6.0
       commander: 9.5.0
