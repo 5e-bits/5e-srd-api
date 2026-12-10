@@ -30,7 +30,7 @@
     "@types/deep-diff": "^1.0.5",
     "@types/mongodb": "^4.0.7",
     "@types/node": "^26.6.11",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/eslint-plugin": "^1.6.28",
     "deep-diff": "^1.0.2",
