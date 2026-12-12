@@ -178,8 +178,8 @@ importers:
         specifier: ^11.25.0
         version: 11.25.0(webpack@5.113.0(clean-css@5.3.3)(cssnano@6.1.2(postcss@8.5.33))(csso@5.0.5)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.33)(svgo@3.3.5))
       '@typegoose/typegoose':
-        specifier: ^13.5.0
-        version: 13.5.0(mongoose@9.13.2)
+        specifier: ^13.6.0
+        version: 13.6.0(mongoose@9.13.2)
       class-validator:
         specifier: ^0.15.1
         version: 0.15.1
@@ -2800,11 +2800,11 @@ packages:
   '@tybys/wasm-util@0.10.5':
     resolution: {integrity: sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA==}
 
-  '@typegoose/typegoose@13.5.0':
-    resolution: {integrity: sha512-RnOq5DK3u/X2JrenVRttxu/UDTH3cruHT+oNuZXHBYjNRe3x7ftGM27vD0R+xFFlBzRYLpEH8NLPmaM4C2cPZQ==}
+  '@typegoose/typegoose@13.6.0':
+    resolution: {integrity: sha512-VcjjVvBKtY+by/PBRc99hGcipsSngjFA7f2rZO3mgZd9bjPLquvf+a1Tzp2I8Z1U7Cy+JgPlxn+Rtk8pMP/rAg==}
     engines: {node: '>=20.19.0'}
     peerDependencies:
-      mongoose: ~9.9.5
+      mongoose: ~9.12.3
 
   '@types/body-parser@2.2.0':
     resolution: {integrity: sha512-2xqOfKcCjEVvPzOqRa3Db4+CzY45+urO0ib+EvtV5G8z2SRhjVsEI8C6fXZjd0gLEszk27Z3UTpSgTI5Nh5QTg==}
@@ -12501,7 +12501,7 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@typegoose/typegoose@13.5.0(mongoose@9.13.2)':
+  '@typegoose/typegoose@13.6.0(mongoose@9.13.2)':
     dependencies:
       lodash: 4.18.1
       loglevel: 1.9.2
