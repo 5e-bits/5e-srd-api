@@ -53,7 +53,7 @@
     "@types/node": "^26.6.11",
     "@types/supertest": "^7.2.1",
     "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-import-resolver-typescript": "^4.4.6",
     "eslint-plugin-import-x": "^4.19.0",
     "fishery": "^2.4.0",
