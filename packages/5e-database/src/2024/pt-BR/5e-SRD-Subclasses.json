@@ -1,0 +1,448 @@
+[
+  {
+    "index": "path-of-the-berserker",
+    "name": "Caminho do Furioso",
+    "class": {
+      "index": "barbarian",
+      "url": "/api/2024/classes/barbarian",
+      "name": "Bárbaro"
+    },
+    "summary": "Canalize a Fúria em Ira Violenta",
+    "description": "Os bárbaros que trilham o Caminho do Furioso direcionam sua Fúria principalmente para a violência. Seu caminho é o da ira desenfreada, e eles se deleitam no caos da batalha enquanto permitem que sua Fúria os domine e fortaleça.",
+    "features": [
+      {
+        "name": "Frenesi",
+        "level": 3,
+        "description": "Se usar Ataque Descuidado enquanto sua Fúria estiver ativa, você causa dano extra no primeiro alvo que acertar no seu turno com um ataque baseado em Força. Para determinar o dano extra, role uma quantidade de d6 igual ao seu bônus de Dano de Fúria e some os resultados. O dano é do mesmo tipo da arma ou Ataque Desarmado usado no ataque."
+      },
+      {
+        "name": "Fúria Inconsciente",
+        "level": 6,
+        "description": "Você tem Imunidade às condições Enfeitiçado e Amedrontado enquanto sua Fúria estiver ativa. Se estiver Enfeitiçado ou Amedrontado quando entrar em Fúria, a condição termina em você."
+      },
+      {
+        "name": "Retaliação",
+        "level": 10,
+        "description": "Quando sofrer dano de uma criatura que esteja a até 1,5 metro de você, você pode usar uma Reação para fazer um ataque corpo a corpo contra essa criatura, usando uma arma ou um Ataque Desarmado."
+      },
+      {
+        "name": "Presença Intimidante",
+        "level": 14,
+        "description": "Com uma Ação Bônus, você pode incutir terror nos outros com sua presença ameaçadora e seu poder primitivo.\nAo fazer isso, cada criatura à sua escolha em uma Emanação de 9 metros originada em você deve realizar um teste de resistência de Sabedoria (CD 8 mais seu modificador de Força e seu Bônus de Proficiência). Se falhar, a criatura fica Amedrontada por 1 minuto. No final de cada turno da criatura Amedrontada, ela repete o teste de resistência, encerrando o efeito sobre si com um sucesso.\n  Após usar esta característica, você não pode usá-la novamente até terminar um Descanso Longo, a menos que gaste um uso da sua Fúria (nenhuma ação necessária) para restaurar o uso."
+      }
+    ]
+  },
+  {
+    "index": "college-of-lore",
+    "name": "Colégio do Conhecimento",
+    "class": {
+      "index": "bard",
+      "url": "/api/2024/classes/bard",
+      "name": "Bardo"
+    },
+    "summary": "Sonde as Profundezas do Conhecimento Mágico",
+    "description": "Os bardos do Colégio do Conhecimento coletam magias e segredos de fontes diversas, como tomos eruditos, ritos místicos e contos camponeses. Os membros do colégio se reúnem em bibliotecas e universidades para compartilhar seu conhecimento uns com os outros. Eles também se encontram em festivais ou assuntos de Estado, onde podem expor a corrupção, desvendar mentiras e zombar de figuras de autoridade cheias de si.",
+    "features": [
+      {
+        "name": "Proficiências Adicionais",
+        "level": 3,
+        "description": "Você ganha proficiência em três perícias à sua escolha."
+      },
+      {
+        "name": "Palavras de Interrupção",
+        "level": 3,
+        "description": "Você aprende a usar sua sagacidade para distrair, confundir e de outras formas minar de maneira sobrenatural a confiança e a competência dos outros. Quando uma criatura que você possa ver a até 18 metros de você fizer uma jogada de dano ou for bem-sucedida em um teste de habilidade ou jogada de ataque, você pode usar uma Reação para gastar um uso da sua Inspiração de Bardo; role seu dado de Inspiração de Bardo e subtraia o número obtido da jogada da criatura, reduzindo o dano ou potencialmente transformando o sucesso em uma falha."
+      },
+      {
+        "name": "Descobertas Mágicas",
+        "level": 6,
+        "description": "Você aprende duas magias à sua escolha. Essas magias podem vir da lista de magias de Clérigo, Druida ou Mago, ou qualquer combinação delas (veja a seção de cada classe para sua lista de magias). Uma magia que você escolher deve ser um truque ou uma magia para a qual você tenha espaços de magia, como mostrado na tabela Características de Bardo.\n  Você sempre tem as magias escolhidas preparadas e, sempre que ganhar um nível de Bardo, pode substituir uma delas por outra magia que atenda a esses requisitos."
+      },
+      {
+        "name": "Perícia Inigualável",
+        "level": 14,
+        "description": "Quando fizer um teste de habilidade ou jogada de ataque e falhar, você pode gastar um uso de Inspiração de Bardo; role o dado de Inspiração de Bardo e adicione o número obtido ao d20, potencialmente transformando uma falha em um sucesso. Em caso de falha, a Inspiração de Bardo não é gasta."
+      }
+    ]
+  },
+  {
+    "index": "life-domain",
+    "name": "Domínio da Vida",
+    "class": {
+      "index": "cleric",
+      "url": "/api/2024/classes/cleric",
+      "name": "Clérigo"
+    },
+    "summary": "Alivie as Dores do Mundo",
+    "description": "O Domínio da Vida se concentra na energia positiva que ajuda a sustentar toda a vida no multiverso. Os Clérigos que acessam este domínio são mestres da cura, usando essa força vital para curar muitos males.\n  A própria existência depende da energia positiva associada a este domínio, então um Clérigo de quase qualquer tradição religiosa pode escolhê-lo. Este domínio é particularmente associado a divindades da agricultura, deuses da cura ou da resistência e deuses do lar e da comunidade. Ordens religiosas de cura também buscam a magia deste domínio.",
+    "features": [
+      {
+        "name": "Discípulo da Vida",
+        "level": 3,
+        "description": "Quando uma magia que você conjura com um espaço de magia restaura Pontos de Vida de uma criatura, ela recupera Pontos de Vida adicionais no turno em que você conjurou a magia. Os Pontos de Vida adicionais são iguais a 2 mais o nível do espaço de magia."
+      },
+      {
+        "name": "Magias do Domínio da Vida",
+        "level": 3,
+        "description": "Sua conexão com este domínio divino garante que você sempre tenha certas magias prontas. Ao atingir um nível de Clérigo especificado na tabela de Magias do Domínio da Vida, você passa a ter sempre preparadas as magias listadas.\nMagias do Domínio da Vida\nNível de Clérigo\nMagias Preparadas\n3 Ajuda, Bênção, Curar Ferimentos,\nRestauração Menor\n5 Palavra Curativa em Massa, Revivificar\n7 Aura de Vida, Proteção contra a Morte\n9 Restauração Maior, Curar Ferimentos em Massa"
+      },
+      {
+        "name": "Preservar a Vida",
+        "level": 3,
+        "description": "Com uma ação Magia, você apresenta seu Símbolo Sagrado e gasta um uso de Canalizar Divindade para evocar uma energia curativa capaz de restaurar uma quantidade de Pontos de Vida igual a cinco vezes seu nível de Clérigo. Escolha criaturas Ensanguentadas a até 9 metros de você (o que pode incluir você) e divida esses Pontos de Vida entre elas. Esta característica não pode restaurar uma criatura a mais da metade do seu máximo de Pontos de Vida."
+      },
+      {
+        "name": "Curandeiro Abençoado",
+        "level": 6,
+        "description": "As magias de cura que você conjura em outros também curam você. Imediatamente após conjurar, com um espaço de magia, uma magia que restaura Pontos de Vida de uma ou mais criaturas além de você, você recupera Pontos de Vida iguais a 2 mais o nível do espaço de magia."
+      },
+      {
+        "name": "Cura Suprema",
+        "level": 17,
+        "description": "Quando você normalmente rolaria um ou mais dados para restaurar Pontos de Vida de uma criatura com uma magia ou com Canalizar Divindade, não role esses dados para a cura; em vez disso, use o maior número possível em cada dado. Por exemplo, em vez de restaurar 2d6 Pontos de Vida de uma criatura com uma magia, você restaura 12."
+      }
+    ]
+  },
+  {
+    "index": "circle-of-the-land",
+    "name": "Círculo da Terra",
+    "class": {
+      "index": "druid",
+      "url": "/api/2024/classes/druid",
+      "name": "Druida"
+    },
+    "summary": "Celebre a Conexão com o Mundo Natural",
+    "description": "O Círculo da Terra é composto por místicos e sábios que protegem saberes e ritos antigos. Esses Druidas se reúnem em círculos sagrados de árvores ou monólitos para sussurrar segredos primitivos em Druídico. Os membros mais sábios do círculo presidem como os sumos sacerdotes de suas comunidades.",
+    "features": [
+      {
+        "name": "Magias do Círculo da Terra",
+        "level": 3,
+        "description": "Sempre que terminar um Descanso Longo, escolha um tipo de terreno: árido, polar, temperado ou tropical. Consulte a tabela abaixo que corresponde ao tipo escolhido; você tem preparadas as magias listadas para o seu nível de Druida e inferiores.\nTerra Árida\nNível de Druida Magias de Círculo\n3 Nublar, Mãos Flamejantes, Raio de Fogo\n5 Bola de Fogo\n7 Malogro\n9 Muralha de Pedra\nTerra Polar\nNível de Druida Magias de Círculo\n3 Névoa Obscurecente, Imobilizar Pessoa, Raio de Gelo\n5 Nevasca\n7 Tempestade de Gelo\n9 Cone de Frio\nTerra Temperada\nNível de Druida Magias de Círculo\n3 Passo Nebuloso, Toque Chocante, Sono\n5 Relâmpago\n7 Movimentação Livre\n9 Caminhar em Árvores\nTerra Tropical\nNível de Druida Magias de Círculo\n3 Espirro Ácido, Raio Nauseante, Teia\n5 Névoa Fétida\n7 Metamorfose\n9 Praga de Insetos"
+      },
+      {
+        "name": "Auxílio da Terra",
+        "level": 3,
+        "description": "Com uma ação Magia, você pode gastar um uso da sua Forma Selvagem e escolher um ponto a até 18 metros de você. Flores que concedem vitalidade e espinhos que drenam a vida aparecem por um momento em uma Esfera com 3 metros de raio centrada nesse ponto. Cada criatura à sua escolha na Esfera deve fazer um teste de resistência de Constituição contra a sua CD de resistência de magia, sofrendo 2d6 de dano necrótico em uma falha ou metade desse dano em um sucesso. Uma criatura à sua escolha nessa área recupera 2d6 Pontos de Vida.\n  O dano e a cura aumentam em 1d6 quando você atingir os níveis 10 (3d6) e 14 (4d6) de Druida."
+      },
+      {
+        "name": "Recuperação Natural",
+        "level": 6,
+        "description": "Você pode conjurar uma das magias de nível 1 ou superior que tenha preparada da sua característica Magias de Círculo sem gastar um espaço de magia, e deve terminar um Descanso Longo antes de fazer isso novamente.\n  Além disso, quando terminar um Descanso Curto, você pode escolher espaços de magia gastos para recuperar. Os espaços de magia podem ter um nível combinado igual ou menor que a metade do seu nível de Druida (arredondado para cima), e nenhum deles pode ser de nível 6 ou superior. Por exemplo, se você for um Druida de nível 6, pode recuperar até três níveis em espaços de magia. Você pode recuperar um espaço de magia de nível 3, um espaço de magia de nível 2 e um de nível 1, ou três espaços de magia de nível 1. Após recuperar espaços de magia com esta característica, você não pode fazer isso novamente até terminar um Descanso Longo."
+      },
+      {
+        "name": "Proteção da Natureza",
+        "level": 10,
+        "description": "Você é imune à condição Envenenado e tem Resistência a um tipo de dano associado à sua escolha atual de terreno na característica Magias de Círculo, conforme mostrado na tabela Proteção da Natureza.\nProteção da Natureza\nTipo de Terreno Resistência\nÁrido Fogo\nPolar Frio\nTipo de Terreno Resistência\nTemperado Elétrico\nTropical Veneno"
+      },
+      {
+        "name": "Santuário Natural",
+        "level": 14,
+        "description": "Com uma ação Magia, você pode gastar um uso da sua Forma Selvagem e fazer com que árvores e vinhas espectrais apareçam em um Cubo de 4,5 metros no chão a até 36 metros de você. Elas permanecem ali por 1 minuto ou até você ter a condição Incapacitado ou morrer. Você e seus aliados têm Meia Cobertura enquanto estiverem nessa área, e seus aliados ganham a Resistência atual da sua Proteção da Natureza enquanto estiverem lá.\n  Com uma Ação Bônus, você pode mover o Cubo até 18 metros para um solo a até 36 metros de você."
+      }
+    ]
+  },
+  {
+    "index": "champion",
+    "name": "Campeão",
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "summary": "Busque a Excelência Física em Combate",
+    "description": "Um Campeão se concentra no desenvolvimento da proeza marcial em uma busca implacável pela vitória. Os Campeões combinam treinamento rigoroso com excelência física para desferir golpes devastadores, resistir ao perigo e conquistar a glória. Seja em competições atléticas ou em batalhas sangrentas, os Campeões lutam pela coroa do vencedor.",
+    "features": [
+      {
+        "name": "Crítico Aprimorado",
+        "level": 3,
+        "description": "Suas jogadas de ataque com armas e Ataques Desarmados podem obter um Acerto Crítico com um resultado 19 ou 20 no d20."
+      },
+      {
+        "name": "Atleta Extraordinário",
+        "level": 3,
+        "description": "Graças ao seu porte atlético, você tem Vantagem em jogadas de Iniciativa e testes de Força (Atletismo).\n  Além disso, imediatamente após obter um Acerto Crítico, você pode se mover até metade do seu Deslocamento sem provocar Ataques de Oportunidade."
+      },
+      {
+        "name": "Estilo de Luta Adicional",
+        "level": 7,
+        "description": "Você ganha outro talento de Estilo de Luta à sua escolha."
+      },
+      {
+        "name": "Guerreiro Heroico",
+        "level": 10,
+        "description": "A emoção da batalha impulsiona você rumo à vitória. Durante um combate, você pode conceder a si mesmo Inspiração Heroica sempre que começar seu turno sem ela."
+      },
+      {
+        "name": "Crítico Superior",
+        "level": 15,
+        "description": "Suas jogadas de ataque com armas e Ataques Desarmados agora podem obter um Acerto Crítico com um resultado de 18 a 20 no d20."
+      },
+      {
+        "name": "Sobrevivente",
+        "level": 18,
+        "description": "Você atinge o ápice da resiliência em batalha, recebendo estes benefícios.\n  Desafiar a Morte. Você tem Vantagem em Testes de Resistência contra a Morte. Além disso, quando obtiver de 18 a 20 em um Teste de Resistência contra a Morte, você recebe o benefício de ter obtido um 20.\n  Recuperação Heroica. No começo de cada um dos seus turnos, você recupera Pontos de Vida iguais a 5 mais seu modificador de Constituição se estiver Ensanguentado e tiver pelo menos 1 Ponto de Vida."
+      }
+    ]
+  },
+  {
+    "index": "warrior-of-the-open-hand",
+    "name": "Guerreiro da Mão Aberta",
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "summary": "Domine Técnicas de Combate Desarmado",
+    "description": "Os Combatentes da Mão Aberta são mestres do combate desarmado. Eles aprendem técnicas para empurrar e derrubar os oponentes e manipular a própria energia para se proteger do mal.",
+    "features": [
+      {
+        "name": "Técnica da Mão Aberta",
+        "level": 3,
+        "description": "Sempre que você atingir uma criatura com um ataque concedido pela sua Rajada de Golpes, você pode impor um dos seguintes efeitos ao alvo.\n  Atordoar os Sentidos. O alvo não pode realizar Ataques de Oportunidade até o início do próximo turno dele.\n Empurrar. O alvo deve ser bem-sucedido em um teste de resistência de Força ou será empurrado até 4,5 metros para longe de você.\n  Derrubar. O alvo deve ser bem-sucedido em um teste de resistência de Destreza ou ficará Caído."
+      },
+      {
+        "name": "Integridade Corporal",
+        "level": 6,
+        "description": "Você adquire a capacidade de curar a si mesmo. Com uma Ação Bônus, você pode rolar seu dado de Artes Marciais. Você recupera uma quantidade de Pontos de Vida igual ao número rolado\nmais seu modificador de Sabedoria (mínimo de 1 Ponto de Vida recuperado).\n  Você pode usar esta característica uma quantidade de vezes igual ao seu modificador de Sabedoria (mínimo de uma vez), e recupera todos os usos gastos ao terminar um Descanso Longo."
+      },
+      {
+        "name": "Passo Veloz",
+        "level": 11,
+        "description": "Quando você realizar uma Ação Bônus diferente de Passo do Vento, também pode usar Passo do Vento imediatamente após essa Ação Bônus."
+      },
+      {
+        "name": "Palma Vibrante",
+        "level": 17,
+        "description": "Você adquire a capacidade de criar vibrações letais no corpo de alguém. Ao atingir uma criatura com um Ataque Desarmado, você pode gastar 4 Pontos de Foco para iniciar essas vibrações imperceptíveis, que duram\numa quantidade de dias igual ao seu nível de Monge. As vibrações são inofensivas a menos que você use uma ação para encerrá-las. Como alternativa, ao realizar a ação Ataque no seu turno, você pode abrir mão de um dos ataques para encerrar as vibrações. Para encerrá-las, você e o alvo precisam estar no mesmo plano de existência. Quando você as encerra, o alvo deve realizar um teste de resistência de Constituição, sofrendo 10d12 de dano de energia se falhar ou metade desse dano se for bem-sucedido.\n  Você só pode ter uma criatura sob o efeito desta característica por vez. Você pode encerrar as vibrações de forma inofensiva (nenhuma ação necessária)."
+      }
+    ]
+  },
+  {
+    "index": "oath-of-devotion",
+    "name": "Juramento de Devoção",
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "summary": "Defenda os Ideais de Justiça e Ordem",
+    "description": "O Juramento de Devoção vincula os Paladinos aos ideais de justiça e ordem. Esses Paladinos correspondem ao arquétipo do cavaleiro de armadura reluzente. Eles se impõem os mais altos padrões de conduta, e alguns — para o bem ou para o mal — impõem ao resto do mundo os mesmos padrões.\n  Muitos dos que fazem este juramento são devotos de deuses da lei e do bem e usam os preceitos de seus deuses como\nmedida da devoção pessoal. Outros têm os anjos como ideais e incorporam imagens de asas angelicais em seus elmos ou brasões.\nEsses paladinos compartilham os seguintes preceitos:\n- Que sua palavra seja sua promessa.\n- Proteja os fracos e nunca tema agir.\n- Que seus feitos honrados sirvam de exemplo.",
+    "features": [
+      {
+        "name": "Magias do Juramento de Devoção",
+        "level": 3,
+        "description": "A magia do seu juramento garante que você sempre tenha certas magias prontas; quando alcançar um nível de Paladino especificado na tabela Magias do Juramento de Devoção, você passa a ter sempre preparadas as magias listadas.\n\nMagias do Juramento de Devoção\nNível de Paladino / Magias\n3 / Proteção contra o Bem e Mal, Escudo da Fé\n5 / Ajuda, Zona da Verdade\n9 / Sinal de Esperança, Dissipar Magia\n13 / Movimentação Livre, Guardião da Fé\n17 / Comunhão, Coluna de Chamas"
+      },
+      {
+        "name": "Arma Sagrada",
+        "level": 3,
+        "description": "Quando realizar a ação de Ataque, você pode gastar um uso do seu Canalizar Divindade para imbuir com energia positiva uma arma Corpo a Corpo que esteja segurando. Por 10 minutos ou até usar esta característica novamente, você adiciona seu modificador de Carisma às jogadas de ataque feitas com essa arma (bônus mínimo de +1) e, cada vez que acertar com ela, faz com que cause o tipo de dano normal dela ou dano radiante.\n  A arma também emite luz plena em um raio de 6 metros e penumbra por mais 6 metros.\n  Você pode encerrar este efeito antecipadamente (nenhuma ação é necessária). Este efeito também termina se você não estiver carregando a arma."
+      },
+      {
+        "name": "Aura de Devoção",
+        "level": 7,
+        "description": "Você e seus aliados têm Imunidade à condição Enfeitiçado enquanto estiverem na sua Aura de Proteção. Se um aliado Enfeitiçado entrar na aura, essa condição não tem efeito sobre esse aliado enquanto ele estiver nela."
+      },
+      {
+        "name": "Destruição Protetora",
+        "level": 15,
+        "description": "Sua destruição mágica agora irradia energia protetora. Sempre que você conjurar Destruição Divina, você e seus aliados têm meia cobertura enquanto estiverem na sua Aura de Proteção.\nA aura tem esse benefício até o começo do seu próximo turno."
+      },
+      {
+        "name": "Halo Sagrado",
+        "level": 20,
+        "description": "Como uma Ação Bônus, você pode imbuir sua Aura de Proteção com poder sagrado, concedendo os benefícios abaixo por 10 minutos ou até encerrá-los (nenhuma ação é necessária). Após usar esta característica, você não pode usá-la novamente até terminar um Descanso Longo. Você também pode restaurar seu uso gastando um espaço de magia de nível 5 (nenhuma ação é necessária).\n  Proteção Sagrada. Você tem Vantagem em qualquer teste de resistência que um Corruptor ou um Morto-vivo o obrigue a fazer.\n  Dano Radiante. Sempre que um inimigo começar o turno dele na aura, essa criatura sofre dano radiante igual ao seu modificador de Carisma mais seu Bônus de Proficiência.\n  Luz Solar. A aura é preenchida com luz plena que é luz solar."
+      }
+    ]
+  },
+  {
+    "index": "hunter",
+    "name": "Caçador",
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "summary": "Proteja a Natureza e as Pessoas da Destruição",
+    "description": "Você persegue presas nas terras selvagens e em outros lugares, usando suas habilidades de Caçador para proteger a natureza e as pessoas em toda parte de forças que as destruiriam.",
+    "features": [
+      {
+        "name": "Saber do Caçador",
+        "level": 3,
+        "description": "Você pode recorrer às forças da natureza para revelar certos pontos fortes e fracos da sua presa. Enquanto uma criatura estiver marcada pela sua Marca do Caçador, você sabe se essa criatura tem quaisquer Imunidades, Resistências ou Vulnerabilidades e, se a criatura tiver alguma, você sabe quais são."
+      },
+      {
+        "name": "Presa do Caçador",
+        "level": 3,
+        "description": "Você ganha uma das seguintes opções de característica à sua escolha. Sempre que terminar um Descanso Curto ou Longo, você pode substituir a opção escolhida pela outra.\n  Assassino de Colossos. Sua tenacidade pode desgastar até os inimigos mais resilientes. Quando você atingir uma criatura com uma arma, a arma causa 1d8 de dano extra ao alvo se ele tiver perdido quaisquer Pontos de Vida. Você só pode causar esse dano extra uma vez por turno.\n  Destruidor de Hordas. Uma vez em cada um dos seus turnos, quando realizar um ataque com uma arma, você pode realizar outro ataque com a mesma arma contra uma criatura diferente que esteja a até 1,5 metro do alvo original, que esteja dentro do alcance da arma e que você não tenha atacado neste turno."
+      },
+      {
+        "name": "Táticas Defensivas",
+        "level": 7,
+        "description": "Você ganha uma das seguintes opções de característica à sua escolha. Sempre que terminar um Descanso Curto ou Longo, você pode substituir a opção escolhida pela outra.\n  Escapar da Horda. Ataques de Oportunidade têm Desvantagem contra você.\n  Defesa contra Ataques Múltiplos. Quando uma criatura atingir você com uma jogada de ataque, essa criatura tem Desvantagem em todas as outras jogadas de ataque contra você neste turno."
+      },
+      {
+        "name": "Presa de Caçador Superior",
+        "level": 11,
+        "description": "Uma vez por turno, quando você causar dano a uma criatura marcada pela sua Marca do Caçador, também pode causar o dano extra dessa magia a uma criatura diferente que você possa ver a até 9 metros da primeira criatura."
+      },
+      {
+        "name": "Defesa de Caçador Superior",
+        "level": 15,
+        "description": "Quando sofrer dano, você pode usar uma Reação para conceder a si mesmo Resistência a esse dano e a qualquer outro dano do mesmo tipo até o final do turno atual."
+      }
+    ]
+  },
+  {
+    "index": "thief",
+    "name": "Ladrão",
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "summary": "Cace Tesouros como um Aventureiro Clássico",
+    "description": "Uma mistura de assaltante, caçador de tesouros e explorador, você é a personificação do aventureiro. Além de melhorar sua agilidade e furtividade, você adquire habilidades úteis para explorar ruínas e obter o máximo proveito dos itens mágicos que encontrar nelas.",
+    "features": [
+      {
+        "name": "Mãos Rápidas",
+        "level": 3,
+        "description": "Com uma Ação Bônus, você pode fazer uma das seguintes coisas.\n  Prestidigitação. Realize um teste de Destreza (Prestidigitação) para abrir uma fechadura ou desarmar uma armadilha com Ferramentas de Ladrão ou para bater uma carteira.\n  Usar um Objeto. Realize a ação Utilizar, ou realize a ação Magia para usar um item mágico que exija essa ação."
+      },
+      {
+        "name": "Trabalho no Segundo Andar",
+        "level": 3,
+        "description": "Você treinou para chegar a lugares especialmente difíceis de alcançar, o que lhe concede os seguintes benefícios.\n  Escalador. Você adquire um Deslocamento de Escalada igual ao seu Deslocamento.\n  Saltador. Você pode determinar a distância do seu salto usando sua Destreza em vez da Força."
+      },
+      {
+        "name": "Furtividade Suprema",
+        "level": 9,
+        "description": "Você adquire a seguinte opção de Golpe Ardiloso.\n  Ataque Furtivo (Custo: 1d6). Se você tiver a condição Invisível da ação Esconder, este ataque não encerra essa condição em você se terminar o turno atrás de Cobertura de Três Quartos ou Cobertura Total."
+      },
+      {
+        "name": "Usar Instrumento Mágico",
+        "level": 13,
+        "description": "Você aprendeu a aproveitar ao máximo os itens mágicos, o que lhe concede os seguintes benefícios.\n  Sintonia. Você pode estar sintonizado com até quatro itens mágicos ao mesmo tempo.\n  Cargas. Sempre que usar uma propriedade de item mágico que gaste cargas, role 1d6. Com um resultado 6, você usa a propriedade sem gastar as cargas.\n  Pergaminhos. Você pode usar qualquer Pergaminho de Magia, usando Inteligência como sua habilidade de conjuração para a magia. Se a magia for um truque ou de 1º nível, você pode conjurá-la sem risco de falha. Se o pergaminho contiver uma magia de nível superior, primeiro você deve ser bem-sucedido em um teste de Inteligência (Arcanismo) (CD 10 mais o nível da magia). Em um sucesso, você conjura a magia do pergaminho. Em uma falha, o pergaminho se desintegra."
+      },
+      {
+        "name": "Reflexos de Ladrão",
+        "level": 17,
+        "description": "Você é perito em armar emboscadas e escapar rapidamente do perigo. Você pode realizar dois turnos durante a primeira rodada de qualquer combate. Você realiza seu primeiro turno na sua Iniciativa normal e seu segundo turno na sua Iniciativa menos 10."
+      }
+    ]
+  },
+  {
+    "index": "draconic-sorcery",
+    "name": "Feitiçaria Dracônica",
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "summary": "Exale a Magia dos Dragões",
+    "description": "Sua magia inata vem do dom de um dragão. Talvez um dragão ancião à beira da morte tenha legado parte de seu poder mágico a você ou a um ancestral seu. Você pode ter absorvido magia de um local impregnado com o poder dos dragões. Ou talvez tenha manuseado um tesouro retirado do covil de um dragão e imbuído de poder dracônico. Ou você pode ter um dragão como ancestral.",
+    "features": [
+      {
+        "name": "Resiliência Dracônica",
+        "level": 3,
+        "description": "A magia em seu corpo manifesta traços físicos do seu dom dracônico. Seu máximo de Pontos de Vida aumenta em 3 e aumenta em 1 sempre que você ganha outro nível de Feiticeiro.\n  Partes do seu corpo também são cobertas por escamas semelhantes às de um dragão. Enquanto não estiver usando armadura, sua Classe de Armadura base é igual a 10 mais seus modificadores de Destreza e Carisma."
+      },
+      {
+        "name": "Magias Dracônicas",
+        "level": 3,
+        "description": "Ao atingir um nível de Feiticeiro especificado na tabela de Magias Dracônicas, você passa a ter sempre preparadas as magias listadas.\nMagias Dracônicas\nNível de\nFeiticeiro Magias\n3 Alterar-se, Orbe Cromática, Comando,\nSopro de Dragão\n5 Medo, Voo\n7 Olho Arcano, Enfeitiçar Monstro\n9 Conhecimento Lendário, Convocar Dragão"
+      },
+      {
+        "name": "Afinidade Elemental",
+        "level": 6,
+        "description": "Sua magia dracônica tem afinidade com um tipo de dano associado aos dragões. Escolha um destes tipos: Ácido, Frio, Fogo, Elétrico ou Veneno.\n  Você tem Resistência a esse tipo de dano e, quando conjurar uma magia que cause dano desse tipo, pode adicionar seu modificador de Carisma a uma jogada de dano dessa magia."
+      },
+      {
+        "name": "Asas de Dragão",
+        "level": 14,
+        "description": "Com uma Ação Bônus, você pode fazer asas dracônicas surgirem em suas costas. As asas duram 1 hora ou até você dispensá-las (nenhuma ação necessária). Durante esse tempo, você tem um Deslocamento de Voo de 18 metros.\n  Após usar esta característica, você não pode usá-la novamente até terminar um Descanso Longo, a menos que gaste 3 Pontos de Feitiçaria (nenhuma ação necessária) para restaurar o uso."
+      },
+      {
+        "name": "Companheiro Dracônico",
+        "level": 18,
+        "description": "Você pode conjurar Convocar Dragão sem um componente Material. Você também pode conjurá-la uma vez sem um espaço de magia e recupera a capacidade de conjurá-la dessa forma ao terminar um Descanso Longo.\n  Sempre que começar a conjurar a magia, você pode modificá-la para que ela não exija Concentração. Se fizer isso, a duração da magia se torna 1 minuto para essa conjuração."
+      }
+    ]
+  },
+  {
+    "index": "fiend-patron",
+    "name": "Patrono Corruptor",
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "summary": "Faça um Acordo com os Planos Inferiores",
+    "description": "Seu pacto se baseia nos Planos Inferiores, os reinos da perdição. Você pode forjar um acordo com um lorde demoníaco, um arquidiabo ou outro corruptor especialmente poderoso. Os objetivos desse patrono são malignos — a corrupção ou a destruição de todas as coisas, incluindo, em última instância, você — e seu caminho é definido pelo quanto você luta contra esses objetivos.",
+    "features": [
+      {
+        "name": "Bênção do Obscuro",
+        "level": 3,
+        "description": "Quando você reduzir um inimigo a 0 Pontos de Vida, recebe Pontos de Vida Temporários iguais ao seu modificador de Carisma mais seu nível de Bruxo (mínimo de 1 Ponto de Vida Temporário). Você também recebe esse benefício se outra pessoa reduzir a 0 Pontos de Vida um inimigo a até 3 metros de você."
+      },
+      {
+        "name": "Magias de Corruptor",
+        "level": 3,
+        "description": "A magia do seu patrono garante que você sempre tenha certas magias prontas; ao atingir um nível de Bruxo especificado na tabela de Magias de Corruptor, você passa a ter sempre preparadas as magias listadas.\nMagias de Corruptor\nNível de Bruxo Magias\n3 Mãos Flamejantes, Comando,\nRaio Ardente, Sugestão\n5 Bola de Fogo, Névoa Fétida\n7 Escudo de Fogo, Muralha de Fogo\n9 Missão, Praga de Insetos"
+      },
+      {
+        "name": "Sorte do Próprio Obscuro",
+        "level": 6,
+        "description": "Você pode invocar seu patrono corruptor para alterar o destino a seu favor. Ao realizar um teste de habilidade ou um teste de resistência, você pode usar esta característica para adicionar 1d10 à sua rolagem. Você pode fazer isso depois de ver o resultado, mas antes que qualquer efeito da rolagem ocorra.\n  Você pode usar esta característica uma quantidade de vezes igual ao seu modificador de Carisma (mínimo de uma vez), mas não pode usá-la mais de uma vez por rolagem. Você recupera todos os usos gastos ao terminar um Descanso Longo."
+      },
+      {
+        "name": "Resiliência Corruptora",
+        "level": 10,
+        "description": "Escolha um tipo de dano, exceto Energia, sempre que terminar um Descanso Curto ou Longo. Você tem Resistência a esse tipo de dano até escolher um diferente com esta característica."
+      },
+      {
+        "name": "Lançar no Inferno",
+        "level": 14,
+        "description": "Uma vez por turno, ao atingir uma criatura com uma jogada de ataque, você pode tentar transportar o alvo instantaneamente através dos Planos Inferiores. O alvo deve ser bem-sucedido em um teste de resistência de Carisma contra sua CD de resistência à magia, ou desaparece e é arremessado por uma paisagem de pesadelo. O alvo sofre 8d10 de dano psíquico se não for um Corruptor, e fica Incapacitado até o final do seu próximo turno, quando retorna ao espaço que ocupava antes ou ao espaço desocupado mais próximo.\n  Após usar esta característica, você não pode usá-la novamente até terminar um Descanso Longo, a menos que gaste um espaço de magia de Magia de Pacto (nenhuma ação necessária) para restaurar o uso."
+      }
+    ]
+  },
+  {
+    "index": "evoker",
+    "name": "Evocador",
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "summary": "Crie Efeitos Elementais Explosivos",
+    "description": "Seus estudos se concentram na magia que cria poderosos efeitos elementais, como frio intenso, chamas escaldantes, trovão retumbante, relâmpagos crepitantes e ácido corrosivo. Alguns Evocadores encontram emprego em forças militares, servindo como artilharia para bombardear exércitos à distância. Outros usam seu poder para proteger os demais, enquanto há os que buscam o próprio ganho.",
+    "features": [
+      {
+        "name": "Especialista em Evocação",
+        "level": 3,
+        "description": "Escolha duas magias de Mago da escola de Evocação, cada uma de no máximo 2º nível, e adicione-as ao seu grimório gratuitamente.\n  Além disso, sempre que obtiver acesso a um novo nível de espaços de magia nesta classe, você pode adicionar gratuitamente ao seu grimório uma magia de Mago da escola de Evocação. A magia escolhida deve ser de um nível para o qual você tenha espaços de magia."
+      },
+      {
+        "name": "Truque Potente",
+        "level": 3,
+        "description": "Seus truques de dano afetam até mesmo as criaturas que evitam o grosso do efeito. Quando você conjura um truque contra uma criatura e erra a jogada de ataque, ou o alvo é bem-sucedido em um teste de resistência contra o truque, o alvo sofre metade do dano do truque (se houver), mas não sofre nenhum efeito adicional dele."
+      },
+      {
+        "name": "Esculpir Magias",
+        "level": 6,
+        "description": "Você pode criar bolsões de relativa segurança dentro dos efeitos das suas evocações. Ao conjurar uma magia de Evocação que afete outras criaturas que você possa ver, você pode escolher uma quantidade delas igual a 1 mais o nível da magia. As criaturas escolhidas são automaticamente bem-sucedidas nos testes de resistência contra a magia e não sofrem dano se normalmente sofreriam metade do dano em um sucesso."
+      },
+      {
+        "name": "Evocação Potencializada",
+        "level": 10,
+        "description": "Sempre que conjurar uma magia de Mago da escola de Evocação, você pode adicionar seu modificador de Inteligência a uma jogada de dano dessa magia."
+      },
+      {
+        "name": "Sobrecanalizar",
+        "level": 14,
+        "description": "Você pode aumentar o poder das suas magias. Ao conjurar, com um espaço de magia de níveis 1 a 5, uma magia de Mago que cause dano, você pode causar o dano máximo com essa magia no turno em que a conjura.\n  Na primeira vez que fizer isso, você não sofre nenhum efeito adverso. Se usar esta característica novamente antes de terminar um Descanso Longo, você sofre 2d12 de dano necrótico para cada nível do espaço de magia imediatamente após conjurar a magia. Esse dano ignora Resistência e Imunidade.\n  Cada vez que você usar esta característica novamente antes de terminar um Descanso Longo, o dano necrótico por nível de magia aumenta em 1d12."
+      }
+    ]
+  }
+]
