@@ -46,7 +46,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@faker-js/faker": "^10.6.0",
-    "@redocly/cli": "^2.89.0",
+    "@redocly/cli": "^2.91.0",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/graphql-depth-limit": "^1.1.6",
