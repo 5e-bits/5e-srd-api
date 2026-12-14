@@ -1,0 +1,3772 @@
+[
+  {
+    "index": "barbarian-rage",
+    "name": "Fúria",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-1",
+      "name": "Bárbaro 1",
+      "url": "/api/2024/classes/barbarian/levels/1"
+    },
+    "description": "Você pode se imbuir de um poder primitivo chamado Fúria, uma força que concede a você poder e resiliência extraordinários. Você pode entrar nela com uma Ação Bônus se não estiver usando armadura Pesada.\n  Você pode entrar em Fúria a quantidade de vezes indicada para o seu nível de Bárbaro na coluna Fúrias da tabela Características de Bárbaro. Você recupera um uso gasto quando terminar um Descanso Curto e recupera todos os usos gastos quando terminar um Descanso Longo.\n  Enquanto estiver ativa, sua Fúria segue as regras abaixo.\n  **Resistência a Dano.** Você tem Resistência a dano de concussão, perfurante e cortante.\n  **Dano de Fúria.** Quando fizer um ataque usando Força - com uma arma ou um Ataque Desarmado - e causar dano ao alvo, você ganha um bônus no dano que aumenta conforme você ganha níveis de Bárbaro, como mostrado na coluna Dano de Fúria da tabela Características de Bárbaro.\n  **Vantagem em Força.** Você tem Vantagem em testes de Força e testes de resistência de Força.\n  **Sem Concentração nem Magias.** Você não pode manter Concentração e não pode conjurar magias.\n  **Duração.** A Fúria dura até o final do seu próximo turno e termina antes se você vestir armadura Pesada ou tiver a condição Incapacitado. Se sua Fúria ainda estiver ativa no seu próximo turno, você pode estendê-la por mais uma rodada fazendo uma das seguintes coisas:\n- Fazer uma jogada de ataque contra um inimigo.\n- Forçar um inimigo a fazer um teste de resistência.\n- Usar uma Ação Bônus para estender sua Fúria.\nCada vez que a Fúria é estendida, ela dura até o final do seu próximo turno. Você pode manter uma Fúria por até 10 minutos."
+  },
+  {
+    "index": "barbarian-unarmored-defense",
+    "name": "Defesa sem Armadura",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-1",
+      "name": "Bárbaro 1",
+      "url": "/api/2024/classes/barbarian/levels/1"
+    },
+    "description": "Enquanto não estiver usando nenhuma armadura, sua Classe de Armadura base é igual a 10 mais seus modificadores de Destreza e Constituição. Você pode usar um Escudo e ainda receber este benefício."
+  },
+  {
+    "index": "barbarian-weapon-mastery",
+    "name": "Maestria em Arma",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-1",
+      "name": "Bárbaro 1",
+      "url": "/api/2024/classes/barbarian/levels/1"
+    },
+    "description": "Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas Simples ou Marciais Corpo a Corpo à sua escolha, como Machados Grandes e Machadinhas. Sempre que terminar um Descanso Longo, você pode praticar exercícios com armas e trocar uma dessas escolhas.\n  Quando atingir determinados níveis de Bárbaro, você ganha a habilidade de usar as propriedades de maestria de mais tipos de armas, como mostrado na coluna Maestria em Arma da tabela Características de Bárbaro."
+  },
+  {
+    "index": "barbarian-danger-sense",
+    "name": "Sentido de Perigo",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-2",
+      "name": "Bárbaro 2",
+      "url": "/api/2024/classes/barbarian/levels/2"
+    },
+    "description": "Você ganha uma percepção excepcional de quando as coisas não estão como deveriam, o que lhe dá uma vantagem ao se esquivar de perigos. Você tem Vantagem em testes de resistência de Destreza, a menos que tenha a condição Incapacitado."
+  },
+  {
+    "index": "barbarian-reckless-attack",
+    "name": "Ataque Descuidado",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-2",
+      "name": "Bárbaro 2",
+      "url": "/api/2024/classes/barbarian/levels/2"
+    },
+    "description": "Você pode deixar de lado toda a preocupação com a defesa para atacar com ferocidade ampliada. Quando fizer sua primeira jogada de ataque no seu turno, você pode decidir atacar de forma descuidada. Fazer isso concede a você Vantagem em jogadas de ataque usando Força até o início do seu próximo\nturno, mas jogadas de ataque contra você têm Vantagem durante esse período."
+  },
+  {
+    "index": "barbarian-subclass",
+    "name": "Subclasse de Bárbaro",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-3",
+      "name": "Bárbaro 3",
+      "url": "/api/2024/classes/barbarian/levels/3"
+    },
+    "description": "Você ganha uma subclasse de Bárbaro à sua escolha. A subclasse Caminho do Furioso é detalhada após a descrição desta classe. Uma subclasse é uma especialização que concede a você características em determinados níveis de Bárbaro. Pelo resto da sua carreira, você ganha cada uma das características da sua subclasse que sejam do seu nível de Bárbaro ou inferior."
+  },
+  {
+    "index": "barbarian-primal-knowledge",
+    "name": "Conhecimento Primitivo",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-3",
+      "name": "Bárbaro 3",
+      "url": "/api/2024/classes/barbarian/levels/3"
+    },
+    "description": "Você ganha proficiência em outra perícia à sua escolha da lista de perícias disponível para Bárbaros no nível 1.\n  Além disso, enquanto sua Fúria estiver ativa, você pode canalizar poder primitivo ao tentar certas tarefas; sempre que fizer um teste de habilidade usando uma das seguintes perícias, você pode fazê-lo como um teste de Força, mesmo que normalmente use uma habilidade diferente: Acrobacia, Intimidação, Percepção,\nFurtividade ou Sobrevivência. Quando usar esta habilidade, sua Força representa o poder primitivo fluindo através de você, aprimorando sua agilidade, postura e sentidos."
+  },
+  {
+    "index": "barbarian-ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-4",
+      "name": "Bárbaro 4",
+      "url": "/api/2024/classes/barbarian/levels/4"
+    },
+    "description": "Você ganha o talento Incremento no Valor de Habilidade (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. Você ganha esta característica novamente nos níveis 8, 12 e 16 de Bárbaro."
+  },
+  {
+    "index": "barbarian-extra-attack",
+    "name": "Ataque Extra",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-5",
+      "name": "Bárbaro 5",
+      "url": "/api/2024/classes/barbarian/levels/5"
+    },
+    "description": "Você pode atacar duas vezes, em vez de uma, sempre que realizar a ação Ataque no seu turno."
+  },
+  {
+    "index": "barbarian-fast-movement",
+    "name": "Movimento Rápido",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-5",
+      "name": "Bárbaro 5",
+      "url": "/api/2024/classes/barbarian/levels/5"
+    },
+    "description": "Seu deslocamento aumenta em 3 metros enquanto você não estiver usando armadura Pesada."
+  },
+  {
+    "index": "barbarian-feral-instinct",
+    "name": "Instinto Selvagem",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-7",
+      "name": "Bárbaro 7",
+      "url": "/api/2024/classes/barbarian/levels/7"
+    },
+    "description": "Seus instintos são tão aguçados que você tem Vantagem em jogadas de Iniciativa."
+  },
+  {
+    "index": "barbarian-instinctive-pounce",
+    "name": "Bote Instintivo",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-7",
+      "name": "Bárbaro 7",
+      "url": "/api/2024/classes/barbarian/levels/7"
+    },
+    "description": "Como parte da Ação Bônus que você usa para entrar em Fúria, você pode se mover até metade do seu Deslocamento."
+  },
+  {
+    "index": "barbarian-brutal-strike",
+    "name": "Golpe Brutal",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-9",
+      "name": "Bárbaro 9",
+      "url": "/api/2024/classes/barbarian/levels/9"
+    },
+    "description": "Se usar Ataque Descuidado, você pode abrir mão de qualquer Vantagem em uma jogada de ataque baseada em Força à sua escolha no seu turno. A jogada de ataque escolhida não pode ter Desvantagem. Se a jogada de ataque escolhida acertar, o alvo sofre 1d10 de dano extra do mesmo tipo causado pela arma ou Ataque Desarmado, e você pode causar um efeito de Golpe Brutal à sua escolha. Você tem as seguintes opções de efeito.\n  Golpe Impetuoso. O alvo é empurrado 4,5 metros em linha reta para longe de você. Você pode então se mover até metade do seu Deslocamento em linha reta na direção do alvo sem provocar Ataques de Oportunidade.\n  Golpe no Tendão. O Deslocamento do alvo é reduzido em 4,5 metros até o início do seu próximo turno. Um alvo pode ser afetado por apenas um Golpe no Tendão por vez, o mais recente."
+  },
+  {
+    "index": "barbarian-relentless-rage",
+    "name": "Fúria Implacável",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-11",
+      "name": "Bárbaro 11",
+      "url": "/api/2024/classes/barbarian/levels/11"
+    },
+    "description": "Sua Fúria pode mantê-lo lutando apesar de ferimentos graves. Se você cair a 0 Pontos de Vida enquanto sua Fúria estiver ativa e não morrer imediatamente, pode fazer um teste de resistência de Constituição CD 10. Se for bem-sucedido, seus Pontos de Vida mudam para um valor igual ao dobro do seu nível de Bárbaro.\n  Cada vez que usar esta característica após a primeira, a CD aumenta em 5. Quando terminar um Descanso Curto ou Longo, a CD volta a ser 10."
+  },
+  {
+    "index": "barbarian-improved-brutal-strike-1",
+    "name": "Golpe Brutal Aprimorado",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-13",
+      "name": "Bárbaro 13",
+      "url": "/api/2024/classes/barbarian/levels/13"
+    },
+    "description": "Você aprimorou novas formas de atacar furiosamente. Os seguintes efeitos agora estão entre as suas opções de Golpe Brutal.\n  Golpe Estonteante. O alvo tem Desvantagem no próximo teste de resistência que fizer e não pode fazer Ataques de Oportunidade até o início do seu próximo turno.\n  Golpe Fendente. Antes do início do seu próximo turno, a próxima jogada de ataque feita por outra criatura contra o alvo recebe um bônus de +5 na jogada. Uma jogada de ataque pode receber apenas um bônus de Golpe Fendente."
+  },
+  {
+    "index": "barbarian-persistent-rage",
+    "name": "Fúria Persistente",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-15",
+      "name": "Bárbaro 15",
+      "url": "/api/2024/classes/barbarian/levels/15"
+    },
+    "description": "Quando rolar Iniciativa, você pode recuperar todos os usos gastos de Fúria. Após recuperar usos de Fúria dessa forma, você não pode fazer isso novamente até terminar um Descanso Longo.\n  Além disso, sua Fúria é tão feroz que agora dura 10 minutos sem que você precise fazer nada para estendê-la de rodada em rodada. Sua Fúria termina antes se você tiver a condição Inconsciente (não apenas a condição Incapacitado) ou vestir armadura Pesada."
+  },
+  {
+    "index": "barbarian-improved-brutal-strike-2",
+    "name": "Golpe Brutal Aprimorado",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-17",
+      "name": "Bárbaro 17",
+      "url": "/api/2024/classes/barbarian/levels/17"
+    },
+    "description": "O dano extra do seu Golpe Brutal aumenta para 2d10. Além disso, você pode usar dois efeitos de Golpe Brutal diferentes sempre que usar sua característica Golpe Brutal."
+  },
+  {
+    "index": "barbarian-indomitable-might",
+    "name": "Força Indomável",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-18",
+      "name": "Bárbaro 18",
+      "url": "/api/2024/classes/barbarian/levels/18"
+    },
+    "description": "Se o total de um teste de Força ou teste de resistência de Força for menor que o seu valor de Força, você pode usar esse valor no lugar do total."
+  },
+  {
+    "index": "barbarian-epic-boon",
+    "name": "Dádiva Épica",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-19",
+      "name": "Bárbaro 19",
+      "url": "/api/2024/classes/barbarian/levels/19"
+    },
+    "description": "Você ganha um talento de Dádiva Épica (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. A Dádiva da Ofensiva Irresistível é recomendada."
+  },
+  {
+    "index": "barbarian-primal-champion",
+    "name": "Campeão Primitivo",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "level": {
+      "index": "barbarian-20",
+      "name": "Bárbaro 20",
+      "url": "/api/2024/classes/barbarian/levels/20"
+    },
+    "description": "Você personifica o poder primitivo. Seus valores de Força e Constituição aumentam em 4, até um máximo de 25."
+  },
+  {
+    "index": "berserker-frenzy",
+    "name": "Frenesi",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "subclass": {
+      "index": "path-of-the-berserker",
+      "name": "Caminho do Furioso",
+      "url": "/api/2024/subclasses/path-of-the-berserker"
+    },
+    "level": {
+      "index": "barbarian-3",
+      "name": "Bárbaro 3",
+      "url": "/api/2024/classes/barbarian/levels/3"
+    },
+    "description": "Se usar Ataque Descuidado enquanto sua Fúria estiver ativa, você causa dano extra no primeiro alvo que acertar no seu turno com um ataque baseado em Força. Para determinar o dano extra, role uma quantidade de d6 igual ao seu bônus de Dano de Fúria e some os resultados. O dano é do mesmo tipo da arma ou Ataque Desarmado usado no ataque."
+  },
+  {
+    "index": "berserker-mindless-rage",
+    "name": "Fúria Inconsciente",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "subclass": {
+      "index": "path-of-the-berserker",
+      "name": "Caminho do Furioso",
+      "url": "/api/2024/subclasses/path-of-the-berserker"
+    },
+    "level": {
+      "index": "barbarian-6",
+      "name": "Bárbaro 6",
+      "url": "/api/2024/classes/barbarian/levels/6"
+    },
+    "description": "Você tem Imunidade às condições Enfeitiçado e Amedrontado enquanto sua Fúria estiver ativa. Se estiver Enfeitiçado ou Amedrontado quando entrar em Fúria, a condição termina em você."
+  },
+  {
+    "index": "berserker-retaliation",
+    "name": "Retaliação",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "subclass": {
+      "index": "path-of-the-berserker",
+      "name": "Caminho do Furioso",
+      "url": "/api/2024/subclasses/path-of-the-berserker"
+    },
+    "level": {
+      "index": "barbarian-10",
+      "name": "Bárbaro 10",
+      "url": "/api/2024/classes/barbarian/levels/10"
+    },
+    "description": "Quando sofrer dano de uma criatura que esteja a até 1,5 metro de você, você pode usar uma Reação para fazer um ataque corpo a corpo contra essa criatura, usando uma arma ou um Ataque Desarmado."
+  },
+  {
+    "index": "berserker-intimidating-presence",
+    "name": "Presença Intimidante",
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "subclass": {
+      "index": "path-of-the-berserker",
+      "name": "Caminho do Furioso",
+      "url": "/api/2024/subclasses/path-of-the-berserker"
+    },
+    "level": {
+      "index": "barbarian-14",
+      "name": "Bárbaro 14",
+      "url": "/api/2024/classes/barbarian/levels/14"
+    },
+    "description": "Com uma Ação Bônus, você pode incutir terror nos outros com sua presença ameaçadora e poder primitivo.\nQuando fizer isso, cada criatura à sua escolha em uma Emanação de 9 metros originada de você deve fazer um teste de resistência de Sabedoria (CD 8 mais seu modificador de Força e Bônus de Proficiência). Em uma falha no teste,\numa criatura fica com a condição Amedrontado por 1 minuto. No final de cada turno da criatura Amedrontada, ela repete o teste, encerrando o efeito em si mesma em um sucesso.\n  Após usar esta característica, você não pode usá-la novamente até terminar um Descanso Longo, a menos que gaste um uso da sua Fúria (não exige ação) para restaurar o uso dela."
+  },
+  {
+    "index": "bard-bardic-inspiration",
+    "name": "Inspiração de Bardo",
+    "level": {
+      "index": "bard-1",
+      "name": "Bardo 1",
+      "url": "/api/2024/classes/bard/levels/1"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "description": "Você pode inspirar outros de forma sobrenatural através de palavras, música ou dança. Essa inspiração é representada pelo seu dado de Inspiração de Bardo, que é um d6.\n  Usando a Inspiração de Bardo. Com uma Ação Bônus, você pode inspirar outra criatura a até 18 metros de você que possa vê-lo ou ouvi-lo. Essa criatura ganha\num dos seus dados de Inspiração de Bardo. Uma criatura pode ter apenas um dado de Inspiração de Bardo por vez.\n  Uma vez dentro da próxima hora, quando a criatura falhar em um Teste de D20, ela pode rolar o dado de Inspiração de Bardo e adicionar o número obtido ao d20, potencialmente transformando a falha em um sucesso. Um dado de Inspiração de Bardo é gasto quando é rolado.\n  Número de Usos. Você pode conceder um dado de Inspiração de Bardo uma quantidade de vezes igual ao seu modificador de Carisma (mínimo de uma vez), e recupera todos os usos gastos quando terminar um Descanso Longo.\n  Em Níveis Superiores. Seu dado de Inspiração de Bardo muda quando você atinge determinados níveis de Bardo, como mostrado na coluna Dado de Bardo da tabela Características de Bardo. O dado se torna um d8 no nível 5, um d10 no nível 10 e um d12 no nível 15."
+  },
+  {
+    "index": "bard-spellcasting",
+    "name": "Conjuração",
+    "level": {
+      "index": "bard-1",
+      "name": "Bardo 1",
+      "url": "/api/2024/classes/bard/levels/1"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "description": "Você aprendeu a conjurar magias através das suas artes de bardo. Veja \"Magias\" para as regras de conjuração. As informações abaixo detalham como você usa essas regras com as magias de Bardo, que aparecem na lista de magias de Bardo mais adiante na descrição da classe.\n  Truques. Você conhece dois truques à sua escolha da lista de magias de Bardo. Globos de Luz e Zombaria Viciosa são recomendados.\n  Sempre que ganhar um nível de Bardo, você pode substituir um dos seus truques por outro truque à sua escolha da lista de magias de Bardo.\n  Quando atingir os níveis 4 e 10 de Bardo, você aprende outro truque à sua escolha da lista de magias de Bardo, como mostrado na coluna Truques da tabela Características de Bardo.\n  Espaços de Magia. A tabela Características de Bardo mostra quantos espaços de magia você tem para conjurar suas magias de nível 1 ou superior. Você recupera todos os espaços gastos quando terminar um Descanso Longo.\n  Magias Preparadas de Nível 1+. Você prepara a lista de magias de nível 1 ou superior que estão disponíveis para conjurar com esta característica. Para começar, escolha quatro magias de nível 1 da lista de magias de Bardo. Enfeitiçar Pessoa, Leque Cromático, Sussurros Dissonantes e Palavra Curativa são recomendadas.\n  O número de magias na sua lista aumenta conforme você ganha níveis de Bardo, como mostrado na coluna Magias Preparadas da tabela Características de Bardo. Sempre que esse número aumentar, escolha magias adicionais da lista de magias de Bardo até que o número de magias na sua lista corresponda ao número na tabela. As magias escolhidas devem ser de um nível para o qual você tenha espaços de magia.\nPor exemplo, se você for um Bardo de nível 3, sua lista de\nmagias preparadas pode incluir seis magias de níveis 1 e 2 em qualquer combinação.\n  Se outra característica de Bardo lhe conceder magias que você sempre tem preparadas, essas magias não contam no número de magias que você pode preparar com esta característica, mas essas magias, de resto, contam como magias de Bardo para você.\n  Mudando Suas Magias Preparadas. Sempre que ganhar um nível de Bardo, você pode substituir uma magia da sua lista por outra magia de Bardo para a qual tenha espaços de magia.\n  Habilidade de Conjuração. Carisma é a sua habilidade de conjuração para suas magias de Bardo.\n  Foco de Conjuração. Você pode usar um Instrumento Musical como Foco de Conjuração para suas magias de Bardo."
+  },
+  {
+    "index": "bard-expertise",
+    "name": "Especialização",
+    "level": {
+      "index": "bard-2",
+      "name": "Bardo 2",
+      "url": "/api/2024/classes/bard/levels/2"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "description": "Você ganha Especialização (veja \"Glossário de Regras\") em duas das suas proficiências em perícias à sua escolha. Atuação e Persuasão são recomendadas se você tiver proficiência nelas.\n  No nível 9 de Bardo, você ganha Especialização em mais duas das suas proficiências em perícias à sua escolha."
+  },
+  {
+    "index": "bard-jack-of-all-trades",
+    "name": "Versatilidade",
+    "level": {
+      "index": "bard-2",
+      "name": "Bardo 2",
+      "url": "/api/2024/classes/bard/levels/2"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "description": "Você pode adicionar metade do seu Bônus de Proficiência (arredondado para baixo) a qualquer teste de habilidade que fizer que use uma proficiência em perícia que você não possui e que não use de outra forma o seu Bônus de Proficiência.\n  Por exemplo, se você fizer um teste de Força (Atletismo) e não tiver proficiência em Atletismo, pode adicionar metade do seu Bônus de Proficiência ao teste."
+  },
+  {
+    "index": "bard-subclass",
+    "name": "Subclasse de Bardo",
+    "level": {
+      "index": "bard-3",
+      "name": "Bardo 3",
+      "url": "/api/2024/classes/bard/levels/3"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "description": "Você ganha uma subclasse de Bardo à sua escolha. A subclasse Colégio do Conhecimento é detalhada após a descrição desta classe. Uma subclasse é uma especialização que concede a você características em determinados níveis de Bardo. Pelo resto da sua carreira, você ganha cada uma das características da sua subclasse que sejam do seu nível de Bardo ou inferior."
+  },
+  {
+    "index": "bard-ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "level": {
+      "index": "bard-4",
+      "name": "Bardo 4",
+      "url": "/api/2024/classes/bard/levels/4"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "description": "Você ganha o talento Incremento no Valor de Habilidade (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. Você ganha esta característica novamente nos níveis 8, 12 e 16 de Bardo."
+  },
+  {
+    "index": "bard-font-of-inspiration",
+    "name": "Fonte de Inspiração",
+    "level": {
+      "index": "bard-5",
+      "name": "Bardo 5",
+      "url": "/api/2024/classes/bard/levels/5"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "description": "Agora você recupera todos os usos gastos de Inspiração de Bardo quando terminar um Descanso Curto ou Longo.\n  Além disso, você pode gastar um espaço de magia (não exige ação) para recuperar um uso gasto de Inspiração de Bardo."
+  },
+  {
+    "index": "bard-countercharm",
+    "name": "Canção de Proteção",
+    "level": {
+      "index": "bard-7",
+      "name": "Bardo 7",
+      "url": "/api/2024/classes/bard/levels/7"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "description": "Você pode usar notas musicais ou palavras de poder para interromper efeitos que influenciam a mente. Se você ou uma criatura a até 9 metros de você falhar em um teste de resistência contra um efeito que aplique a condição Enfeitiçado ou Amedrontado, você pode usar uma Reação para fazer com que o teste seja rolado novamente, e a nova jogada tem Vantagem."
+  },
+  {
+    "index": "bard-magical-secrets",
+    "name": "Segredos Mágicos",
+    "level": {
+      "index": "bard-10",
+      "name": "Bardo 10",
+      "url": "/api/2024/classes/bard/levels/10"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "description": "Você aprendeu segredos de várias tradições mágicas. Sempre que atingir um nível de Bardo (incluindo este nível) e o número de Magias Preparadas na tabela Características de Bardo aumentar, você pode escolher qualquer uma das suas novas magias preparadas das listas de magias de Bardo, Clérigo, Druida e Mago, e as magias escolhidas contam como magias de Bardo para você (veja a seção de cada classe para sua lista de magias). Além disso, sempre que substituir uma magia preparada para esta classe, você pode substituí-la por uma magia dessas listas."
+  },
+  {
+    "index": "bard-superior-inspiration",
+    "name": "Inspiração Superior",
+    "level": {
+      "index": "bard-18",
+      "name": "Bardo 18",
+      "url": "/api/2024/classes/bard/levels/18"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "description": "Quando rolar Iniciativa, você recupera usos gastos de Inspiração de Bardo até ter dois, caso tenha menos que isso."
+  },
+  {
+    "index": "bard-epic-boon",
+    "name": "Dádiva Épica",
+    "level": {
+      "index": "bard-19",
+      "name": "Bardo 19",
+      "url": "/api/2024/classes/bard/levels/19"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "description": "Você ganha um talento de Dádiva Épica (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. A Dádiva da Recordação Magia é recomendada."
+  },
+  {
+    "index": "bard-words-of-creation",
+    "name": "Palavras da Criação",
+    "level": {
+      "index": "bard-20",
+      "name": "Bardo 20",
+      "url": "/api/2024/classes/bard/levels/20"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "description": "Você dominou duas das Palavras da Criação: as palavras da vida e da morte. Por isso, você sempre tem as magias Palavra de Poder: Curar e Palavra de Poder Matar preparadas. Quando conjurar qualquer uma delas, você pode escolher uma segunda criatura como alvo se essa criatura estiver a até 3 metros do primeiro alvo."
+  },
+  {
+    "index": "lore-bonus-proficiencies",
+    "name": "Proficiências Adicionais",
+    "level": {
+      "index": "bard-3",
+      "name": "Bardo 3",
+      "url": "/api/2024/classes/bard/levels/3"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "subclass": {
+      "index": "college-of-lore",
+      "name": "Colégio do Conhecimento",
+      "url": "/api/2024/subclasses/college-of-lore"
+    },
+    "description": "Você ganha proficiência em três perícias à sua escolha."
+  },
+  {
+    "index": "lore-cutting-words",
+    "name": "Palavras de Interrupção",
+    "level": {
+      "index": "bard-3",
+      "name": "Bardo 3",
+      "url": "/api/2024/classes/bard/levels/3"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "subclass": {
+      "index": "college-of-lore",
+      "name": "Colégio do Conhecimento",
+      "url": "/api/2024/subclasses/college-of-lore"
+    },
+    "description": "Você aprende a usar sua sagacidade para distrair, confundir e de outras formas minar de maneira sobrenatural a confiança e a competência dos outros. Quando uma criatura que você possa ver a até 18 metros de você fizer uma jogada de dano ou for bem-sucedida em um teste de habilidade ou jogada de ataque, você pode usar uma Reação para gastar um uso da sua Inspiração de Bardo; role seu dado de Inspiração de Bardo e subtraia o número obtido da jogada da criatura, reduzindo o dano ou potencialmente transformando o sucesso em uma falha."
+  },
+  {
+    "index": "lore-magical-discoveries",
+    "name": "Descobertas Mágicas",
+    "level": {
+      "index": "bard-6",
+      "name": "Bardo 6",
+      "url": "/api/2024/classes/bard/levels/6"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "subclass": {
+      "index": "college-of-lore",
+      "name": "Colégio do Conhecimento",
+      "url": "/api/2024/subclasses/college-of-lore"
+    },
+    "description": "Você aprende duas magias à sua escolha. Essas magias podem vir da lista de magias de Clérigo, Druida ou Mago, ou qualquer combinação delas (veja a seção de cada classe para sua lista de magias). Uma magia que você escolher deve ser um truque ou uma magia para a qual você tenha espaços de magia, como mostrado na tabela Características de Bardo.\n  Você sempre tem as magias escolhidas preparadas e, sempre que ganhar um nível de Bardo, pode substituir uma delas por outra magia que atenda a esses requisitos."
+  },
+  {
+    "index": "lore-peerless-skill",
+    "name": "Perícia Inigualável",
+    "level": {
+      "index": "bard-14",
+      "name": "Bardo 14",
+      "url": "/api/2024/classes/bard/levels/14"
+    },
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "subclass": {
+      "index": "college-of-lore",
+      "name": "Colégio do Conhecimento",
+      "url": "/api/2024/subclasses/college-of-lore"
+    },
+    "description": "Quando fizer um teste de habilidade ou jogada de ataque e falhar, você pode gastar um uso de Inspiração de Bardo; role o dado de Inspiração de Bardo e adicione o número obtido ao d20, potencialmente transformando uma falha em um sucesso. Em caso de falha, a Inspiração de Bardo não é gasta."
+  },
+  {
+    "index": "cleric-spellcasting",
+    "name": "Conjuração",
+    "level": {
+      "index": "cleric-1",
+      "name": "Clérigo 1",
+      "url": "/api/2024/classes/cleric/levels/1"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "description": "Você aprendeu a conjurar magias através de orações e meditação. Veja \"Magias\" para as regras de conjuração. As informações abaixo detalham como você usa essas regras com as magias de Clérigo, que aparecem na lista de magias de Clérigo mais adiante na descrição da classe.\n  Truques. Você conhece três truques à sua escolha da lista de magias de Clérigo. Orientação, Chama Sagrada e Taumaturgia são recomendados.\n  Sempre que ganhar um nível de Clérigo, você pode substituir um dos seus truques por outro truque à sua escolha da lista de magias de Clérigo.\n  Quando atingir os níveis 4 e 10 de Clérigo, você aprende outro truque à sua escolha da lista de magias de Clérigo, como mostrado na coluna Truques da tabela Características de Clérigo.\n  Espaços de Magia. A tabela Características de Clérigo mostra quantos espaços de magia você tem para conjurar suas magias de nível 1 ou superior. Você recupera todos os espaços gastos quando terminar um Descanso Longo.\n  Magias Preparadas de Nível 1+. Você prepara a lista de magias de nível 1 ou superior que estão disponíveis para conjurar com esta característica. Para começar, escolha quatro magias de nível 1 da lista de magias de Clérigo. Bênção, Curar Ferimentos, Raio Guiador e Escudo da Fé são recomendadas.\n  O número de magias na sua lista aumenta conforme você ganha níveis de Clérigo, como mostrado na coluna Magias Preparadas da tabela Características de Clérigo. Sempre que esse número aumentar, escolha magias adicionais da lista de magias de Clérigo até que o número de magias na sua lista corresponda ao número na tabela. As magias escolhidas devem ser de um nível para o qual você tenha espaços de magia. Por exemplo, se você for um Clérigo de nível 3, sua lista de magias preparadas pode incluir seis magias de níveis 1 e 2 em qualquer combinação.\n  Se outra característica de Clérigo lhe conceder magias que você sempre tem preparadas, essas magias não contam no número de magias que você pode preparar com esta característica, mas essas magias, de resto, contam como magias de Clérigo para você.\n  Mudando Suas Magias Preparadas. Sempre que terminar um Descanso Longo, você pode mudar sua lista de magias preparadas, substituindo qualquer uma delas por outras magias de Clérigo para as quais tenha espaços de magia.\n  Habilidade de Conjuração. Sabedoria é a sua habilidade de conjuração para suas magias de Clérigo.\n  Foco de Conjuração. Você pode usar um Símbolo Sagrado como Foco de Conjuração para suas magias de Clérigo."
+  },
+  {
+    "index": "cleric-divine-order",
+    "name": "Ordem Divina",
+    "level": {
+      "index": "cleric-1",
+      "name": "Clérigo 1",
+      "url": "/api/2024/classes/cleric/levels/1"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "description": "Você se dedicou a um dos seguintes papéis sagrados, à sua escolha.\n  Protetor. Treinado para a batalha, você ganha proficiência com armas Marciais e treinamento com armaduras Pesadas.\n  Taumaturgo. Você conhece um truque extra da lista de magias de Clérigo. Além disso, sua conexão mística com o divino concede a você um bônus em seus testes de Inteligência (Arcanismo ou Religião). O bônus é igual ao seu modificador de Sabedoria (mínimo de +1).\n"
+  },
+  {
+    "index": "cleric-channel-divinity",
+    "name": "Canalizar Divindade",
+    "level": {
+      "index": "cleric-2",
+      "name": "Clérigo 2",
+      "url": "/api/2024/classes/cleric/levels/2"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "description": "Você pode canalizar energia divina diretamente dos Planos Exteriores para alimentar efeitos mágicos. Você começa com dois desses efeitos: Centelha Divina e Expulsar Mortos-vivos, cada um descrito abaixo. Cada vez que usar Canalizar Divindade desta classe, escolha qual efeito de Canalizar Divindade desta classe criar. Você ganha opções de efeitos adicionais em níveis mais altos de Clérigo.\nVocê pode usar Canalizar Divindade desta classe duas vezes. Você recupera um dos usos gastos quando terminar um Descanso Curto e recupera todos os usos gastos quando terminar um Descanso Longo. Você ganha usos adicionais quando atingir determinados níveis de Clérigo, como mostrado na coluna Canalizar Divindade da tabela Características de Clérigo.\n  Se um efeito de Canalizar Divindade exigir um teste de resistência, a CD é igual à CD de resistência de magia da característica Conjuração desta classe.\n  Centelha Divina. Com uma ação Magia, você aponta seu Símbolo Sagrado para outra criatura que possa ver a até 9 metros de você e concentra energia divina nela.\nRole 1d8 e adicione seu modificador de Sabedoria. Você restaura Pontos de Vida da criatura iguais a esse total ou força a criatura a fazer um teste de resistência de Constituição. Em uma falha no teste, a criatura sofre dano necrótico ou radiante (à sua escolha) igual a esse total. Em um sucesso, a criatura sofre metade do dano (arredondado para baixo).\n  Você rola um d8 adicional quando atingir os níveis 7 (2d8), 13 (3d8) e 18 (4d8) de Clérigo.\n  Expulsar Mortos-vivos. Com uma ação Magia, você apresenta seu Símbolo Sagrado e repreende criaturas Mortas-vivas. Cada Morto-vivo à sua escolha a até 9 metros de você deve fazer um teste de resistência de Sabedoria. Se a criatura falhar no teste, ela fica com as condições Amedrontado e Incapacitado por 1 minuto. Durante esse tempo, ela tenta\nse afastar o máximo que puder de você em seus turnos. Este efeito termina antes na criatura se ela sofrer qualquer dano, se você tiver a condição Incapacitado ou se você morrer.\n"
+  },
+  {
+    "index": "cleric-subclass",
+    "name": "Subclasse de Clérigo",
+    "level": {
+      "index": "cleric-3",
+      "name": "Clérigo 3",
+      "url": "/api/2024/classes/cleric/levels/3"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "description": "Você ganha uma subclasse de Clérigo à sua escolha. A subclasse Domínio da Vida é detalhada após a descrição desta classe. Uma subclasse é uma especialização que concede a você características em determinados níveis de Clérigo. Pelo resto da sua carreira, você ganha cada uma das características da sua subclasse que sejam do seu nível de Clérigo ou inferior.\n"
+  },
+  {
+    "index": "cleric-ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "level": {
+      "index": "cleric-4",
+      "name": "Clérigo 4",
+      "url": "/api/2024/classes/cleric/levels/4"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "description": "Você ganha o talento Incremento no Valor de Habilidade (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. Você ganha esta característica novamente nos níveis 8, 12 e 16 de Clérigo.\n"
+  },
+  {
+    "index": "cleric-sear-undead",
+    "name": "Calcinar Mortos-vivos",
+    "level": {
+      "index": "cleric-5",
+      "name": "Clérigo 5",
+      "url": "/api/2024/classes/cleric/levels/5"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "description": "Sempre que usar Expulsar Mortos-vivos, você pode rolar uma quantidade de d8 igual ao seu modificador de Sabedoria (mínimo de 1d8) e somar os resultados. Cada Morto-vivo que falhar no teste de resistência contra esse uso de Expulsar Mortos-vivos sofre dano radiante igual ao total da jogada. Esse dano não encerra o efeito de expulsão.\n"
+  },
+  {
+    "index": "cleric-blessed-strikes",
+    "name": "Golpes Abençoados",
+    "level": {
+      "index": "cleric-7",
+      "name": "Clérigo 7",
+      "url": "/api/2024/classes/cleric/levels/7"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "description": "O poder divino o imbui em batalha. Você ganha uma das seguintes opções à sua escolha (se você receber qualquer uma das opções de uma subclasse de Clérigo de um livro mais antigo, use apenas a opção que escolher para esta característica).\n  Golpe Divino. Uma vez em cada um dos seus turnos, quando atingir uma criatura com uma jogada de ataque usando uma arma, você pode fazer com que o alvo sofra 1d8 de dano necrótico ou radiante extra (à sua escolha).\n  Conjuração Potente. Adicione seu modificador de Sabedoria ao dano que causar com qualquer truque de Clérigo.\n"
+  },
+  {
+    "index": "cleric-divine-intervention",
+    "name": "Intervenção Divina",
+    "level": {
+      "index": "cleric-10",
+      "name": "Clérigo 10",
+      "url": "/api/2024/classes/cleric/levels/10"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "description": "Você pode invocar sua divindade ou panteão para intervir em seu favor. Com uma ação Magia, escolha qualquer magia de Clérigo de nível 5 ou inferior que não exija uma\nReação para ser conjurada. Como parte da mesma ação, você conjura essa magia sem gastar um espaço de magia nem precisar de componentes Materiais. Você não pode usar esta característica novamente até terminar um Descanso Longo.\n"
+  },
+  {
+    "index": "cleric-improved-blessed-strikes",
+    "name": "Golpes Abençoados Aprimorados",
+    "level": {
+      "index": "cleric-14",
+      "name": "Clérigo 14",
+      "url": "/api/2024/classes/cleric/levels/14"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "description": "A opção que você escolheu para Golpes Abençoados fica mais poderosa.\n  Golpe Divino. O dano extra do seu Golpe Divino aumenta para 2d8.\n  Conjuração Potente. Quando conjurar um truque de Clérigo e causar dano a uma criatura com ele, você pode conceder vitalidade a si mesmo ou a outra criatura a até 18 metros de você, concedendo uma quantidade de Pontos de Vida Temporários igual ao dobro do seu modificador de Sabedoria.\n"
+  },
+  {
+    "index": "cleric-epic-boon",
+    "name": "Dádiva Épica",
+    "level": {
+      "index": "cleric-19",
+      "name": "Clérigo 19",
+      "url": "/api/2024/classes/cleric/levels/19"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "description": "Você ganha um talento de Dádiva Épica (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. A Dádiva do Destino é recomendada.\n"
+  },
+  {
+    "index": "cleric-greater-divine-intervention",
+    "name": "Intervenção Divina Maior",
+    "level": {
+      "index": "cleric-20",
+      "name": "Clérigo 20",
+      "url": "/api/2024/classes/cleric/levels/20"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "description": "Você pode invocar uma intervenção divina ainda mais poderosa. Quando usar sua característica Intervenção Divina, você pode escolher Desejo ao selecionar uma magia.\nSe fizer isso, não poderá usar Intervenção Divina novamente até terminar 2d4 Descansos Longos.\n"
+  },
+  {
+    "index": "life-disciple-of-life",
+    "name": "Discípulo da Vida",
+    "level": {
+      "index": "cleric-3",
+      "name": "Clérigo 3",
+      "url": "/api/2024/classes/cleric/levels/3"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "subclass": {
+      "index": "life-domain",
+      "name": "Domínio da Vida",
+      "url": "/api/2024/subclasses/life-domain"
+    },
+    "description": "Quando uma magia que você conjurar com um espaço de magia restaurar Pontos de Vida de uma criatura, essa criatura recupera Pontos de Vida adicionais no turno em que você conjurar a magia. Os Pontos de Vida adicionais são iguais a 2 mais o nível do espaço de magia.\n"
+  },
+  {
+    "index": "life-domain-spells",
+    "name": "Magias do Domínio da Vida",
+    "level": {
+      "index": "cleric-3",
+      "name": "Clérigo 3",
+      "url": "/api/2024/classes/cleric/levels/3"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "subclass": {
+      "index": "life-domain",
+      "name": "Domínio da Vida",
+      "url": "/api/2024/subclasses/life-domain"
+    },
+    "description": "Sua conexão com este domínio divino garante que você sempre tenha certas magias prontas. Quando atingir um nível de Clérigo especificado na tabela Magias do Domínio da Vida, você passa a ter sempre preparadas as magias listadas.\nMagias do Domínio da Vida\nNível de Clérigo | Magias Preparadas\n3 | Ajuda, Bênção, Curar Ferimentos, Restauração Menor\n5 | Palavra Curativa em Massa, Revivificar\n7 | Aura de Vida, Proteção contra a Morte\n9 | Restauração Maior, Curar Ferimentos em Massa\n"
+  },
+  {
+    "index": "life-preserve-life",
+    "name": "Preservar a Vida",
+    "level": {
+      "index": "cleric-3",
+      "name": "Clérigo 3",
+      "url": "/api/2024/classes/cleric/levels/3"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "subclass": {
+      "index": "life-domain",
+      "name": "Domínio da Vida",
+      "url": "/api/2024/subclasses/life-domain"
+    },
+    "description": "Com uma ação Magia, você apresenta seu Símbolo Sagrado e gasta um uso de Canalizar Divindade para evocar energia curativa capaz de restaurar uma quantidade de Pontos de Vida igual a cinco vezes o seu nível de Clérigo. Escolha criaturas Ensanguentadas a até 9 metros de você (o que pode incluir você) e divida esses Pontos de Vida entre elas. Esta característica não pode restaurar uma criatura a mais da metade do seu máximo de Pontos de Vida.\n"
+  },
+  {
+    "index": "life-blessed-healer",
+    "name": "Curandeiro Abençoado",
+    "level": {
+      "index": "cleric-6",
+      "name": "Clérigo 6",
+      "url": "/api/2024/classes/cleric/levels/6"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "subclass": {
+      "index": "life-domain",
+      "name": "Domínio da Vida",
+      "url": "/api/2024/subclasses/life-domain"
+    },
+    "description": "As magias de cura que você conjura em outros também curam você. Imediatamente após conjurar com um espaço de magia uma magia que restaure Pontos de Vida de uma ou mais criaturas além de você, você recupera Pontos de Vida iguais a 2 mais o nível do espaço de magia.\n"
+  },
+  {
+    "index": "life-supreme-healing",
+    "name": "Cura Suprema",
+    "level": {
+      "index": "cleric-17",
+      "name": "Clérigo 17",
+      "url": "/api/2024/classes/cleric/levels/17"
+    },
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "subclass": {
+      "index": "life-domain",
+      "name": "Domínio da Vida",
+      "url": "/api/2024/subclasses/life-domain"
+    },
+    "description": "Quando normalmente rolaria um ou mais dados para restaurar Pontos de Vida de uma criatura com uma magia ou Canalizar Divindade, não role esses dados para a cura; em vez disso, use o maior número possível de cada dado. Por exemplo, em vez de restaurar 2d6 Pontos de Vida de uma criatura com uma magia, você restaura 12.\n"
+  },
+  {
+    "index": "druid-spellcasting",
+    "name": "Conjuração",
+    "level": {
+      "index": "druid-1",
+      "url": "/api/2024/classes/druid/levels/1",
+      "name": "Druida 1"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "Você aprendeu a conjurar magias através do estudo das forças místicas da natureza. Veja \"Magias\" para as regras de conjuração. As informações abaixo detalham como você usa essas regras com as magias de Druida, que aparecem na lista de magias de Druida mais adiante na descrição da classe.\n  Truques. Você conhece dois truques à sua escolha da lista de magias de Druida. Druidismo e Criar Chamas são recomendados.\n  Sempre que ganhar um nível de Druida, você pode substituir um dos seus truques por outro truque à sua escolha da lista de magias de Druida.\n  Quando atingir os níveis 4 e 10 de Druida, você aprende outro truque à sua escolha da lista de magias de Druida, como mostrado na coluna Truques da tabela Características de Druida.\n  Espaços de Magia. A tabela Características de Druida mostra quantos espaços de magia você tem para conjurar suas magias de nível 1 ou superior. Você recupera todos os espaços gastos quando terminar um Descanso Longo.\n  Magias Preparadas de Nível 1+. Você prepara a lista de magias de nível 1 ou superior que estão disponíveis para conjurar com esta característica. Para começar, escolha quatro magias de nível 1 da lista de magias de Druida. Amizade Animal, Curar Ferimentos, Fogo das Fadas e Onda Trovejante são recomendadas.\n  O número de magias na sua lista aumenta conforme você ganha níveis de Druida, como mostrado na coluna Magias Preparadas da tabela Características de Druida. Sempre que esse número aumentar, escolha magias adicionais da lista de magias de Druida até que o número de magias na sua lista corresponda ao número na tabela. As magias escolhidas devem ser de um nível para o qual você tenha espaços de magia. Por exemplo, se você for um Druida de nível 3, sua lista de magias preparadas pode incluir seis magias de níveis 1 e 2 em qualquer combinação.\n  Se outra característica de Druida lhe conceder magias que você sempre tem preparadas, essas magias não contam no número de magias que você pode preparar com esta característica, mas essas magias, de resto, contam como magias de Druida para você.\n  Mudando Suas Magias Preparadas. Sempre que terminar um Descanso Longo, você pode mudar sua lista de magias preparadas, substituindo qualquer uma delas por outras magias de Druida para as quais tenha espaços de magia.\n  Habilidade de Conjuração. Sabedoria é a sua habilidade de conjuração para suas magias de Druida.\n  Foco de Conjuração. Você pode usar um Foco Druídico como Foco de Conjuração para suas magias de Druida."
+  },
+  {
+    "index": "druid-druidic",
+    "name": "Druídico",
+    "level": {
+      "index": "druid-1",
+      "url": "/api/2024/classes/druid/levels/1",
+      "name": "Druida 1"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "Você conhece o Druídico, o idioma secreto dos Druidas. Ao aprender essa língua antiga, você também despertou a magia de se comunicar com animais; você sempre tem a magia Falar com Animais preparada.\n  Você pode usar o Druídico para deixar mensagens ocultas. Você e outros que conhecem o Druídico percebem automaticamente tal mensagem. Outros percebem a presença da mensagem com um sucesso em um teste de Inteligência (Investigação) CD 15, mas não conseguem decifrá-la sem magia."
+  },
+  {
+    "index": "druid-primal-order",
+    "name": "Ordem Primitiva",
+    "level": {
+      "index": "druid-1",
+      "url": "/api/2024/classes/druid/levels/1",
+      "name": "Druida 1"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "Você se dedicou a um dos seguintes papéis sagrados, à sua escolha.\n  Mágico. Você conhece um truque extra da lista de magias de Druida. Além disso, sua conexão mística com a natureza concede a você um bônus em seus testes de Inteligência (Arcanismo ou Natureza). O bônus é igual ao seu modificador de Sabedoria (bônus mínimo de +1).\n  Guardião. Treinado para a batalha, você ganha proficiência com armas Marciais e treinamento com armaduras Médias."
+  },
+  {
+    "index": "druid-wild-shape",
+    "name": "Forma Selvagem",
+    "level": {
+      "index": "druid-2",
+      "url": "/api/2024/classes/druid/levels/2",
+      "name": "Druida 2"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "O poder da natureza permite que você assuma a forma de um animal. Com uma Ação Bônus, você se metamorfoseia em uma forma de Besta que tenha aprendido para esta característica (veja \"Formas Conhecidas\" abaixo). Você permanece nessa forma por uma quantidade de horas igual à metade do seu nível de Druida ou até usar Forma Selvagem novamente, ter a condição Incapacitado ou morrer. Você também pode deixar a forma antes com uma Ação Bônus.\n  Número de Usos. Você pode usar Forma Selvagem duas vezes. Você recupera um uso gasto quando terminar um Descanso Curto e recupera todos os usos gastos quando terminar um Descanso Longo.\n  Você ganha usos adicionais quando atingir determinados níveis de Druida, como mostrado na coluna Forma Selvagem da tabela Características de Druida.\n  Formas Conhecidas. Você conhece quatro formas de Besta para esta característica, escolhidas entre os blocos de estatísticas de Bestas com Nível de Desafio máximo de 1/4 e sem Deslocamento de Voo (veja \"Animais\" em \"Monstros\" para opções de blocos de estatísticas). Rato, Cavalo de Montaria, Aranha e Lobo são recomendados. Sempre que terminar um Descanso Longo, você pode substituir uma das suas formas conhecidas por outra forma elegível.\n  Quando atingir determinados níveis de Druida, seu número de formas conhecidas e o Nível de Desafio máximo dessas formas aumentam, como mostrado na tabela Formas de Besta. Além disso, a partir do nível 8, você pode adotar uma forma que tenha Deslocamento de Voo.\n  Ao escolher formas conhecidas, você pode procurar em outras fontes por Bestas elegíveis, se o Mestre permitir.\n\nFormas de Besta\nNível de Druida / Formas Conhecidas / ND Máx. / Deslocamento de Voo\n2 / 4 / 1/4 / Não\n4 / 6 / 1/2 / Não\n8 / 8 / 1 / Sim\n\n  Regras Enquanto Metamorfoseado. Enquanto estiver em uma forma, você mantém sua personalidade, memórias e capacidade de falar, e as seguintes regras se aplicam:\nPontos de Vida Temporários. Quando assumir uma forma de Forma Selvagem, você ganha uma quantidade de Pontos de Vida Temporários igual ao seu nível de Druida.\nEstatísticas de Jogo. Suas estatísticas de jogo são substituídas pelo bloco de estatísticas da Besta, mas você mantém seu tipo de criatura; Pontos de Vida; Dados de Vida; valores de Inteligência, Sabedoria e Carisma; características de classe; idiomas; e talentos. Você também mantém suas proficiências em perícias e testes de resistência e usa seu Bônus de Proficiência para elas, além de ganhar as proficiências da criatura. Se um modificador de perícia ou de teste de resistência no bloco de estatísticas da Besta for maior que o seu, use o do bloco de estatísticas.\nSem Conjuração. Você não pode conjurar magias, mas a metamorfose não quebra sua Concentração nem interfere de outra forma em uma magia que você já tenha conjurado.\nObjetos. Sua capacidade de manusear objetos é determinada pelos membros da forma, e não pelos seus. Além disso, você escolhe se seu equipamento cai no seu espaço, se funde à sua nova forma ou é vestido por ela. O equipamento vestido funciona normalmente, mas o Mestre decide se é viável para a nova forma vestir uma peça de equipamento com base no tamanho e formato da criatura. Seu equipamento não muda de tamanho ou formato para se ajustar à nova forma, e qualquer equipamento que a nova forma não possa vestir deve cair no chão ou se fundir com a forma. O equipamento que se funde com a forma não tem efeito enquanto você estiver nessa forma."
+  },
+  {
+    "index": "druid-wild-companion",
+    "name": "Companheiro Selvagem",
+    "level": {
+      "index": "druid-2",
+      "url": "/api/2024/classes/druid/levels/2",
+      "name": "Druida 2"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "Você pode convocar um espírito da natureza que assume uma forma animal para ajudá-lo. Com uma ação Magia, você pode gastar um espaço de magia ou um uso de Forma Selvagem para conjurar a magia Convocar Familiar sem componentes Materiais.\n  Quando conjurar a magia dessa forma, o familiar é uma Fada e desaparece quando você terminar um Descanso Longo."
+  },
+  {
+    "index": "druid-subclass",
+    "name": "Subclasse de Druida",
+    "level": {
+      "index": "druid-3",
+      "url": "/api/2024/classes/druid/levels/3",
+      "name": "Druida 3"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "Você ganha uma subclasse de Druida à sua escolha. A subclasse Círculo da Terra é detalhada após a descrição desta classe. Uma subclasse é uma especialização que concede a você características em determinados níveis de Druida. Pelo resto da sua carreira, você ganha cada uma das características da sua subclasse que sejam do seu nível de Druida ou inferior."
+  },
+  {
+    "index": "druid-ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "level": {
+      "index": "druid-4",
+      "url": "/api/2024/classes/druid/levels/4",
+      "name": "Druida 4"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "Você ganha o talento Incremento no Valor de Habilidade (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. Você ganha esta característica novamente nos níveis 8, 12 e 16 de Druida."
+  },
+  {
+    "index": "druid-wild-resurgence",
+    "name": "Ressurgimento Selvagem",
+    "level": {
+      "index": "druid-5",
+      "url": "/api/2024/classes/druid/levels/5",
+      "name": "Druida 5"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "Uma vez em cada um dos seus turnos, se não tiver mais usos de Forma Selvagem, você pode conceder a si mesmo um uso gastando um espaço de magia (não exige ação).\n  Além disso, você pode gastar um uso de Forma Selvagem (não exige ação) para conceder a si mesmo um espaço de magia de nível 1, mas não pode fazer isso novamente até terminar um Descanso Longo."
+  },
+  {
+    "index": "druid-elemental-fury",
+    "name": "Fúria Elemental",
+    "level": {
+      "index": "druid-7",
+      "url": "/api/2024/classes/druid/levels/7",
+      "name": "Druida 7"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "O poder dos elementos flui através de você. Você ganha uma das seguintes opções à sua escolha.\n  Conjuração Potente. Adicione seu modificador de Sabedoria ao dano que causar com qualquer truque de Druida.\n  Golpe Primitivo. Uma vez em cada um dos seus turnos, quando atingir uma criatura com uma jogada de ataque usando uma arma ou um ataque de forma de Besta na Forma Selvagem, você pode fazer com que o alvo sofra 1d8 de dano extra de Frio, Fogo, Elétrico ou Trovejante (escolha ao acertar)."
+  },
+  {
+    "index": "druid-improved-elemental-fury",
+    "name": "Fúria Elemental Aprimorada",
+    "level": {
+      "index": "druid-15",
+      "url": "/api/2024/classes/druid/levels/15",
+      "name": "Druida 15"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "A opção que você escolheu para Fúria Elemental fica mais poderosa, conforme detalhado abaixo.\n  Conjuração Potente. Quando conjurar um truque de Druida com alcance de 3 metros ou mais, o alcance da magia aumenta em 90 metros.\n  Golpe Primitivo. O dano extra do seu Golpe Primitivo aumenta para 2d8."
+  },
+  {
+    "index": "druid-beast-spells",
+    "name": "Magias Bestiais",
+    "level": {
+      "index": "druid-18",
+      "url": "/api/2024/classes/druid/levels/18",
+      "name": "Druida 18"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "Enquanto usa a Forma Selvagem, você pode conjurar magias na forma de Besta, exceto qualquer magia que tenha um componente Material com custo especificado ou que consuma seu componente Material."
+  },
+  {
+    "index": "druid-epic-boon",
+    "name": "Dádiva Épica",
+    "level": {
+      "index": "druid-19",
+      "url": "/api/2024/classes/druid/levels/19",
+      "name": "Druida 19"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "Você ganha um talento de Dádiva Épica (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. A Dádiva da Viagem Dimensional é recomendada."
+  },
+  {
+    "index": "druid-archdruid",
+    "name": "Arquidruida",
+    "level": {
+      "index": "druid-20",
+      "url": "/api/2024/classes/druid/levels/20",
+      "name": "Druida 20"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "description": "A vitalidade da natureza floresce constantemente dentro de você, concedendo os seguintes benefícios.\n  Forma Selvagem Perene. Sempre que rolar Iniciativa e não tiver mais usos de Forma Selvagem, você recupera um uso gasto dela.\n  Mágico da Natureza. Você pode converter usos de Forma Selvagem em um espaço de magia (não exige ação). Escolha uma quantidade dos seus usos não gastos de Forma Selvagem e converta-os em um único espaço de magia, com cada uso contribuindo com 2 níveis de magia. Por exemplo, se converter dois usos de Forma Selvagem, você produz um espaço de magia de nível 4. Após usar este benefício, você não pode fazer isso novamente até terminar um Descanso Longo.\n  Longevidade. A magia primitiva que você empunha faz com que você envelheça mais lentamente. A cada dez anos que passam, seu corpo envelhece apenas um ano."
+  },
+  {
+    "index": "land-circle-of-the-land-spells",
+    "name": "Magias do Círculo da Terra",
+    "level": {
+      "index": "druid-3",
+      "url": "/api/2024/classes/druid/levels/3",
+      "name": "Druida 3"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "subclass": {
+      "index": "circle-of-the-land",
+      "name": "Círculo da Terra",
+      "url": "/api/2024/subclasses/circle-of-the-land"
+    },
+    "description": "Sempre que terminar um Descanso Longo, escolha um tipo de terra: árida, polar, temperada ou tropical. Consulte a tabela abaixo que corresponde ao tipo escolhido; você tem preparadas as magias listadas para o seu nível de Druida e inferiores.\nTerra Árida\nNível de Druida / Magias de Círculo\n3 / Nublar, Mãos Flamejantes, Raio de Fogo\n5 / Bola de Fogo\n7 / Malogro\n9 / Muralha de Pedra\n\nTerra Polar\nNível de Druida / Magias de Círculo\n3 / Névoa Obscurecente, Imobilizar Pessoa, Raio de Gelo\n5 / Nevasca\n7 / Tempestade de Gelo\n9 / Cone de Frio\n\nTerra Temperada\nNível de Druida / Magias de Círculo\n3 / Passo Nebuloso, Toque Chocante, Sono\n5 / Relâmpago\n7 / Movimentação Livre\n9 / Caminhar em Árvores\n\nTerra Tropical\nNível de Druida / Magias de Círculo\n3 / Espirro Ácido, Raio Nauseante, Teia\n5 / Névoa Fétida\n7 / Metamorfose\n9 / Praga de Insetos"
+  },
+  {
+    "index": "land-lands-aid",
+    "name": "Auxílio da Terra",
+    "level": {
+      "index": "druid-3",
+      "url": "/api/2024/classes/druid/levels/3",
+      "name": "Druida 3"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "subclass": {
+      "index": "circle-of-the-land",
+      "name": "Círculo da Terra",
+      "url": "/api/2024/subclasses/circle-of-the-land"
+    },
+    "description": "Com uma ação Magia, você pode gastar um uso da sua Forma Selvagem e escolher um ponto a até 18 metros de você. Flores que concedem vitalidade e espinhos que drenam a vida aparecem por um momento em uma Esfera com 3 metros de raio centrada nesse ponto. Cada criatura à sua escolha na Esfera deve fazer um teste de resistência de Constituição contra a sua CD de resistência de magia, sofrendo 2d6 de dano necrótico em uma falha ou metade desse dano em um sucesso. Uma criatura à sua escolha nessa área recupera 2d6 Pontos de Vida.\n  O dano e a cura aumentam em 1d6 quando você atingir os níveis 10 (3d6) e 14 (4d6) de Druida."
+  },
+  {
+    "index": "land-natural-recovery",
+    "name": "Recuperação Natural",
+    "level": {
+      "index": "druid-6",
+      "url": "/api/2024/classes/druid/levels/6",
+      "name": "Druida 6"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "subclass": {
+      "index": "circle-of-the-land",
+      "name": "Círculo da Terra",
+      "url": "/api/2024/subclasses/circle-of-the-land"
+    },
+    "description": "Você pode conjurar uma das magias de nível 1 ou superior que tenha preparada da sua característica Magias de Círculo sem gastar um espaço de magia, e deve terminar um Descanso Longo antes de fazer isso novamente.\n  Além disso, quando terminar um Descanso Curto, você pode escolher espaços de magia gastos para recuperar. Os espaços de magia podem ter um nível combinado igual ou menor que a metade do seu nível de Druida (arredondado para cima), e nenhum deles pode ser de nível 6 ou superior. Por exemplo, se você for um Druida de nível 6, pode recuperar até três níveis em espaços de magia. Você pode recuperar um espaço de magia de nível 3, um espaço de magia de nível 2 e um de nível 1, ou três espaços de magia de nível 1. Após recuperar espaços de magia com esta característica, você não pode fazer isso novamente até terminar um Descanso Longo."
+  },
+  {
+    "index": "land-natures-ward",
+    "name": "Proteção da Natureza",
+    "level": {
+      "index": "druid-10",
+      "url": "/api/2024/classes/druid/levels/10",
+      "name": "Druida 10"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "subclass": {
+      "index": "circle-of-the-land",
+      "name": "Círculo da Terra",
+      "url": "/api/2024/subclasses/circle-of-the-land"
+    },
+    "description": "Você é imune à condição Envenenado e tem Resistência a um tipo de dano associado à sua escolha atual de terra na característica Magias de Círculo, como mostrado na tabela Proteção da Natureza.\n\nProteção da Natureza\nTipo de Terra / Resistência\nÁrida / Fogo\nPolar / Frio\nTemperada / Elétrico\nTropical / Veneno"
+  },
+  {
+    "index": "land-natures-sanctuary",
+    "name": "Santuário Natural",
+    "level": {
+      "index": "druid-14",
+      "url": "/api/2024/classes/druid/levels/14",
+      "name": "Druida 14"
+    },
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "subclass": {
+      "index": "circle-of-the-land",
+      "name": "Círculo da Terra",
+      "url": "/api/2024/subclasses/circle-of-the-land"
+    },
+    "description": "Com uma ação Magia, você pode gastar um uso da sua Forma Selvagem e fazer com que árvores e vinhas espectrais apareçam em um Cubo de 4,5 metros no chão a até 36 metros de você. Elas permanecem ali por 1 minuto ou até você ter a condição Incapacitado ou morrer. Você e seus aliados têm Meia Cobertura enquanto estiverem nessa área, e seus aliados ganham a Resistência atual da sua Proteção da Natureza enquanto estiverem lá.\n  Com uma Ação Bônus, você pode mover o Cubo até 18 metros para um solo a até 36 metros de você."
+  },
+  {
+    "index": "fighter-fighting-style",
+    "name": "Estilo de Luta",
+    "level": {
+      "index": "fighter-1",
+      "url": "/api/2024/classes/fighter/levels/1",
+      "name": "Guerreiro 1"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Você aprimorou suas proezas marciais e ganha um talento de Estilo de Luta à sua escolha (veja \"Talentos\"). Defesa é recomendado.\n  Sempre que ganhar um nível de Guerreiro, você pode substituir o talento escolhido por outro talento de Estilo de Luta."
+  },
+  {
+    "index": "fighter-second-wind",
+    "name": "Retomar o Fôlego",
+    "level": {
+      "index": "fighter-1",
+      "url": "/api/2024/classes/fighter/levels/1",
+      "name": "Guerreiro 1"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Você tem uma reserva limitada de vigor físico e mental à qual pode recorrer. Com uma Ação Bônus, você pode usá-la para recuperar Pontos de Vida iguais a 1d10 mais o seu nível de Guerreiro.\n  Você pode usar esta característica duas vezes. Você recupera um uso gasto quando terminar um Descanso Curto e recupera todos os usos gastos quando terminar um Descanso Longo.\n  Quando atingir determinados níveis de Guerreiro, você ganha mais usos desta característica, como mostrado na coluna Retomar o Fôlego da tabela Características de Guerreiro."
+  },
+  {
+    "index": "fighter-weapon-mastery",
+    "name": "Maestria em Arma",
+    "level": {
+      "index": "fighter-1",
+      "url": "/api/2024/classes/fighter/levels/1",
+      "name": "Guerreiro 1"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Seu treinamento com armas permite que você use as propriedades de maestria de três tipos de armas Simples ou Marciais à sua escolha. Sempre que terminar\num Descanso Longo, você pode praticar exercícios com armas e trocar uma dessas escolhas.\n  Quando atingir determinados níveis de Guerreiro, você ganha a habilidade de usar as propriedades de maestria de mais tipos de armas, como mostrado na coluna Maestria em Arma da tabela Características de Guerreiro."
+  },
+  {
+    "index": "fighter-action-surge",
+    "name": "Surto de Ação",
+    "level": {
+      "index": "fighter-2",
+      "url": "/api/2024/classes/fighter/levels/2",
+      "name": "Guerreiro 2"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Você pode se esforçar além dos seus limites normais por um momento. No seu turno, você pode realizar uma ação adicional, exceto a ação Magia.\n  Após usar esta característica, você não pode fazer isso novamente até terminar um Descanso Curto ou Longo. A partir do nível 17, você pode usá-la duas vezes antes de um descanso, mas apenas uma vez por turno."
+  },
+  {
+    "index": "fighter-tactical-mind",
+    "name": "Mente Tática",
+    "level": {
+      "index": "fighter-2",
+      "url": "/api/2024/classes/fighter/levels/2",
+      "name": "Guerreiro 2"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Você tem uma mente voltada para táticas dentro e fora do campo de batalha. Quando falhar em um teste de habilidade, você pode gastar um uso de Retomar o Fôlego para se impulsionar rumo ao sucesso. Em vez de recuperar Pontos de Vida, você rola 1d10 e adiciona o número obtido ao teste de habilidade, potencialmente transformando-o em um sucesso. Se o teste ainda falhar, esse uso de Retomar o Fôlego não é gasto."
+  },
+  {
+    "index": "fighter-subclass",
+    "name": "Subclasse de Guerreiro",
+    "level": {
+      "index": "fighter-3",
+      "url": "/api/2024/classes/fighter/levels/3",
+      "name": "Guerreiro 3"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Você ganha uma subclasse de Guerreiro à sua escolha. A subclasse Campeão é detalhada após a descrição desta classe. Uma subclasse é uma especialização que concede a você características em determinados níveis de Guerreiro. Pelo resto da sua carreira, você ganha cada uma das características da sua subclasse que sejam do seu nível de Guerreiro ou inferior."
+  },
+  {
+    "index": "fighter-ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "level": {
+      "index": "fighter-4",
+      "url": "/api/2024/classes/fighter/levels/4",
+      "name": "Guerreiro 4"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Você ganha o talento Incremento no Valor de Habilidade (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. Você ganha esta característica novamente nos níveis 6, 8, 12, 14 e 16 de Guerreiro."
+  },
+  {
+    "index": "fighter-extra-attack",
+    "name": "Ataque Extra",
+    "level": {
+      "index": "fighter-5",
+      "url": "/api/2024/classes/fighter/levels/5",
+      "name": "Guerreiro 5"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Você pode atacar duas vezes, em vez de uma, sempre que realizar a ação Ataque no seu turno."
+  },
+  {
+    "index": "fighter-tactical-shift",
+    "name": "Deslocamento Tático",
+    "level": {
+      "index": "fighter-5",
+      "url": "/api/2024/classes/fighter/levels/5",
+      "name": "Guerreiro 5"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Sempre que ativar Retomar o Fôlego com uma Ação Bônus, você pode se mover até metade do seu Deslocamento sem provocar Ataques de Oportunidade."
+  },
+  {
+    "index": "fighter-indomitable",
+    "name": "Indomável",
+    "level": {
+      "index": "fighter-9",
+      "url": "/api/2024/classes/fighter/levels/9",
+      "name": "Guerreiro 9"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Se falhar em um teste de resistência, você pode rolá-lo novamente com um bônus igual ao seu nível de Guerreiro. Você deve usar o novo resultado e não pode usar esta característica novamente até terminar um Descanso Longo.\n  Você pode usar esta característica duas vezes antes de um Descanso Longo a partir do nível 13 e três vezes antes de um Descanso Longo a partir do nível 17."
+  },
+  {
+    "index": "fighter-tactical-master",
+    "name": "Mestre Tático",
+    "level": {
+      "index": "fighter-9",
+      "url": "/api/2024/classes/fighter/levels/9",
+      "name": "Guerreiro 9"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Quando atacar com uma arma cuja propriedade de maestria você possa usar, você pode substituir essa propriedade pela propriedade Empurrar, Drenar ou Lentidão para esse ataque."
+  },
+  {
+    "index": "fighter-two-extra-attacks",
+    "name": "Dois Ataques Extras",
+    "level": {
+      "index": "fighter-11",
+      "url": "/api/2024/classes/fighter/levels/11",
+      "name": "Guerreiro 11"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Você pode atacar três vezes, em vez de uma, sempre que realizar a ação Ataque no seu turno."
+  },
+  {
+    "index": "fighter-studied-attacks",
+    "name": "Ataques Estudados",
+    "level": {
+      "index": "fighter-13",
+      "url": "/api/2024/classes/fighter/levels/13",
+      "name": "Guerreiro 13"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Você estuda seus oponentes e aprende com cada ataque que faz. Se fizer uma jogada de ataque contra uma criatura e errar, você tem Vantagem na sua próxima jogada de ataque contra essa criatura antes do final do seu próximo turno."
+  },
+  {
+    "index": "fighter-epic-boon",
+    "name": "Dádiva Épica",
+    "level": {
+      "index": "fighter-19",
+      "url": "/api/2024/classes/fighter/levels/19",
+      "name": "Guerreiro 19"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Você ganha um talento de Dádiva Épica (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. A Dádiva da Proeza em Combate é recomendada."
+  },
+  {
+    "index": "fighter-three-extra-attacks",
+    "name": "Três Ataques Extras",
+    "level": {
+      "index": "fighter-20",
+      "url": "/api/2024/classes/fighter/levels/20",
+      "name": "Guerreiro 20"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "description": "Você pode atacar quatro vezes, em vez de uma, sempre que realizar a ação Ataque no seu turno."
+  },
+  {
+    "index": "champion-improved-critical",
+    "name": "Crítico Aprimorado",
+    "level": {
+      "index": "fighter-3",
+      "url": "/api/2024/classes/fighter/levels/3",
+      "name": "Guerreiro 3"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "subclass": {
+      "index": "champion",
+      "name": "Campeão",
+      "url": "/api/2024/subclasses/champion"
+    },
+    "description": "Suas jogadas de ataque com armas e Ataques Desarmados podem obter um Acerto Crítico com um resultado 19 ou 20 no d20."
+  },
+  {
+    "index": "champion-remarkable-athlete",
+    "name": "Atleta Extraordinário",
+    "level": {
+      "index": "fighter-3",
+      "url": "/api/2024/classes/fighter/levels/3",
+      "name": "Guerreiro 3"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "subclass": {
+      "index": "champion",
+      "name": "Campeão",
+      "url": "/api/2024/subclasses/champion"
+    },
+    "description": "Graças ao seu porte atlético, você tem Vantagem em jogadas de Iniciativa e testes de Força (Atletismo).\n  Além disso, imediatamente após obter um Acerto Crítico, você pode se mover até metade do seu Deslocamento sem provocar Ataques de Oportunidade."
+  },
+  {
+    "index": "champion-additional-fighting-style",
+    "name": "Estilo de Luta Adicional",
+    "level": {
+      "index": "fighter-7",
+      "url": "/api/2024/classes/fighter/levels/7",
+      "name": "Guerreiro 7"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "subclass": {
+      "index": "champion",
+      "name": "Campeão",
+      "url": "/api/2024/subclasses/champion"
+    },
+    "description": "Você ganha outro talento de Estilo de Luta à sua escolha."
+  },
+  {
+    "index": "champion-heroic-warrior",
+    "name": "Guerreiro Heroico",
+    "level": {
+      "index": "fighter-10",
+      "url": "/api/2024/classes/fighter/levels/10",
+      "name": "Guerreiro 10"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "subclass": {
+      "index": "champion",
+      "name": "Campeão",
+      "url": "/api/2024/subclasses/champion"
+    },
+    "description": "A emoção da batalha impulsiona você rumo à vitória. Durante um combate, você pode conceder a si mesmo Inspiração Heroica sempre que começar seu turno sem ela."
+  },
+  {
+    "index": "champion-superior-critical",
+    "name": "Crítico Superior",
+    "level": {
+      "index": "fighter-15",
+      "url": "/api/2024/classes/fighter/levels/15",
+      "name": "Guerreiro 15"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "subclass": {
+      "index": "champion",
+      "name": "Campeão",
+      "url": "/api/2024/subclasses/champion"
+    },
+    "description": "Suas jogadas de ataque com armas e Ataques Desarmados agora podem obter um Acerto Crítico com um resultado de 18 a 20 no d20."
+  },
+  {
+    "index": "champion-survivor",
+    "name": "Sobrevivente",
+    "level": {
+      "index": "fighter-18",
+      "url": "/api/2024/classes/fighter/levels/18",
+      "name": "Guerreiro 18"
+    },
+    "class": {
+      "index": "fighter",
+      "url": "/api/2024/classes/fighter",
+      "name": "Guerreiro"
+    },
+    "subclass": {
+      "index": "champion",
+      "name": "Campeão",
+      "url": "/api/2024/subclasses/champion"
+    },
+    "description": "Você atinge o ápice da resiliência em batalha, recebendo estes benefícios.\n  Desafiar a Morte. Você tem Vantagem em Testes de Resistência contra a Morte. Além disso, quando obtiver de 18 a 20 em um Teste de Resistência contra a Morte, você recebe o benefício de ter obtido um 20.\n  Recuperação Heroica. No começo de cada um dos seus turnos, você recupera Pontos de Vida iguais a 5 mais seu modificador de Constituição se estiver Ensanguentado e tiver pelo menos 1 Ponto de Vida."
+  },
+  {
+    "index": "monk-martial-arts",
+    "name": "Artes Marciais",
+    "level": {
+      "index": "monk-1",
+      "url": "/api/2024/classes/monk/levels/1",
+      "name": "Monge 1"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Sua prática de artes marciais lhe concede o domínio de estilos de combate que usam seu Ataque Desarmado e armas de Monge, que são as seguintes:\n• Armas Simples Corpo a Corpo\n• Armas Marciais Corpo a Corpo que tenham a propriedade Leve\nVocê recebe os seguintes benefícios enquanto estiver desarmado ou empunhando apenas armas de Monge e não estiver vestindo armadura nem empunhando um Escudo.\n  Ataque Desarmado Adicional. Você pode realizar um Ataque Desarmado como uma Ação Bônus.\n  Dado de Artes Marciais. Você pode rolar 1d6 no lugar do dano normal do seu Ataque Desarmado ou das suas armas de Monge. Este dado muda conforme você ganha níveis de Monge, como mostrado na coluna Artes Marciais da tabela Características de Monge.\n  Ataques Destros. Você pode usar seu modificador de Destreza em vez do seu modificador de Força nas jogadas de ataque e de dano dos seus Ataques Desarmados e armas de Monge. Além disso, quando usar a opção Agarrar ou Empurrar do seu Ataque Desarmado, você pode usar seu modificador de Destreza em vez do seu modificador de Força para determinar a CD do teste de resistência.\n"
+  },
+  {
+    "index": "monk-unarmored-defense",
+    "name": "Defesa sem Armadura",
+    "level": {
+      "index": "monk-1",
+      "url": "/api/2024/classes/monk/levels/1",
+      "name": "Monge 1"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Enquanto você não estiver vestindo armadura nem empunhando um Escudo, sua Classe de Armadura base é igual a 10 mais seus modificadores de Destreza e Sabedoria."
+  },
+  {
+    "index": "monk-monks-focus",
+    "name": "Foco do Monge",
+    "level": {
+      "index": "monk-2",
+      "url": "/api/2024/classes/monk/levels/2",
+      "name": "Monge 2"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Seu foco e treinamento marcial permitem que você canalize um poço de energia extraordinária dentro de si. Essa energia é representada por Pontos de Foco. Seu nível de Monge determina a quantidade de pontos que você tem, como mostrado na coluna Pontos de Foco da tabela Características de Monge.\n  Você pode gastar esses pontos para aprimorar ou alimentar certas características de Monge. Você começa conhecendo três dessas características: Rajada de Golpes, Defesa Paciente e Passo do Vento, cada uma detalhada abaixo.\n  Quando você gasta um Ponto de Foco, ele fica indisponível até você terminar um Descanso Curto ou Longo, ao fim do qual você recupera todos os pontos gastos.\n Algumas características que usam Pontos de Foco exigem que o alvo faça um teste de resistência. A CD do teste de resistência é igual a 8 mais seu modificador de Sabedoria e Bônus de Proficiência.\n  Rajada de Golpes. Você pode gastar 1 Ponto de Foco para realizar dois Ataques Desarmados como uma Ação Bônus.\n  Defesa Paciente. Você pode realizar a ação Desengajar como uma Ação Bônus. Como alternativa, você pode gastar 1 Ponto de Foco para realizar as ações Desengajar e Esquivar como uma Ação Bônus.\n  Passo do Vento. Você pode realizar a ação Disparada como uma Ação Bônus. Como alternativa, você pode gastar 1 Ponto de Foco para realizar as ações Desengajar e Disparada\ncomo uma Ação Bônus, e sua distância de salto é dobrada durante o turno."
+  },
+  {
+    "index": "monk-unarmored-movement",
+    "name": "Movimento sem Armadura",
+    "level": {
+      "index": "monk-2",
+      "url": "/api/2024/classes/monk/levels/2",
+      "name": "Monge 2"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Seu deslocamento aumenta em 3 metros enquanto você não estiver vestindo armadura nem empunhando um Escudo. Esse bônus aumenta quando você alcança certos níveis de Monge, como mostrado na tabela Características de Monge."
+  },
+  {
+    "index": "monk-uncanny-metabolism",
+    "name": "Metabolismo Sobrenatural",
+    "level": {
+      "index": "monk-2",
+      "url": "/api/2024/classes/monk/levels/2",
+      "name": "Monge 2"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Quando você rolar Iniciativa, pode recuperar todos os Pontos de Foco gastos. Ao fazer isso, role seu dado de Artes Marciais e recupere uma quantidade de Pontos de Vida igual ao seu nível de Monge mais o número obtido.\n  Após usar esta característica, você não pode usá-la novamente até terminar um Descanso Longo."
+  },
+  {
+    "index": "monk-deflect-attacks",
+    "name": "Defletir Ataques",
+    "level": {
+      "index": "monk-3",
+      "url": "/api/2024/classes/monk/levels/3",
+      "name": "Monge 3"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Quando uma jogada de ataque atingir você e o dano incluir dano de concussão, perfurante ou cortante, você pode usar uma Reação para reduzir o dano total do ataque contra você. A redução é igual a 1d10 mais seu modificador de Destreza e nível de Monge.\n  Se você reduzir o dano a 0, pode gastar 1 Ponto de Foco para redirecionar parte da força do ataque. Se fizer isso, escolha uma criatura que você possa ver a até 1,5 metro de você, se o ataque foi corpo a corpo, ou uma criatura que você possa ver a até 18 metros de você e que não esteja atrás de cobertura total, se o ataque foi à distância. Essa criatura deve ser bem-sucedida em um teste de resistência de Destreza ou sofrerá dano igual a duas rolagens do seu dado de Artes Marciais mais seu modificador de Destreza. O dano é do mesmo tipo causado pelo ataque."
+  },
+  {
+    "index": "monk-subclass",
+    "name": "Subclasse de Monge",
+    "level": {
+      "index": "monk-3",
+      "url": "/api/2024/classes/monk/levels/3",
+      "name": "Monge 3"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Você ganha uma subclasse de Monge à sua escolha. A subclasse Guerreiro da Mão Aberta é detalhada após a descrição desta classe. Uma subclasse é uma especialização que concede a você características em certos níveis de Monge. Pelo resto de sua carreira, você ganha cada uma das características da sua subclasse que sejam do seu nível de Monge ou inferior."
+  },
+  {
+    "index": "monk-ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "level": {
+      "index": "monk-4",
+      "url": "/api/2024/classes/monk/levels/4",
+      "name": "Monge 4"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Você ganha o talento Incremento no Valor de Habilidade (veja \"Talentos\") ou outro talento à sua escolha para o qual você se qualifique. Você ganha esta característica novamente nos níveis 8, 12 e 16 de Monge."
+  },
+  {
+    "index": "monk-slow-fall",
+    "name": "Queda Lenta",
+    "level": {
+      "index": "monk-4",
+      "url": "/api/2024/classes/monk/levels/4",
+      "name": "Monge 4"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Você pode usar uma Reação quando cair para reduzir qualquer dano sofrido pela queda em uma quantidade igual a cinco vezes seu nível de Monge."
+  },
+  {
+    "index": "monk-extra-attack",
+    "name": "Ataque Extra",
+    "level": {
+      "index": "monk-5",
+      "url": "/api/2024/classes/monk/levels/5",
+      "name": "Monge 5"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Você pode atacar duas vezes, em vez de uma, sempre que realizar a ação Ataque no seu turno."
+  },
+  {
+    "index": "monk-stunning-strike",
+    "name": "Ataque Atordoante",
+    "level": {
+      "index": "monk-5",
+      "url": "/api/2024/classes/monk/levels/5",
+      "name": "Monge 5"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Uma vez por turno, quando você atingir uma criatura com uma arma de Monge ou um Ataque Desarmado, pode gastar 1 Ponto de Foco para tentar um ataque atordoante. O alvo deve fazer um teste de resistência de Constituição. Em uma falha, o alvo fica com a condição Atordoado até o começo do seu próximo turno. Em um sucesso, o Deslocamento do alvo é reduzido à metade até o começo do seu próximo turno, e a próxima jogada de ataque feita contra o alvo antes disso tem Vantagem."
+  },
+  {
+    "index": "monk-empowered-strikes",
+    "name": "Golpes Potencializados",
+    "level": {
+      "index": "monk-6",
+      "url": "/api/2024/classes/monk/levels/6",
+      "name": "Monge 6"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Sempre que você causar dano com seu Ataque Desarmado, ele pode causar, à sua escolha, dano de energia ou o tipo de dano normal."
+  },
+  {
+    "index": "monk-evasion",
+    "name": "Evasão",
+    "level": {
+      "index": "monk-7",
+      "url": "/api/2024/classes/monk/levels/7",
+      "name": "Monge 7"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Quando você for submetido a um efeito que permita fazer um teste de resistência de Destreza para sofrer apenas metade do dano, em vez disso você não sofre dano se for bem-sucedido no teste de resistência e sofre apenas metade do dano se falhar.\n  Você não se beneficia desta característica se estiver com a condição Incapacitado."
+  },
+  {
+    "index": "monk-acrobatic-movement",
+    "name": "Movimento Acrobático",
+    "level": {
+      "index": "monk-9",
+      "url": "/api/2024/classes/monk/levels/9",
+      "name": "Monge 9"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Enquanto você não estiver vestindo armadura nem empunhando um Escudo, ganha a capacidade de se mover por superfícies verticais e sobre líquidos no seu turno sem cair durante o movimento."
+  },
+  {
+    "index": "monk-heightened-focus",
+    "name": "Foco Aumentado",
+    "level": {
+      "index": "monk-10",
+      "url": "/api/2024/classes/monk/levels/10",
+      "name": "Monge 10"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Sua Rajada de Golpes, Defesa Paciente e Passo do Vento recebem os seguintes benefícios.\n  Rajada de Golpes. Você pode gastar 1 Ponto de Foco para usar Rajada de Golpes e realizar com ela três Ataques Desarmados em vez de dois.\n  Defesa Paciente. Quando você gasta um Ponto de Foco para usar Defesa Paciente, recebe uma quantidade de Pontos de Vida Temporários igual a duas rolagens do seu dado de Artes Marciais.\n  Passo do Vento. Quando você gasta um Ponto de Foco para usar Passo do Vento, pode escolher uma criatura voluntária a até 1,5 metro de você que seja Grande ou menor. Você move a criatura consigo até o final do seu turno. O movimento da criatura não provoca Ataques de Oportunidade."
+  },
+  {
+    "index": "monk-self-restoration",
+    "name": "Autorrestauração",
+    "level": {
+      "index": "monk-10",
+      "url": "/api/2024/classes/monk/levels/10",
+      "name": "Monge 10"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Por pura força de vontade, você pode remover de si mesmo uma das seguintes condições no\nfinal de cada um dos seus turnos: Enfeitiçado, Amedrontado ou Envenenado.\n  Além disso, ficar sem comida e bebida não lhe causa níveis de Exaustão."
+  },
+  {
+    "index": "monk-deflect-energy",
+    "name": "Defletir Energia",
+    "level": {
+      "index": "monk-13",
+      "url": "/api/2024/classes/monk/levels/13",
+      "name": "Monge 13"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Agora você pode usar sua característica Defletir Ataques contra ataques que causem qualquer tipo de dano, não apenas de Concussão, Perfurante ou Cortante."
+  },
+  {
+    "index": "monk-disciplined-survivor",
+    "name": "Sobrevivente Disciplinado",
+    "level": {
+      "index": "monk-14",
+      "url": "/api/2024/classes/monk/levels/14",
+      "name": "Monge 14"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Sua disciplina física e mental lhe concede proficiência em todos os testes de resistência.\n  Além disso, sempre que você fizer um teste de resistência e falhar, pode gastar 1 Ponto de Foco para rolá-lo novamente, e deve usar o novo resultado."
+  },
+  {
+    "index": "monk-perfect-focus",
+    "name": "Foco Perfeito",
+    "level": {
+      "index": "monk-15",
+      "url": "/api/2024/classes/monk/levels/15",
+      "name": "Monge 15"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Quando você rolar Iniciativa e não usar Metabolismo Sobrenatural, recupera Pontos de Foco gastos até ter 4, caso tenha 3 ou menos."
+  },
+  {
+    "index": "monk-superior-defense",
+    "name": "Defesa Superior",
+    "level": {
+      "index": "monk-18",
+      "url": "/api/2024/classes/monk/levels/18",
+      "name": "Monge 18"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "No começo do seu turno, você pode gastar 3 Pontos de Foco para se fortalecer contra danos por 1 minuto ou até ficar com a condição Incapacitado. Durante esse período, você tem Resistência a todos os tipos de dano, exceto dano de energia."
+  },
+  {
+    "index": "monk-epic-boon",
+    "name": "Dádiva Épica",
+    "level": {
+      "index": "monk-19",
+      "url": "/api/2024/classes/monk/levels/19",
+      "name": "Monge 19"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Você ganha um talento de Dádiva Épica (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. A Dádiva da Ofensiva Irresistível é recomendada."
+  },
+  {
+    "index": "monk-body-and-mind",
+    "name": "Corpo e Mente",
+    "level": {
+      "index": "monk-20",
+      "url": "/api/2024/classes/monk/levels/20",
+      "name": "Monge 20"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "description": "Você desenvolveu seu corpo e mente a novos patamares. Seus valores de Destreza e Sabedoria aumentam em 4, até um máximo de 25."
+  },
+  {
+    "index": "open-hand-technique",
+    "name": "Técnica da Mão Aberta",
+    "level": {
+      "index": "monk-3",
+      "url": "/api/2024/classes/monk/levels/3",
+      "name": "Monge 3"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "subclass": {
+      "index": "warrior-of-the-open-hand",
+      "name": "Guerreiro da Mão Aberta",
+      "url": "/api/2024/subclasses/warrior-of-the-open-hand"
+    },
+    "description": "Sempre que você atingir uma criatura com um ataque concedido pela sua Rajada de Golpes, pode impor um dos seguintes efeitos a esse alvo.\n  Desnortear. O alvo não pode realizar Ataques de Oportunidade até o começo do próximo turno dele.\n  Empurrar. O alvo deve ser bem-sucedido em um teste de resistência de Força ou será empurrado até 4,5 metros para longe de você.\n  Derrubar. O alvo deve ser bem-sucedido em um teste de resistência de Destreza ou ficará com a condição Caído."
+  },
+  {
+    "index": "open-hand-wholeness-of-body",
+    "name": "Integridade Corporal",
+    "level": {
+      "index": "monk-6",
+      "url": "/api/2024/classes/monk/levels/6",
+      "name": "Monge 6"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "subclass": {
+      "index": "warrior-of-the-open-hand",
+      "name": "Guerreiro da Mão Aberta",
+      "url": "/api/2024/subclasses/warrior-of-the-open-hand"
+    },
+    "description": "Você ganha a capacidade de curar a si mesmo. Como uma Ação Bônus, você pode rolar seu dado de Artes Marciais. Você recupera uma quantidade de Pontos de Vida igual ao número obtido mais seu modificador de Sabedoria (mínimo de 1 Ponto de Vida recuperado).\n  Você pode usar esta característica um número de vezes igual ao seu modificador de Sabedoria (mínimo de uma vez), e recupera todos os usos gastos quando terminar um Descanso Longo."
+  },
+  {
+    "index": "open-hand-fleet-step",
+    "name": "Passo Veloz",
+    "level": {
+      "index": "monk-11",
+      "url": "/api/2024/classes/monk/levels/11",
+      "name": "Monge 11"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "subclass": {
+      "index": "warrior-of-the-open-hand",
+      "name": "Guerreiro da Mão Aberta",
+      "url": "/api/2024/subclasses/warrior-of-the-open-hand"
+    },
+    "description": "Quando você realizar uma Ação Bônus diferente de Passo do Vento, também pode usar Passo do Vento imediatamente após essa Ação Bônus."
+  },
+  {
+    "index": "open-hand-quivering-palm",
+    "name": "Palma Vibrante",
+    "level": {
+      "index": "monk-17",
+      "url": "/api/2024/classes/monk/levels/17",
+      "name": "Monge 17"
+    },
+    "class": {
+      "index": "monk",
+      "url": "/api/2024/classes/monk",
+      "name": "Monge"
+    },
+    "subclass": {
+      "index": "warrior-of-the-open-hand",
+      "name": "Guerreiro da Mão Aberta",
+      "url": "/api/2024/subclasses/warrior-of-the-open-hand"
+    },
+    "description": "Você ganha a capacidade de criar vibrações letais no corpo de alguém. Quando atingir uma criatura com um Ataque Desarmado, você pode gastar 4 Pontos de Foco para iniciar essas vibrações imperceptíveis, que duram um número de dias igual ao seu nível de Monge. As vibrações são inofensivas, a menos que você use uma ação para encerrá-las. Como alternativa, quando realizar a ação de Ataque no seu turno, você pode abrir mão de um dos ataques para encerrar as vibrações. Para encerrá-las, você e o alvo devem estar no mesmo plano de existência. Quando você as encerra, o alvo deve fazer um teste de resistência de Constituição, sofrendo 10d12 de dano de energia em uma falha, ou metade desse dano em um sucesso.\n  Você só pode ter uma criatura por vez sob o efeito desta característica. Você pode encerrar as vibrações de forma inofensiva (nenhuma ação é necessária)."
+  },
+  {
+    "index": "paladin-lay-on-hands",
+    "name": "Cura pelas Mãos",
+    "level": {
+      "index": "paladin-1",
+      "url": "/api/2024/classes/paladin/levels/1",
+      "name": "Paladino 1"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Seu toque abençoado pode curar ferimentos. Você tem uma reserva de poder de cura que se renova quando você termina um Descanso Longo. Com essa reserva, você pode restaurar um total de Pontos de Vida igual a cinco vezes seu nível de Paladino.\n  Como uma Ação Bônus, você pode tocar uma criatura (que pode ser você mesmo) e extrair poder da reserva de cura para restaurar uma quantidade de Pontos de Vida dessa criatura, até a quantidade máxima restante na reserva.\n  Você também pode gastar 5 Pontos de Vida da reserva de poder de cura para remover a condição Envenenado da criatura; esses pontos não restauram também Pontos de Vida da criatura."
+  },
+  {
+    "index": "paladin-spellcasting",
+    "name": "Conjuração",
+    "level": {
+      "index": "paladin-1",
+      "url": "/api/2024/classes/paladin/levels/1",
+      "name": "Paladino 1"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Você aprendeu a conjurar magias por meio de oração e meditação. Veja \"Magias\" para as regras de conjuração. As informações abaixo detalham como você usa essas regras com magias de Paladino, que aparecem na lista de magias de Paladino mais adiante na descrição da classe.\n  Espaços de Magia. A tabela Características de Paladino mostra quantos espaços de magia você tem para conjurar suas magias de nível 1+. Você recupera todos os espaços gastos quando terminar um Descanso Longo.\n  Magias Preparadas de Nível 1+. Você prepara a lista de magias de nível 1+ que estão disponíveis para você conjurar com esta característica. Para começar, escolha duas magias de Paladino de nível 1. Heroísmo e Destruição Lancinante são recomendadas.\n  O número de magias na sua lista aumenta conforme você ganha níveis de Paladino, como mostrado na coluna Magias Preparadas da tabela Características de Paladino. Sempre que esse número aumentar, escolha magias de Paladino adicionais até que o número de magias na sua lista corresponda ao número na tabela Características de Paladino. As magias escolhidas devem ser de um nível para o qual você tenha espaços de magia. Por exemplo, se você for um Paladino de nível 5, sua lista de magias preparadas pode incluir seis magias de Paladino de nível 1 ou 2 em qualquer combinação.\n  Se outra característica de Paladino lhe der magias que você sempre tem preparadas, essas magias não contam para o número de magias que você pode preparar com esta característica, mas, fora isso, contam como magias de Paladino para você.\n  Mudando Suas Magias Preparadas. Sempre que terminar um Descanso Longo, você pode substituir uma magia da sua lista por outra magia de Paladino para a qual você tenha espaços de magia.\n  Habilidade de Conjuração. Carisma é sua habilidade de conjuração para suas magias de Paladino.\n  Foco de Conjuração. Você pode usar um Símbolo Sagrado como Foco de Conjuração para suas magias de Paladino."
+  },
+  {
+    "index": "paladin-weapon-mastery",
+    "name": "Maestria em Arma",
+    "level": {
+      "index": "paladin-1",
+      "url": "/api/2024/classes/paladin/levels/1",
+      "name": "Paladino 1"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas à sua escolha com as quais tenha proficiência, como Espadas Longas e Azagaias.\nSempre que terminar um Descanso Longo, você pode mudar os tipos de armas que escolheu. Por exemplo, você poderia passar a usar as propriedades de maestria de Alabardas e Manguais."
+  },
+  {
+    "index": "paladin-fighting-style",
+    "name": "Estilo de Luta",
+    "level": {
+      "index": "paladin-2",
+      "url": "/api/2024/classes/paladin/levels/2",
+      "name": "Paladino 2"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Você ganha um talento de Estilo de Luta à sua escolha (veja \"Talentos\" para os talentos). Em vez de escolher um desses talentos, você pode escolher a opção abaixo.\n  Combatente Abençoado. Você aprende dois truques de Clérigo à sua escolha (veja a seção da classe Clérigo para uma lista de magias de Clérigo). Orientação e Chama Sagrada são recomendados. Os truques escolhidos contam como magias de Paladino para você, e Carisma é sua habilidade de conjuração para eles. Sempre que ganhar um nível de Paladino, você pode substituir um desses truques por outro truque de Clérigo."
+  },
+  {
+    "index": "paladin-paladins-smite",
+    "name": "Destruição do Paladino",
+    "level": {
+      "index": "paladin-2",
+      "url": "/api/2024/classes/paladin/levels/2",
+      "name": "Paladino 2"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Você sempre tem a magia Destruição Divina preparada. Além disso, você pode conjurá-la sem gastar um espaço de magia, mas deve terminar um Descanso Longo antes de poder conjurá-la dessa forma novamente."
+  },
+  {
+    "index": "paladin-channel-divinity",
+    "name": "Canalizar Divindade",
+    "level": {
+      "index": "paladin-3",
+      "url": "/api/2024/classes/paladin/levels/3",
+      "name": "Paladino 3"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Você pode canalizar energia divina diretamente dos Planos Exteriores, usando-a para alimentar efeitos mágicos. Você começa com um desses efeitos: Sentido Divino, descrito abaixo. Outras características de Paladino concedem opções adicionais de efeitos de Canalizar Divindade. Cada vez que usar o Canalizar Divindade desta classe, você escolhe qual efeito desta classe criar.\n  Você pode usar o Canalizar Divindade desta classe duas vezes. Você recupera um dos usos gastos quando terminar um Descanso Curto, e recupera todos os usos gastos quando terminar um Descanso Longo. Você ganha um uso adicional quando alcançar o nível 11 de Paladino.\n  Se um efeito de Canalizar Divindade exigir um teste de resistência, a CD é igual à CD de resistência de magia da característica Conjuração desta classe.\n  Sentido Divino. Como uma Ação Bônus, você pode abrir sua percepção para detectar Celestiais, Corruptores e Mortos-vivos. Pelos próximos 10 minutos ou até ficar com a condição Incapacitado, você sabe a localização de qualquer criatura desses tipos a até 18 metros de você e sabe o tipo de criatura dela. No mesmo raio, você também detecta a presença de qualquer lugar ou objeto que tenha sido consagrado ou profanado, como com a magia Consagrar."
+  },
+  {
+    "index": "paladin-subclass",
+    "name": "Subclasse de Paladino",
+    "level": {
+      "index": "paladin-3",
+      "url": "/api/2024/classes/paladin/levels/3",
+      "name": "Paladino 3"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Você ganha uma subclasse de Paladino à sua escolha. A subclasse Juramento de Devoção é detalhada após a descrição desta classe. Uma subclasse é uma especialização que concede a você características em certos níveis de Paladino. Pelo resto de sua carreira, você ganha cada uma das características da sua subclasse que sejam do seu nível de Paladino ou inferior."
+  },
+  {
+    "index": "paladin-ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "level": {
+      "index": "paladin-4",
+      "url": "/api/2024/classes/paladin/levels/4",
+      "name": "Paladino 4"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Você ganha o talento Incremento no Valor de Habilidade (veja \"Talentos\") ou outro talento à sua escolha para o qual você se qualifique. Você ganha esta característica novamente nos níveis 8, 12 e 16 de Paladino."
+  },
+  {
+    "index": "paladin-extra-attack",
+    "name": "Ataque Extra",
+    "level": {
+      "index": "paladin-5",
+      "url": "/api/2024/classes/paladin/levels/5",
+      "name": "Paladino 5"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Você pode atacar duas vezes, em vez de uma, sempre que realizar a ação Ataque no seu turno."
+  },
+  {
+    "index": "paladin-faithful-steed",
+    "name": "Montaria Fiel",
+    "level": {
+      "index": "paladin-5",
+      "url": "/api/2024/classes/paladin/levels/5",
+      "name": "Paladino 5"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Você pode invocar o auxílio de uma montaria sobrenatural. Você sempre tem a magia Convocar Montaria preparada.\n  Você também pode conjurar a magia uma vez sem gastar um espaço de magia, e recupera a capacidade de fazê-lo quando terminar um Descanso Longo."
+  },
+  {
+    "index": "paladin-aura-of-protection",
+    "name": "Aura de Proteção",
+    "level": {
+      "index": "paladin-6",
+      "url": "/api/2024/classes/paladin/levels/6",
+      "name": "Paladino 6"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Você irradia uma aura protetora e invisível em uma Emanação de 3 metros que se origina em você. A aura fica inativa enquanto você estiver com a condição Incapacitado.\n  Você e seus aliados na aura recebem um bônus nos testes de resistência igual ao seu modificador de Carisma (bônus mínimo de +1).\n  Se outro Paladino estiver presente, uma criatura só pode se beneficiar de uma Aura de Proteção por vez; a criatura escolhe qual aura enquanto estiver nelas."
+  },
+  {
+    "index": "paladin-abjure-foes",
+    "name": "Abjurar Inimigos",
+    "level": {
+      "index": "paladin-9",
+      "url": "/api/2024/classes/paladin/levels/9",
+      "name": "Paladino 9"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Como uma ação Magia, você pode gastar um uso do Canalizar Divindade desta classe para subjugar inimigos com temor. Ao apresentar seu Símbolo Sagrado ou sua arma, você pode escolher como alvo um número de criaturas igual ao seu modificador de Carisma (mínimo de uma criatura) que você possa ver a até 18 metros de você. Cada alvo deve ser bem-sucedido em um teste de resistência de Sabedoria ou ficará com a condição Amedrontado por 1 minuto ou até sofrer qualquer dano. Enquanto estiver Amedrontado dessa forma, um alvo pode fazer apenas uma das seguintes coisas em seus turnos: mover-se, realizar uma ação ou realizar uma Ação Bônus."
+  },
+  {
+    "index": "paladin-aura-of-courage",
+    "name": "Aura de Coragem",
+    "level": {
+      "index": "paladin-10",
+      "url": "/api/2024/classes/paladin/levels/10",
+      "name": "Paladino 10"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Você e seus aliados têm Imunidade à condição Amedrontado enquanto estiverem na sua Aura de Proteção. Se um aliado Amedrontado entrar na aura, essa condição não tem efeito sobre esse aliado enquanto ele estiver nela."
+  },
+  {
+    "index": "paladin-radiant-strikes",
+    "name": "Golpes Radiantes",
+    "level": {
+      "index": "paladin-11",
+      "url": "/api/2024/classes/paladin/levels/11",
+      "name": "Paladino 11"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Seus golpes agora carregam um poder sobrenatural. Quando você atingir um alvo com uma jogada de ataque usando uma arma Corpo a Corpo ou um Ataque Desarmado, o alvo sofre 1d8 de dano radiante extra."
+  },
+  {
+    "index": "paladin-restoring-touch",
+    "name": "Toque Restaurador",
+    "level": {
+      "index": "paladin-14",
+      "url": "/api/2024/classes/paladin/levels/14",
+      "name": "Paladino 14"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Quando você usar Cura pelas Mãos em uma criatura, também pode remover dela uma ou mais das seguintes condições: Cego, Enfeitiçado, Surdo, Amedrontado, Paralisado ou Atordoado. Você deve gastar 5 Pontos de Vida da reserva de cura de Cura pelas Mãos para cada uma dessas condições removidas; esses pontos não restauram também Pontos de Vida da criatura."
+  },
+  {
+    "index": "paladin-aura-expansion",
+    "name": "Expansão de Aura",
+    "level": {
+      "index": "paladin-18",
+      "url": "/api/2024/classes/paladin/levels/18",
+      "name": "Paladino 18"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Sua Aura de Proteção agora é uma Emanação de 9 metros."
+  },
+  {
+    "index": "paladin-epic-boon",
+    "name": "Dádiva Épica",
+    "level": {
+      "index": "paladin-19",
+      "url": "/api/2024/classes/paladin/levels/19",
+      "name": "Paladino 19"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "description": "Você ganha um talento de Dádiva Épica (veja \"Talentos\") ou outro talento à sua escolha para o qual você se qualifique. Dádiva da Visão Verdadeira é recomendada."
+  },
+  {
+    "index": "devotion-oath-of-devotion-spells",
+    "name": "Magias do Juramento de Devoção",
+    "level": {
+      "index": "paladin-3",
+      "url": "/api/2024/classes/paladin/levels/3",
+      "name": "Paladino 3"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "subclass": {
+      "index": "oath-of-devotion",
+      "name": "Juramento de Devoção",
+      "url": "/api/2024/subclasses/oath-of-devotion"
+    },
+    "description": "A magia do seu juramento garante que você sempre tenha certas magias prontas; quando alcançar um nível de Paladino especificado na tabela Magias do Juramento de Devoção, você passa a ter sempre preparadas as magias listadas.\n\nMagias do Juramento de Devoção\nNível de Paladino / Magias\n3 / Proteção contra o Bem e Mal, Escudo da Fé\n5 / Ajuda, Zona da Verdade\n9 / Sinal de Esperança, Dissipar Magia\n13 / Movimentação Livre, Guardião da Fé\n17 / Comunhão, Coluna de Chamas"
+  },
+  {
+    "index": "devotion-sacred-weapon",
+    "name": "Arma Sagrada",
+    "level": {
+      "index": "paladin-3",
+      "url": "/api/2024/classes/paladin/levels/3",
+      "name": "Paladino 3"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "subclass": {
+      "index": "oath-of-devotion",
+      "name": "Juramento de Devoção",
+      "url": "/api/2024/subclasses/oath-of-devotion"
+    },
+    "description": "Quando realizar a ação de Ataque, você pode gastar um uso do seu Canalizar Divindade para imbuir com energia positiva uma arma Corpo a Corpo que esteja segurando. Por 10 minutos ou até usar esta característica novamente, você adiciona seu modificador de Carisma às jogadas de ataque feitas com essa arma (bônus mínimo de +1) e, cada vez que acertar com ela, faz com que cause o tipo de dano normal dela ou dano radiante.\n  A arma também emite luz plena em um raio de 6 metros e penumbra por mais 6 metros.\n  Você pode encerrar este efeito antecipadamente (nenhuma ação é necessária). Este efeito também termina se você não estiver carregando a arma."
+  },
+  {
+    "index": "devotion-aura-of-devotion",
+    "name": "Aura de Devoção",
+    "level": {
+      "index": "paladin-7",
+      "url": "/api/2024/classes/paladin/levels/7",
+      "name": "Paladino 7"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "subclass": {
+      "index": "oath-of-devotion",
+      "name": "Juramento de Devoção",
+      "url": "/api/2024/subclasses/oath-of-devotion"
+    },
+    "description": "Você e seus aliados têm Imunidade à condição Enfeitiçado enquanto estiverem na sua Aura de Proteção. Se um aliado Enfeitiçado entrar na aura, essa condição não tem efeito sobre esse aliado enquanto ele estiver nela."
+  },
+  {
+    "index": "devotion-smite-of-protection",
+    "name": "Destruição Protetora",
+    "level": {
+      "index": "paladin-15",
+      "url": "/api/2024/classes/paladin/levels/15",
+      "name": "Paladino 15"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "subclass": {
+      "index": "oath-of-devotion",
+      "name": "Juramento de Devoção",
+      "url": "/api/2024/subclasses/oath-of-devotion"
+    },
+    "description": "Sua destruição mágica agora irradia energia protetora. Sempre que você conjurar Destruição Divina, você e seus aliados têm meia cobertura enquanto estiverem na sua Aura de Proteção.\nA aura tem esse benefício até o começo do seu próximo turno."
+  },
+  {
+    "index": "devotion-holy-nimbus",
+    "name": "Halo Sagrado",
+    "level": {
+      "index": "paladin-20",
+      "url": "/api/2024/classes/paladin/levels/20",
+      "name": "Paladino 20"
+    },
+    "class": {
+      "index": "paladin",
+      "url": "/api/2024/classes/paladin",
+      "name": "Paladino"
+    },
+    "subclass": {
+      "index": "oath-of-devotion",
+      "name": "Juramento de Devoção",
+      "url": "/api/2024/subclasses/oath-of-devotion"
+    },
+    "description": "Como uma Ação Bônus, você pode imbuir sua Aura de Proteção com poder sagrado, concedendo os benefícios abaixo por 10 minutos ou até encerrá-los (nenhuma ação é necessária). Após usar esta característica, você não pode usá-la novamente até terminar um Descanso Longo. Você também pode restaurar seu uso gastando um espaço de magia de nível 5 (nenhuma ação é necessária).\n  Proteção Sagrada. Você tem Vantagem em qualquer teste de resistência que um Corruptor ou um Morto-vivo o obrigue a fazer.\n  Dano Radiante. Sempre que um inimigo começar o turno dele na aura, essa criatura sofre dano radiante igual ao seu modificador de Carisma mais seu Bônus de Proficiência.\n  Luz Solar. A aura é preenchida com luz plena que é luz solar."
+  },
+  {
+    "index": "ranger-spellcasting",
+    "name": "Conjuração",
+    "level": {
+      "index": "ranger-1",
+      "url": "/api/2024/classes/ranger/levels/1",
+      "name": "Patrulheiro 1"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Você aprendeu a canalizar a essência mágica da natureza para conjurar magias. Veja \"Magias\" para as regras de conjuração. As informações abaixo detalham como você usa essas regras com magias de Patrulheiro, que aparecem na lista de magias de Patrulheiro mais adiante na descrição da classe.\n  Espaços de Magia. A tabela Características de Patrulheiro mostra quantos espaços de magia você tem para conjurar suas magias de nível 1+. Você recupera todos os espaços gastos quando terminar um Descanso Longo.\n  Magias Preparadas de Nível 1+. Você prepara a lista de magias de nível 1+ que estão disponíveis para você conjurar com esta característica. Para começar, escolha duas\nmagias de Patrulheiro de nível 1. Curar Ferimentos e Golpe Constritor são recomendadas.\n  O número de magias na sua lista aumenta conforme você ganha níveis de Patrulheiro, como mostrado na coluna Magias Preparadas da tabela Características de Patrulheiro. Sempre que esse número aumentar, escolha magias de Patrulheiro adicionais até que o número de magias na sua lista corresponda ao número na tabela Características de Patrulheiro. As magias escolhidas devem ser de um nível para o qual você tenha espaços de magia. Por exemplo, se você for um Patrulheiro de nível 5, sua lista de magias preparadas pode incluir seis magias de Patrulheiro de nível 1 ou 2 em qualquer combinação.\n  Se outra característica de Patrulheiro lhe der magias que você sempre tem preparadas, essas magias não contam para o número de magias que você pode preparar com esta característica, mas, fora isso, contam como magias de Patrulheiro para você.\nMudando Suas Magias Preparadas. Sempre que terminar um Descanso Longo, você pode substituir uma magia da sua lista por outra magia de Patrulheiro para a qual você tenha espaços de magia.\n  Habilidade de Conjuração. Sabedoria é sua habilidade de conjuração para suas magias de Patrulheiro.\n  Foco de Conjuração. Você pode usar um Foco Druídico como Foco de Conjuração para suas magias de Patrulheiro."
+  },
+  {
+    "index": "ranger-favored-enemy",
+    "name": "Inimigo Favorito",
+    "level": {
+      "index": "ranger-1",
+      "url": "/api/2024/classes/ranger/levels/1",
+      "name": "Patrulheiro 1"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Você sempre tem a magia Marca do Caçador preparada. Você pode conjurá-la duas vezes sem gastar um espaço de magia, e recupera todos os usos gastos desta capacidade quando terminar um Descanso Longo.\n  O número de vezes que você pode conjurar a magia sem um espaço de magia aumenta quando você alcança certos níveis de Patrulheiro, como mostrado na coluna Inimigo Favorito da tabela Características de Patrulheiro."
+  },
+  {
+    "index": "ranger-weapon-mastery",
+    "name": "Maestria em Arma",
+    "level": {
+      "index": "ranger-1",
+      "url": "/api/2024/classes/ranger/levels/1",
+      "name": "Patrulheiro 1"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas à sua escolha com as quais tenha proficiência, como Arcos Longos e Espadas Curtas.\n  Sempre que terminar um Descanso Longo, você pode mudar os tipos de armas que escolheu. Por exemplo, você poderia passar a usar as propriedades de maestria de Cimitarras e Espadas Longas."
+  },
+  {
+    "index": "ranger-deft-explorer",
+    "name": "Explorador Hábil",
+    "level": {
+      "index": "ranger-2",
+      "url": "/api/2024/classes/ranger/levels/2",
+      "name": "Patrulheiro 2"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Graças às suas viagens, você recebe os seguintes benefícios.\n  Especialização. Escolha uma das suas proficiências em perícias na qual você não tenha Especialização. Você ganha Especialização nessa perícia.\n  Idiomas. Você conhece dois idiomas à sua escolha das tabelas de idiomas em \"Criação de Personagem\"."
+  },
+  {
+    "index": "ranger-fighting-style",
+    "name": "Estilo de Luta",
+    "level": {
+      "index": "ranger-2",
+      "url": "/api/2024/classes/ranger/levels/2",
+      "name": "Patrulheiro 2"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Você ganha um talento de Estilo de Luta à sua escolha (veja \"Talentos\"). Em vez de escolher um desses talentos, você pode escolher a opção abaixo.\n  Combatente Druídico. Você aprende dois truques de Druida à sua escolha (veja a seção da classe Druida para uma lista de magias de Druida). Orientação e Fagulha Estelar são recomendados. Os truques escolhidos contam como magias de Patrulheiro para você, e Sabedoria é sua habilidade de conjuração para eles. Sempre que ganhar um nível de Patrulheiro, você pode substituir um desses truques por outro truque de Druida."
+  },
+  {
+    "index": "ranger-subclass",
+    "name": "Subclasse de Patrulheiro",
+    "level": {
+      "index": "ranger-3",
+      "url": "/api/2024/classes/ranger/levels/3",
+      "name": "Patrulheiro 3"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Você ganha uma subclasse de Patrulheiro à sua escolha. Uma subclasse é uma especialização que concede a você características em certos níveis de Patrulheiro. Pelo resto de sua carreira, você ganha cada uma das características da sua subclasse que sejam do seu nível de Patrulheiro ou inferior."
+  },
+  {
+    "index": "ranger-ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "level": {
+      "index": "ranger-4",
+      "url": "/api/2024/classes/ranger/levels/4",
+      "name": "Patrulheiro 4"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Você ganha o talento Incremento no Valor de Habilidade (veja \"Talentos\") ou outro talento à sua escolha para o qual você se qualifique. Você ganha esta característica novamente nos níveis 8, 12 e 16 de Patrulheiro."
+  },
+  {
+    "index": "ranger-extra-attack",
+    "name": "Ataque Extra",
+    "level": {
+      "index": "ranger-5",
+      "url": "/api/2024/classes/ranger/levels/5",
+      "name": "Patrulheiro 5"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Você pode atacar duas vezes, em vez de uma, sempre que realizar a ação Ataque no seu turno."
+  },
+  {
+    "index": "ranger-roving",
+    "name": "Andarilho",
+    "level": {
+      "index": "ranger-6",
+      "url": "/api/2024/classes/ranger/levels/6",
+      "name": "Patrulheiro 6"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Seu Deslocamento aumenta em 3 metros enquanto você não estiver vestindo armadura Pesada. Você também tem um Deslocamento de Escalada e um Deslocamento de Natação iguais ao seu Deslocamento."
+  },
+  {
+    "index": "ranger-expertise",
+    "name": "Especialização",
+    "level": {
+      "index": "ranger-9",
+      "url": "/api/2024/classes/ranger/levels/9",
+      "name": "Patrulheiro 9"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Escolha duas das suas proficiências em perícias nas quais você não tenha Especialização. Você ganha Especialização nessas perícias."
+  },
+  {
+    "index": "ranger-tireless",
+    "name": "Incansável",
+    "level": {
+      "index": "ranger-10",
+      "url": "/api/2024/classes/ranger/levels/10",
+      "name": "Patrulheiro 10"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Forças primitivas agora ajudam a impulsionar você em suas jornadas, concedendo os seguintes benefícios.\n  Pontos de Vida Temporários. Como uma ação Magia, você pode conceder a si mesmo uma quantidade de Pontos de Vida Temporários igual a 1d8 mais seu modificador de Sabedoria (mínimo de 1). Você pode usar esta ação um número de vezes igual ao seu modificador de Sabedoria (mínimo de uma vez), e recupera todos os usos gastos quando terminar um Descanso Longo.\n  Reduzir Exaustão. Sempre que terminar um Descanso Curto, seu nível de Exaustão, se houver, diminui em 1."
+  },
+  {
+    "index": "ranger-relentless-hunter",
+    "name": "Caçador Implacável",
+    "level": {
+      "index": "ranger-13",
+      "url": "/api/2024/classes/ranger/levels/13",
+      "name": "Patrulheiro 13"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Sofrer dano não pode quebrar sua Concentração em Marca do Caçador."
+  },
+  {
+    "index": "ranger-natures-veil",
+    "name": "Véu da Natureza",
+    "level": {
+      "index": "ranger-14",
+      "url": "/api/2024/classes/ranger/levels/14",
+      "name": "Patrulheiro 14"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Você invoca espíritos da natureza para se ocultar magicamente. Como uma Ação Bônus, você pode conceder a si mesmo a condição Invisível até o final do seu próximo turno.\n  Você pode usar esta característica um número de vezes igual ao seu modificador de Sabedoria (mínimo de uma vez), e recupera todos os usos gastos quando terminar um Descanso Longo."
+  },
+  {
+    "index": "ranger-precise-hunter",
+    "name": "Caçador Preciso",
+    "level": {
+      "index": "ranger-17",
+      "url": "/api/2024/classes/ranger/levels/17",
+      "name": "Patrulheiro 17"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Você tem Vantagem em jogadas de ataque contra a criatura atualmente marcada pela sua Marca do Caçador."
+  },
+  {
+    "index": "ranger-feral-senses",
+    "name": "Sentidos Selvagens",
+    "level": {
+      "index": "ranger-18",
+      "url": "/api/2024/classes/ranger/levels/18",
+      "name": "Patrulheiro 18"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Sua conexão com as forças da natureza lhe concede Percepção às Cegas com um alcance de 9 metros."
+  },
+  {
+    "index": "ranger-epic-boon",
+    "name": "Dádiva Épica",
+    "level": {
+      "index": "ranger-19",
+      "url": "/api/2024/classes/ranger/levels/19",
+      "name": "Patrulheiro 19"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "Você ganha um talento de Dádiva Épica (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. A Dádiva da Viagem Dimensional é recomendada."
+  },
+  {
+    "index": "ranger-foe-slayer",
+    "name": "Matador de Inimigos",
+    "level": {
+      "index": "ranger-20",
+      "url": "/api/2024/classes/ranger/levels/20",
+      "name": "Patrulheiro 20"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "description": "O dado de dano da sua Marca do Caçador é um d10 em vez de um d6."
+  },
+  {
+    "index": "hunter-hunters-lore",
+    "name": "Saber do Caçador",
+    "level": {
+      "index": "ranger-3",
+      "url": "/api/2024/classes/ranger/levels/3",
+      "name": "Patrulheiro 3"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "subclass": {
+      "index": "hunter",
+      "url": "/api/2024/subclasses/hunter",
+      "name": "Caçador"
+    },
+    "description": "Você pode recorrer às forças da natureza para revelar certos pontos fortes e fracos da sua presa. Enquanto uma criatura estiver marcada pela sua Marca do Caçador, você sabe se essa criatura tem quaisquer Imunidades, Resistências ou Vulnerabilidades e, se a criatura tiver alguma, você sabe quais são."
+  },
+  {
+    "index": "hunter-hunters-prey",
+    "name": "Presa do Caçador",
+    "level": {
+      "index": "ranger-3",
+      "url": "/api/2024/classes/ranger/levels/3",
+      "name": "Patrulheiro 3"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "subclass": {
+      "index": "hunter",
+      "url": "/api/2024/subclasses/hunter",
+      "name": "Caçador"
+    },
+    "description": "Você ganha uma das seguintes opções de característica à sua escolha. Sempre que terminar um Descanso Curto ou Longo, você pode substituir a opção escolhida pela outra.\n  Assassino de Colossos. Sua tenacidade pode desgastar até os inimigos mais resilientes. Quando você atingir uma criatura com uma arma, a arma causa 1d8 de dano extra ao alvo se ele tiver perdido quaisquer Pontos de Vida. Você só pode causar esse dano extra uma vez por turno.\n  Destruidor de Hordas. Uma vez em cada um dos seus turnos, quando realizar um ataque com uma arma, você pode realizar outro ataque com a mesma arma contra uma criatura diferente que esteja a até 1,5 metro do alvo original, que esteja dentro do alcance da arma e que você não tenha atacado neste turno."
+  },
+  {
+    "index": "hunter-defensive-tactics",
+    "name": "Táticas Defensivas",
+    "level": {
+      "index": "ranger-7",
+      "url": "/api/2024/classes/ranger/levels/7",
+      "name": "Patrulheiro 7"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "subclass": {
+      "index": "hunter",
+      "url": "/api/2024/subclasses/hunter",
+      "name": "Caçador"
+    },
+    "description": "Você ganha uma das seguintes opções de característica à sua escolha. Sempre que terminar um Descanso Curto ou Longo, você pode substituir a opção escolhida pela outra.\n  Escapar da Horda. Ataques de Oportunidade têm Desvantagem contra você.\n  Defesa contra Ataques Múltiplos. Quando uma criatura atingir você com uma jogada de ataque, essa criatura tem Desvantagem em todas as outras jogadas de ataque contra você neste turno."
+  },
+  {
+    "index": "hunter-superior-hunters-prey",
+    "name": "Presa de Caçador Superior",
+    "level": {
+      "index": "ranger-11",
+      "url": "/api/2024/classes/ranger/levels/11",
+      "name": "Patrulheiro 11"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "subclass": {
+      "index": "hunter",
+      "url": "/api/2024/subclasses/hunter",
+      "name": "Caçador"
+    },
+    "description": "Uma vez por turno, quando você causar dano a uma criatura marcada pela sua Marca do Caçador, também pode causar o dano extra dessa magia a uma criatura diferente que você possa ver a até 9 metros da primeira criatura."
+  },
+  {
+    "index": "hunter-superior-hunters-defense",
+    "name": "Defesa de Caçador Superior",
+    "level": {
+      "index": "ranger-15",
+      "url": "/api/2024/classes/ranger/levels/15",
+      "name": "Patrulheiro 15"
+    },
+    "class": {
+      "index": "ranger",
+      "url": "/api/2024/classes/ranger",
+      "name": "Patrulheiro"
+    },
+    "subclass": {
+      "index": "hunter",
+      "url": "/api/2024/subclasses/hunter",
+      "name": "Caçador"
+    },
+    "description": "Quando sofrer dano, você pode usar uma Reação para conceder a si mesmo Resistência a esse dano e a qualquer outro dano do mesmo tipo até o final do turno atual."
+  },
+  {
+    "index": "rogue-expertise",
+    "name": "Especialização",
+    "level": {
+      "index": "rogue-1",
+      "url": "/api/2024/classes/rogue/levels/1",
+      "name": "Ladino 1"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Você ganha Especialização em duas das suas proficiências em perícias à sua escolha. Prestidigitação e Furtividade são recomendadas se você tiver proficiência nelas.\n No nível 6 de Ladino, você ganha Especialização em mais duas das suas proficiências em perícias à sua escolha."
+  },
+  {
+    "index": "rogue-sneak-attack",
+    "name": "Ataque Furtivo",
+    "level": {
+      "index": "rogue-1",
+      "url": "/api/2024/classes/rogue/levels/1",
+      "name": "Ladino 1"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Você sabe como golpear sutilmente e explorar a distração de um inimigo. Uma vez por turno, você pode causar 1d6 de dano extra a uma criatura que atingir com uma jogada de ataque, se tiver Vantagem na jogada e o ataque usar uma arma com Acuidade ou uma arma À Distância. O tipo do dano extra é o mesmo tipo da arma.\n Você não precisa de Vantagem na jogada de ataque se pelo menos um dos seus aliados estiver a até 1,5 metro do alvo, o aliado não estiver com a condição Incapacitado e você não tiver Desvantagem na jogada de ataque.\n O dano extra aumenta conforme você ganha níveis de Ladino, como mostrado na coluna Ataque Furtivo da tabela Características de Ladino."
+  },
+  {
+    "index": "rogue-thieves-cant",
+    "name": "Gíria de Ladrão",
+    "level": {
+      "index": "rogue-1",
+      "url": "/api/2024/classes/rogue/levels/1",
+      "name": "Ladino 1"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Você aprendeu vários idiomas nas comunidades onde exerceu seus talentos de ladino. Você conhece a Gíria de Ladrão e um outro idioma à sua escolha, que você escolhe das tabelas de idiomas em \"Criação de Personagem\"."
+  },
+  {
+    "index": "rogue-weapon-mastery",
+    "name": "Maestria em Arma",
+    "level": {
+      "index": "rogue-1",
+      "url": "/api/2024/classes/rogue/levels/1",
+      "name": "Ladino 1"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Seu treinamento com armas permite que você use as propriedades de maestria de dois tipos de armas à sua escolha com as quais tenha proficiência, como Adagas e Arcos Curtos.\n Sempre que terminar um Descanso Longo, você pode mudar os tipos de armas que escolheu. Por exemplo, você poderia passar a usar as propriedades de maestria de Cimitarras e Espadas Curtas."
+  },
+  {
+    "index": "rogue-cunning-action",
+    "name": "Ação Ardilosa",
+    "level": {
+      "index": "rogue-2",
+      "url": "/api/2024/classes/rogue/levels/2",
+      "name": "Ladino 2"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Seu raciocínio rápido e agilidade permitem que você se mova e aja rapidamente. No seu turno, você pode realizar uma das seguintes ações como uma Ação Bônus: Disparada, Desengajar ou Esconder."
+  },
+  {
+    "index": "rogue-subclass",
+    "name": "Subclasse de Ladino",
+    "level": {
+      "index": "rogue-3",
+      "url": "/api/2024/classes/rogue/levels/3",
+      "name": "Ladino 3"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Você ganha uma subclasse de Ladino à sua escolha. Uma subclasse é uma especialização que concede a você características em certos níveis de Ladino. Pelo resto de sua carreira, você ganha cada uma das características da sua subclasse que sejam do seu nível de Ladino ou inferior."
+  },
+  {
+    "index": "rogue-steady-aim",
+    "name": "Mira Firme",
+    "level": {
+      "index": "rogue-3",
+      "url": "/api/2024/classes/rogue/levels/3",
+      "name": "Ladino 3"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Como uma Ação Bônus, você concede a si mesmo Vantagem na sua próxima jogada de ataque no turno atual. Você só pode usar esta característica se não tiver se movido durante este turno e, depois de usá-la, seu Deslocamento é 0 até o final do turno atual."
+  },
+  {
+    "index": "rogue-ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "level": {
+      "index": "rogue-4",
+      "url": "/api/2024/classes/rogue/levels/4",
+      "name": "Ladino 4"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Você ganha o talento Incremento no Valor de Habilidade (veja \"Talentos\") ou outro talento à sua escolha para o qual você se qualifique. Você ganha esta característica novamente nos níveis 8, 10, 12 e 16 de Ladino."
+  },
+  {
+    "index": "rogue-cunning-strike",
+    "name": "Golpe Ardiloso",
+    "level": {
+      "index": "rogue-5",
+      "url": "/api/2024/classes/rogue/levels/5",
+      "name": "Ladino 5"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Você desenvolveu maneiras astutas de usar seu Ataque Furtivo. Quando causar dano de Ataque Furtivo, você pode adicionar um dos seguintes efeitos de Golpe Ardiloso.\n Cada efeito tem um custo em dados, que é o número de dados de dano de Ataque Furtivo dos quais você deve abrir mão para adicionar o efeito. Você remove o dado antes de rolar, e o efeito ocorre imediatamente depois que o dano do ataque é causado. Por exemplo, se adicionar o efeito Envenenar, remova 1d6 do dano do Ataque Furtivo antes de rolar.\n Se um efeito de Golpe Ardiloso exigir um teste de resistência, a CD é igual a 8 mais seu modificador de Destreza e Bônus de Proficiência.\n Envenenar (Custo: 1d6). Você adiciona uma toxina ao seu golpe, forçando o alvo a fazer um teste de resistência de Constituição. Em uma falha, o alvo fica com a condição Envenenado por 1 minuto. No final de cada um dos turnos dele, o alvo Envenenado repete o teste de resistência, encerrando o efeito sobre si com um sucesso.\n Para usar este efeito, você deve ter um Kit de Envenenador consigo.\n Rasteira (Custo: 1d6). Se o alvo for Grande ou menor, ele deve ser bem-sucedido em um teste de resistência de Destreza ou ficará com a condição Caído.\n Retirada (Custo: 1d6). Imediatamente após o ataque, você se move até metade do seu Deslocamento sem provocar Ataques de Oportunidade."
+  },
+  {
+    "index": "rogue-uncanny-dodge",
+    "name": "Esquiva Sobrenatural",
+    "level": {
+      "index": "rogue-5",
+      "url": "/api/2024/classes/rogue/levels/5",
+      "name": "Ladino 5"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Quando um atacante que você possa ver atingir você com uma jogada de ataque, você pode usar uma Reação para reduzir à metade o dano do ataque contra você (arredondado para baixo)."
+  },
+  {
+    "index": "rogue-evasion",
+    "name": "Evasão",
+    "level": {
+      "index": "rogue-7",
+      "url": "/api/2024/classes/rogue/levels/7",
+      "name": "Ladino 7"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Você pode se esquivar agilmente de certos perigos.\n Quando for submetido a um efeito que permita fazer um teste de resistência de Destreza para sofrer apenas metade do dano, em vez disso você não sofre dano se for bem-sucedido no teste de resistência e sofre apenas metade do dano se falhar. Você não pode usar esta característica se estiver com a condição Incapacitado."
+  },
+  {
+    "index": "rogue-reliable-talent",
+    "name": "Talento Confiável",
+    "level": {
+      "index": "rogue-7",
+      "url": "/api/2024/classes/rogue/levels/7",
+      "name": "Ladino 7"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Sempre que fizer um teste de habilidade que use uma das suas proficiências em perícias ou ferramentas, você pode tratar um resultado de 9 ou menor no d20 como 10."
+  },
+  {
+    "index": "rogue-improved-cunning-strike",
+    "name": "Golpe Ardiloso Aprimorado",
+    "level": {
+      "index": "rogue-11",
+      "url": "/api/2024/classes/rogue/levels/11",
+      "name": "Ladino 11"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Você pode usar até dois efeitos de Golpe Ardiloso quando causar dano de Ataque Furtivo, pagando o custo em dados de cada efeito."
+  },
+  {
+    "index": "rogue-devious-strikes",
+    "name": "Golpes Traiçoeiros",
+    "level": {
+      "index": "rogue-14",
+      "url": "/api/2024/classes/rogue/levels/14",
+      "name": "Ladino 14"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Você praticou novas maneiras de usar seu Ataque Furtivo de forma traiçoeira. Os seguintes efeitos agora estão entre suas opções de Golpe Ardiloso.\n Aturdir (Custo: 2d6). O alvo deve ser bem-sucedido em um teste de resistência de Constituição ou, no próximo turno dele, poderá fazer apenas uma das seguintes coisas: mover-se ou realizar uma ação ou uma Ação Bônus.\n Nocautear (Custo: 6d6). O alvo deve ser bem-sucedido em um teste de resistência de Constituição ou ficará com a condição Inconsciente por 1 minuto ou até sofrer qualquer dano. O alvo Inconsciente repete o teste de resistência no final de cada um dos turnos dele, encerrando o efeito sobre si com um sucesso.\n Obscurecer (Custo: 3d6). O alvo deve ser bem-sucedido em um teste de resistência de Destreza ou ficará com a condição Cego até o final do próximo turno dele."
+  },
+  {
+    "index": "rogue-slippery-mind",
+    "name": "Mente Escorregadia",
+    "level": {
+      "index": "rogue-15",
+      "url": "/api/2024/classes/rogue/levels/15",
+      "name": "Ladino 15"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Sua mente astuta é excepcionalmente difícil de controlar.\n Você ganha proficiência em testes de resistência de Sabedoria e Carisma."
+  },
+  {
+    "index": "rogue-elusive",
+    "name": "Elusivo",
+    "level": {
+      "index": "rogue-18",
+      "url": "/api/2024/classes/rogue/levels/18",
+      "name": "Ladino 18"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Você é tão evasivo que os atacantes raramente conseguem levar vantagem sobre você. Nenhuma jogada de ataque pode ter Vantagem contra você, a menos que você esteja com a condição Incapacitado."
+  },
+  {
+    "index": "rogue-epic-boon",
+    "name": "Dádiva Épica",
+    "level": {
+      "index": "rogue-19",
+      "url": "/api/2024/classes/rogue/levels/19",
+      "name": "Ladino 19"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Você ganha um talento de Dádiva Épica (veja \"Talentos\") ou outro talento à sua escolha para o qual você se qualifique. Dádiva do Espírito da Noite é recomendada."
+  },
+  {
+    "index": "rogue-stroke-of-luck",
+    "name": "Golpe de Sorte",
+    "level": {
+      "index": "rogue-20",
+      "url": "/api/2024/classes/rogue/levels/20",
+      "name": "Ladino 20"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "description": "Você tem um talento maravilhoso para ter sucesso quando precisa. Se falhar em um Teste de D20, você pode transformar a rolagem em um 20.\n Após usar esta característica, você não pode usá-la novamente até terminar um Descanso Curto ou Longo."
+  },
+  {
+    "index": "thief-fast-hands",
+    "name": "Mãos Rápidas",
+    "level": {
+      "index": "rogue-3",
+      "url": "/api/2024/classes/rogue/levels/3",
+      "name": "Ladino 3"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "subclass": {
+      "index": "thief",
+      "url": "/api/2024/subclasses/thief",
+      "name": "Ladrão"
+    },
+    "description": "Como uma Ação Bônus, você pode fazer uma das seguintes coisas.\n Prestidigitação. Faça um teste de Destreza (Prestidigitação) para abrir uma fechadura ou desarmar uma armadilha com Ferramentas de Ladrão, ou para bater uma carteira.\n Usar um Objeto. Realize a ação Utilizar, ou realize a ação Magia para usar um item mágico que exija essa ação."
+  },
+  {
+    "index": "thief-second-story-work",
+    "name": "Trabalho no Segundo Andar",
+    "level": {
+      "index": "rogue-3",
+      "url": "/api/2024/classes/rogue/levels/3",
+      "name": "Ladino 3"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "subclass": {
+      "index": "thief",
+      "url": "/api/2024/subclasses/thief",
+      "name": "Ladrão"
+    },
+    "description": "Você treinou para chegar a lugares especialmente difíceis de alcançar, o que lhe concede estes benefícios.\n Escalador. Você ganha um Deslocamento de Escalada igual ao seu Deslocamento.\n Saltador. Você pode determinar sua distância de salto usando sua Destreza em vez da sua Força."
+  },
+  {
+    "index": "thief-supreme-sneak",
+    "name": "Furtividade Suprema",
+    "level": {
+      "index": "rogue-9",
+      "url": "/api/2024/classes/rogue/levels/9",
+      "name": "Ladino 9"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "subclass": {
+      "index": "thief",
+      "url": "/api/2024/subclasses/thief",
+      "name": "Ladrão"
+    },
+    "description": "Você ganha a seguinte opção de Golpe Ardiloso.\n Ataque Sorrateiro (Custo: 1d6). Se você tiver a condição Invisível da ação Esconder, este ataque não encerra essa condição em você se você terminar o turno atrás de três quartos de cobertura ou cobertura total."
+  },
+  {
+    "index": "thief-use-magic-device",
+    "name": "Usar Instrumento Mágico",
+    "level": {
+      "index": "rogue-13",
+      "url": "/api/2024/classes/rogue/levels/13",
+      "name": "Ladino 13"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "subclass": {
+      "index": "thief",
+      "url": "/api/2024/subclasses/thief",
+      "name": "Ladrão"
+    },
+    "description": "Você aprendeu a maximizar o uso de itens mágicos, o que lhe concede os seguintes benefícios.\n Sintonia. Você pode se sintonizar com até quatro itens mágicos ao mesmo tempo.\n Cargas. Sempre que usar uma propriedade de item mágico que gaste cargas, role 1d6. Com um resultado 6, você usa a propriedade sem gastar as cargas.\n Pergaminhos. Você pode usar qualquer Pergaminho de Magia, usando Inteligência como sua habilidade de conjuração para a magia. Se a magia for um truque ou uma magia de nível 1, você pode conjurá-la sem risco de falha.\n Se o pergaminho contiver uma magia de nível superior, você deve primeiro ser bem-sucedido em um teste de Inteligência (Arcanismo) (CD 10 mais o nível da magia). Em um sucesso, você conjura a magia do pergaminho. Em uma falha, o pergaminho se desintegra."
+  },
+  {
+    "index": "thief-thiefs-reflexes",
+    "name": "Reflexos de Ladrão",
+    "level": {
+      "index": "rogue-17",
+      "url": "/api/2024/classes/rogue/levels/17",
+      "name": "Ladino 17"
+    },
+    "class": {
+      "index": "rogue",
+      "url": "/api/2024/classes/rogue",
+      "name": "Ladino"
+    },
+    "subclass": {
+      "index": "thief",
+      "url": "/api/2024/subclasses/thief",
+      "name": "Ladrão"
+    },
+    "description": "Você é perito em armar emboscadas e escapar rapidamente do perigo. Você pode realizar dois turnos durante a primeira rodada de qualquer combate. Você realiza seu primeiro turno na sua Iniciativa normal e seu segundo turno na sua Iniciativa menos 10."
+  },
+  {
+    "index": "sorcerer-spellcasting",
+    "name": "Conjuração",
+    "level": {
+      "index": "sorcerer-1",
+      "url": "/api/2024/classes/sorcerer/levels/1",
+      "name": "Feiticeiro 1"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "description": "Valendo-se da sua magia inata, você pode conjurar magias. Veja \"Magias\" para as regras de conjuração. As informações abaixo detalham como você usa essas regras com magias de Feiticeiro, que aparecem na lista de magias de Feiticeiro mais adiante na descrição da classe.\nTruques. Você conhece quatro truques de Feiticeiro à sua escolha. Luz, Prestidigitação, Toque Chocante e Explosão Feiticeira são recomendados. Sempre que ganhar um nível de Feiticeiro, você pode substituir um dos seus truques desta característica por outro truque de Feiticeiro à sua escolha.\nQuando alcançar os níveis 4 e 10 de Feiticeiro, você aprende outro truque de Feiticeiro à sua escolha, como mostrado na coluna Truques da tabela Características de Feiticeiro.\nEspaços de Magia. A tabela Características de Feiticeiro mostra quantos espaços de magia você tem para conjurar suas magias de nível 1+. Você recupera todos os espaços gastos quando terminar um Descanso Longo.\nMagias Preparadas de Nível 1+. Você prepara a lista de magias de nível 1+ que estão disponíveis para você conjurar com esta característica. Para começar, escolha duas magias de Feiticeiro de nível 1. Mãos Flamejantes e Detectar Magia são recomendadas.\nO número de magias na sua lista aumenta conforme você ganha níveis de Feiticeiro, como mostrado na coluna Magias Preparadas da tabela Características de Feiticeiro. Sempre que esse número aumentar, escolha magias de Feiticeiro adicionais até que o número de magias na sua lista corresponda ao número na tabela Características de Feiticeiro. As magias escolhidas devem ser de um nível para o qual você tenha espaços de magia. Por exemplo, se você for um Feiticeiro de nível 3, sua lista de magias preparadas pode incluir seis magias de Feiticeiro de nível 1 ou 2 em qualquer combinação.\nSe outra característica de Feiticeiro lhe der magias que você sempre tem preparadas, essas magias não contam para o número de magias que você pode preparar com esta característica, mas, fora isso, contam como magias de Feiticeiro para você.\nMudando Suas Magias Preparadas. Sempre que ganhar um nível de Feiticeiro, você pode substituir uma magia da sua lista por outra magia de Feiticeiro para a qual você tenha espaços de magia.\nHabilidade de Conjuração. Carisma é sua habilidade de conjuração para suas magias de Feiticeiro.\nFoco de Conjuração. Você pode usar um Foco Arcano como Foco de Conjuração para suas magias de Feiticeiro."
+  },
+  {
+    "index": "sorcerer-innate-sorcery",
+    "name": "Feitiçaria Inata",
+    "level": {
+      "index": "sorcerer-1",
+      "url": "/api/2024/classes/sorcerer/levels/1",
+      "name": "Feiticeiro 1"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "description": "Um evento em seu passado deixou uma marca indelével em você, infundindo-o com uma magia latente. Como uma Ação Bônus, você pode liberar essa magia por 1 minuto, durante o qual recebe os seguintes benefícios: - A CD de resistência das suas magias de Feiticeiro aumenta em 1.\n- Você tem Vantagem nas jogadas de ataque das magias de Feiticeiro que conjurar.\nVocê pode usar esta característica duas vezes, e recupera todos os usos gastos dela quando terminar um Descanso Longo."
+  },
+  {
+    "index": "sorcerer-font-of-magic",
+    "name": "Fonte de Magia",
+    "level": {
+      "index": "sorcerer-2",
+      "url": "/api/2024/classes/sorcerer/levels/2",
+      "name": "Feiticeiro 2"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "description": "Você pode acessar a fonte de magia dentro de si. Essa fonte é representada por Pontos de Feitiçaria, que permitem criar uma variedade de efeitos mágicos.\nVocê tem 2 Pontos de Feitiçaria e ganha mais conforme alcança níveis mais altos, como mostrado na coluna Pontos de Feitiçaria da tabela Características de Feiticeiro. Você não pode ter mais Pontos de Feitiçaria do que o número mostrado na tabela para o seu nível. Você recupera todos os Pontos de Feitiçaria gastos quando terminar um Descanso Longo.\nVocê pode usar seus Pontos de Feitiçaria para alimentar as opções abaixo, além de outras características, como Metamagia, que usam esses pontos.\nConvertendo Espaços de Magia em Pontos de Feitiçaria. Você pode gastar um espaço de magia para receber uma quantidade de Pontos de Feitiçaria igual ao nível do espaço (nenhuma ação é necessária).\nCriando Espaços de Magia. Como uma Ação Bônus, você pode transformar Pontos de Feitiçaria não gastos em um espaço de magia. A tabela Criando Espaços de Magia mostra o custo para criar um espaço de magia de um determinado nível e lista o nível mínimo de Feiticeiro que você precisa ter para criar um espaço. Você não pode criar um espaço de magia de nível superior a 5.\nQualquer espaço de magia criado com esta característica desaparece quando você termina um Descanso Longo.\nCriando Espaços de Magia Nível do Espaço de Magia | Custo em Pontos de Feitiçaria | Nível Mín. de Feiticeiro\n1 | 2 | 2\n2 | 3 | 3\n3 | 5 | 5\n4 | 6 | 7\n5 | 7 | 9"
+  },
+  {
+    "index": "sorcerer-metamagic",
+    "name": "Metamagia",
+    "level": {
+      "index": "sorcerer-2",
+      "url": "/api/2024/classes/sorcerer/levels/2",
+      "name": "Feiticeiro 2"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "description": "Como sua magia flui de dentro, você pode alterar suas magias para atender às suas necessidades; você ganha duas opções de Metamagia à sua escolha de \"Opções de Metamagia\", mais adiante na descrição desta classe. Você usa as opções escolhidas para modificar temporariamente as magias que conjura. Para usar uma opção, você deve gastar o número de Pontos de Feitiçaria que ela custa.\nVocê só pode usar uma opção de Metamagia em uma magia quando a conjura, a menos que uma dessas opções diga o contrário.\nSempre que ganhar um nível de Feiticeiro, você pode substituir uma das suas opções de Metamagia por uma que não conheça. Você ganha mais duas opções no nível 10 de Feiticeiro e mais duas no nível 17 de Feiticeiro."
+  },
+  {
+    "index": "sorcerer-subclass",
+    "name": "Subclasse de Feiticeiro",
+    "level": {
+      "index": "sorcerer-3",
+      "url": "/api/2024/classes/sorcerer/levels/3",
+      "name": "Feiticeiro 3"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "description": "Você ganha uma subclasse de Feiticeiro à sua escolha. A subclasse Feitiçaria Dracônica é detalhada após a descrição desta classe. Uma subclasse é uma especialização que concede a você características em certos níveis de Feiticeiro.\nPelo resto de sua carreira, você ganha cada uma das características da sua subclasse que sejam do seu nível de Feiticeiro ou inferior."
+  },
+  {
+    "index": "sorcerer-ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "level": {
+      "index": "sorcerer-4",
+      "url": "/api/2024/classes/sorcerer/levels/4",
+      "name": "Feiticeiro 4"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "description": "Você ganha o talento Incremento no Valor de Habilidade (veja \"Talentos\") ou outro talento à sua escolha para o qual você se qualifique. Você ganha esta característica novamente nos níveis 8, 12 e 16 de Feiticeiro."
+  },
+  {
+    "index": "sorcerer-sorcerous-restoration",
+    "name": "Restauração Feiticeira",
+    "level": {
+      "index": "sorcerer-5",
+      "url": "/api/2024/classes/sorcerer/levels/5",
+      "name": "Feiticeiro 5"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "description": "Quando terminar um Descanso Curto, você pode recuperar Pontos de Feitiçaria gastos, mas não mais do que um número igual à metade do seu nível de Feiticeiro (arredondado para baixo). Após usar esta característica, você não pode fazê-lo novamente até terminar um Descanso Longo."
+  },
+  {
+    "index": "sorcerer-sorcery-incarnate",
+    "name": "Feitiçaria Encarnada",
+    "level": {
+      "index": "sorcerer-7",
+      "url": "/api/2024/classes/sorcerer/levels/7",
+      "name": "Feiticeiro 7"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "description": "Se você não tiver mais usos de Feitiçaria Inata, pode usá-la se gastar 2 Pontos de Feitiçaria quando realizar a Ação Bônus para ativá-la.\nAlém disso, enquanto sua característica Feitiçaria Inata estiver ativa, você pode usar até duas das suas opções de Metamagia em cada magia que conjurar."
+  },
+  {
+    "index": "sorcerer-epic-boon",
+    "name": "Dádiva Épica",
+    "level": {
+      "index": "sorcerer-19",
+      "url": "/api/2024/classes/sorcerer/levels/19",
+      "name": "Feiticeiro 19"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "description": "Você ganha um talento de Dádiva Épica (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. A Dádiva da Viagem Dimensional é recomendada."
+  },
+  {
+    "index": "sorcerer-arcane-apotheosis",
+    "name": "Apoteose Arcana",
+    "level": {
+      "index": "sorcerer-20",
+      "url": "/api/2024/classes/sorcerer/levels/20",
+      "name": "Feiticeiro 20"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "description": "Enquanto sua característica Feitiçaria Inata estiver ativa, você pode usar uma opção de Metamagia em cada um dos seus turnos sem gastar Pontos de Feitiçaria nela."
+  },
+  {
+    "index": "draconic-sorcery-draconic-resilience",
+    "name": "Resiliência Dracônica",
+    "level": {
+      "index": "sorcerer-3",
+      "url": "/api/2024/classes/sorcerer/levels/3",
+      "name": "Feiticeiro 3"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "subclass": {
+      "index": "draconic-sorcery",
+      "url": "/api/2024/subclasses/draconic-sorcery",
+      "name": "Feitiçaria Dracônica"
+    },
+    "description": "A magia em seu corpo manifesta traços físicos do seu dom dracônico. Seu máximo de Pontos de Vida aumenta em 3, e aumenta em 1 sempre que você ganha outro nível de Feiticeiro.\nPartes do seu corpo também são cobertas por escamas semelhantes às de um dragão. Enquanto você não estiver vestindo armadura, sua Classe de Armadura base é igual a 10 mais seus modificadores de Destreza e Carisma."
+  },
+  {
+    "index": "draconic-sorcery-draconic-spells",
+    "name": "Magias Dracônicas",
+    "level": {
+      "index": "sorcerer-3",
+      "url": "/api/2024/classes/sorcerer/levels/3",
+      "name": "Feiticeiro 3"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "subclass": {
+      "index": "draconic-sorcery",
+      "url": "/api/2024/subclasses/draconic-sorcery",
+      "name": "Feitiçaria Dracônica"
+    },
+    "description": "Quando alcançar um nível de Feiticeiro especificado na tabela Magias Dracônicas, você passa a ter sempre preparadas as magias listadas.\nMagias Dracônicas Nível de Feiticeiro | Magias\n3 | Alterar-se, Orbe Cromática, Comando, Sopro de Dragão\n5 | Medo, Voo\n7 | Olho Arcano, Enfeitiçar Monstro\n9 | Conhecimento Lendário, Convocar Dragão"
+  },
+  {
+    "index": "draconic-sorcery-elemental-affinity",
+    "name": "Afinidade Elemental",
+    "level": {
+      "index": "sorcerer-6",
+      "url": "/api/2024/classes/sorcerer/levels/6",
+      "name": "Feiticeiro 6"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "subclass": {
+      "index": "draconic-sorcery",
+      "url": "/api/2024/subclasses/draconic-sorcery",
+      "name": "Feitiçaria Dracônica"
+    },
+    "description": "Sua magia dracônica tem afinidade com um tipo de dano associado a dragões. Escolha um destes tipos: Ácido, Frio, Fogo, Elétrico ou Veneno.\nVocê tem Resistência a esse tipo de dano e, quando conjurar uma magia que cause dano desse tipo, pode adicionar seu modificador de Carisma a uma jogada de dano dessa magia."
+  },
+  {
+    "index": "draconic-sorcery-dragon-wings",
+    "name": "Asas de Dragão",
+    "level": {
+      "index": "sorcerer-14",
+      "url": "/api/2024/classes/sorcerer/levels/14",
+      "name": "Feiticeiro 14"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "subclass": {
+      "index": "draconic-sorcery",
+      "url": "/api/2024/subclasses/draconic-sorcery",
+      "name": "Feitiçaria Dracônica"
+    },
+    "description": "Como uma Ação Bônus, você pode fazer asas dracônicas surgirem em suas costas. As asas duram 1 hora ou até você dispensá-las (nenhuma ação é necessária). Pela duração, você tem um Deslocamento de Voo de 18 metros.\nApós usar esta característica, você não pode usá-la novamente até terminar um Descanso Longo, a menos que gaste 3 Pontos de Feitiçaria (nenhuma ação é necessária) para restaurar seu uso."
+  },
+  {
+    "index": "draconic-sorcery-dragon-companion",
+    "name": "Companheiro Dracônico",
+    "level": {
+      "index": "sorcerer-18",
+      "url": "/api/2024/classes/sorcerer/levels/18",
+      "name": "Feiticeiro 18"
+    },
+    "class": {
+      "index": "sorcerer",
+      "url": "/api/2024/classes/sorcerer",
+      "name": "Feiticeiro"
+    },
+    "subclass": {
+      "index": "draconic-sorcery",
+      "url": "/api/2024/subclasses/draconic-sorcery",
+      "name": "Feitiçaria Dracônica"
+    },
+    "description": "Você pode conjurar Convocar Dragão sem um componente Material. Você também pode conjurá-la uma vez sem um espaço de magia, e recupera a capacidade de conjurá-la dessa forma quando terminar um Descanso Longo.\nSempre que começar a conjurar a magia, você pode modificá-la para que não exija Concentração. Se fizer isso, a duração da magia passa a ser de 1 minuto nessa conjuração."
+  },
+  {
+    "index": "warlock-eldritch-invocations",
+    "name": "Invocações Místicas",
+    "level": {
+      "index": "warlock-1",
+      "url": "/api/2024/classes/warlock/levels/1",
+      "name": "Bruxo 1"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "description": "Você desenterrou Invocações Místicas, fragmentos de conhecimento proibido que o imbuem com uma habilidade mágica duradoura ou outras lições. Você ganha uma invocação à sua escolha, como o Pacto do Tomo. As invocações são descritas na seção \"Opções de Invocações Místicas\", mais adiante na descrição desta classe.\nPré-requisitos. Se uma invocação tiver um pré-requisito, você deve atendê-lo para aprender essa invocação. Por exemplo, se uma invocação exigir que você seja um Bruxo de nível 5+, você pode selecioná-la quando alcançar o nível 5 de Bruxo.\nSubstituindo e Ganhando Invocações. Sempre que ganhar um nível de Bruxo, você pode substituir uma das suas invocações por outra para a qual você se qualifique. Você não pode substituir uma invocação se ela for um pré-requisito para outra invocação que você tenha.\nQuando ganhar certos níveis de Bruxo, você ganha mais invocações à sua escolha, como mostrado na coluna Invocações da tabela Características de Bruxo.\nVocê não pode escolher a mesma invocação mais de uma vez, a menos que a descrição dela diga o contrário."
+  },
+  {
+    "index": "warlock-pact-magic",
+    "name": "Magia de Pacto",
+    "level": {
+      "index": "warlock-1",
+      "url": "/api/2024/classes/warlock/levels/1",
+      "name": "Bruxo 1"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "description": "Por meio de uma cerimônia oculta, você formou um pacto com uma entidade misteriosa para obter poderes mágicos.\nA entidade é uma voz nas sombras, de identidade incerta, mas a dádiva dela para você é concreta: a capacidade de conjurar magias. Veja \"Magias\" para as regras de conjuração.\nAs informações abaixo detalham como você usa essas regras com magias de Bruxo, que aparecem na lista de magias de Bruxo mais adiante na descrição da classe.\nTruques. Você conhece dois truques de Bruxo à sua escolha. Rajada Mística e Prestidigitação são recomendados.\nSempre que ganhar um nível de Bruxo, você pode substituir um dos seus truques desta característica por outro truque de Bruxo à sua escolha.\nQuando alcançar os níveis 4 e 10 de Bruxo, você aprende outro truque de Bruxo à sua escolha, como mostrado na coluna Truques da tabela Características de Bruxo.\nEspaços de Magia. A tabela Características de Bruxo mostra quantos espaços de magia você tem para conjurar suas magias de Bruxo de níveis 1–5. A tabela também mostra o nível desses espaços, todos do mesmo nível. Você recupera todos os espaços de magia de Magia de Pacto gastos quando terminar um Descanso Curto ou Longo.\nPor exemplo, quando você é um Bruxo de nível 5, você tem dois espaços de magia de nível 3. Para conjurar a magia de nível 1 Enfeitiçar Pessoa, você deve gastar um desses espaços, e a conjura como uma magia de nível 3.\nMagias Preparadas de Nível 1+. Você prepara a lista de magias de nível 1+ que estão disponíveis para você conjurar com esta característica. Para começar, escolha duas magias de Bruxo de nível 1. Enfeitiçar Pessoa e Bruxaria são recomendadas.\nO número de magias na sua lista aumenta conforme você ganha níveis de Bruxo, como mostrado na coluna Magias Preparadas da tabela Características de Bruxo. Sempre que esse número aumentar, escolha magias de Bruxo adicionais até que o número de magias na sua lista corresponda ao número na tabela. As magias escolhidas devem ser de um nível não superior ao mostrado na coluna Nível do Espaço da tabela para o seu nível. Quando alcançar o nível 6, por exemplo, você aprende uma nova magia de Bruxo, que pode ser dos níveis 1–3.\nSe outra característica de Bruxo lhe der magias que você sempre tem preparadas, essas magias não contam para o número de magias que você pode preparar com esta característica, mas, fora isso, contam como magias de Bruxo para você.\nMudando Suas Magias Preparadas. Sempre que ganhar um nível de Bruxo, você pode substituir uma magia da sua lista por outra magia de Bruxo de um nível elegível.\nHabilidade de Conjuração. Carisma é a habilidade de conjuração para suas magias de Bruxo.\nFoco de Conjuração. Você pode usar um Foco Arcano como Foco de Conjuração para suas magias de Bruxo."
+  },
+  {
+    "index": "warlock-magical-cunning",
+    "name": "Astúcia Mágica",
+    "level": {
+      "index": "warlock-2",
+      "url": "/api/2024/classes/warlock/levels/2",
+      "name": "Bruxo 2"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "description": "Você pode realizar um rito esotérico por 1 minuto. Ao final dele, você recupera espaços de magia de Magia de Pacto gastos, mas não mais do que um número igual à metade do seu máximo (arredondado para cima). Após usar esta característica, você não pode fazê-lo novamente até terminar um Descanso Longo."
+  },
+  {
+    "index": "warlock-subclass",
+    "name": "Subclasse de Bruxo",
+    "level": {
+      "index": "warlock-3",
+      "url": "/api/2024/classes/warlock/levels/3",
+      "name": "Bruxo 3"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "description": "Você ganha uma subclasse de Bruxo à sua escolha. A subclasse Patrono Corruptor é detalhada após a descrição desta classe. Uma subclasse é uma especialização que concede a você características em certos níveis de Bruxo. Pelo resto de sua carreira, você ganha cada uma das características da sua subclasse que sejam do seu nível de Bruxo ou inferior."
+  },
+  {
+    "index": "warlock-ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "level": {
+      "index": "warlock-4",
+      "url": "/api/2024/classes/warlock/levels/4",
+      "name": "Bruxo 4"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "description": "Você ganha o talento Incremento no Valor de Habilidade (veja \"Talentos\") ou outro talento à sua escolha para o qual você se qualifique. Você ganha esta característica novamente nos níveis 8, 12 e 16 de Bruxo."
+  },
+  {
+    "index": "warlock-contact-patron",
+    "name": "Contatar Patrono",
+    "level": {
+      "index": "warlock-9",
+      "url": "/api/2024/classes/warlock/levels/9",
+      "name": "Bruxo 9"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "description": "No passado, você normalmente contatava seu patrono por meio de intermediários. Agora você pode se comunicar diretamente; você sempre tem a magia Contato Extraplanar preparada. Com esta característica, você pode conjurar a magia sem gastar um espaço de magia para contatar seu patrono, e é automaticamente bem-sucedido no teste de resistência da magia.\nApós conjurar a magia com esta característica, você não pode fazê-lo dessa forma novamente até terminar um Descanso Longo."
+  },
+  {
+    "index": "warlock-mystic-arcanum",
+    "name": "Arcana Mística",
+    "level": {
+      "index": "warlock-11",
+      "url": "/api/2024/classes/warlock/levels/11",
+      "name": "Bruxo 11"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "description": "Seu patrono lhe concede um segredo mágico chamado arcana. Escolha uma magia de Bruxo de nível 6 como essa arcana.\nVocê pode conjurar sua magia de arcana uma vez sem gastar um espaço de magia, e deve terminar um Descanso Longo antes de poder conjurá-la dessa forma novamente.\nComo mostrado na tabela Características de Bruxo, você ganha outra magia de Bruxo à sua escolha que pode ser conjurada dessa forma quando alcançar os níveis 13 (magia de nível 7), 15 (magia de nível 8) e 17 (magia de nível 9) de Bruxo. Você recupera todos os usos da sua Arcana Mística quando terminar um Descanso Longo.\nSempre que ganhar um nível de Bruxo, você pode substituir uma das suas magias de arcana por outra magia de Bruxo do mesmo nível."
+  },
+  {
+    "index": "warlock-epic-boon",
+    "name": "Dádiva Épica",
+    "level": {
+      "index": "warlock-19",
+      "url": "/api/2024/classes/warlock/levels/19",
+      "name": "Bruxo 19"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "description": "Você ganha um talento de Dádiva Épica (veja \"Talentos\") ou outro talento à sua escolha para o qual você se qualifique. Dádiva do Destino é recomendada."
+  },
+  {
+    "index": "warlock-eldritch-master",
+    "name": "Mestre Místico",
+    "level": {
+      "index": "warlock-20",
+      "url": "/api/2024/classes/warlock/levels/20",
+      "name": "Bruxo 20"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "description": "Quando usar sua característica Astúcia Mágica, você recupera todos os seus espaços de magia de Magia de Pacto gastos."
+  },
+  {
+    "index": "fiend-patron-dark-ones-blessing",
+    "name": "Bênção do Obscuro",
+    "level": {
+      "index": "warlock-3",
+      "url": "/api/2024/classes/warlock/levels/3",
+      "name": "Bruxo 3"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "subclass": {
+      "index": "fiend-patron",
+      "url": "/api/2024/subclasses/fiend-patron",
+      "name": "Patrono Corruptor"
+    },
+    "description": "Quando você reduzir um inimigo a 0 Pontos de Vida, recebe Pontos de Vida Temporários iguais ao seu modificador de Carisma mais seu nível de Bruxo (mínimo de 1 Ponto de Vida Temporário). Você também recebe esse benefício se outra pessoa reduzir a 0 Pontos de Vida um inimigo a até 3 metros de você."
+  },
+  {
+    "index": "fiend-patron-fiend-spells",
+    "name": "Magias de Corruptor",
+    "level": {
+      "index": "warlock-3",
+      "url": "/api/2024/classes/warlock/levels/3",
+      "name": "Bruxo 3"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "subclass": {
+      "index": "fiend-patron",
+      "url": "/api/2024/subclasses/fiend-patron",
+      "name": "Patrono Corruptor"
+    },
+    "description": "A magia do seu patrono garante que você sempre tenha certas magias prontas; quando alcançar um nível de Bruxo especificado na tabela Magias de Corruptor, você passa a ter sempre preparadas as magias listadas.\nMagias de Corruptor Nível de Bruxo | Magias\n3 | Mãos Flamejantes, Comando, Raio Ardente, Sugestão\n5 | Bola de Fogo, Névoa Fétida\n7 | Escudo de Fogo, Muralha de Fogo\n9 | Missão, Praga de Insetos"
+  },
+  {
+    "index": "fiend-patron-dark-ones-own-luck",
+    "name": "Sorte do Próprio Obscuro",
+    "level": {
+      "index": "warlock-6",
+      "url": "/api/2024/classes/warlock/levels/6",
+      "name": "Bruxo 6"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "subclass": {
+      "index": "fiend-patron",
+      "url": "/api/2024/subclasses/fiend-patron",
+      "name": "Patrono Corruptor"
+    },
+    "description": "Você pode recorrer ao seu patrono corruptor para alterar o destino a seu favor. Quando fizer um teste de habilidade ou um teste de resistência, você pode usar esta característica para adicionar 1d10 à sua rolagem. Você pode fazer isso depois de ver a rolagem, mas antes que qualquer efeito dela ocorra.\nVocê pode usar esta característica um número de vezes igual ao seu modificador de Carisma (mínimo de uma vez), mas não pode usá-la mais de uma vez por rolagem. Você recupera todos os usos gastos quando terminar um Descanso Longo."
+  },
+  {
+    "index": "fiend-patron-fiendish-resilience",
+    "name": "Resiliência Corruptora",
+    "level": {
+      "index": "warlock-10",
+      "url": "/api/2024/classes/warlock/levels/10",
+      "name": "Bruxo 10"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "subclass": {
+      "index": "fiend-patron",
+      "url": "/api/2024/subclasses/fiend-patron",
+      "name": "Patrono Corruptor"
+    },
+    "description": "Escolha um tipo de dano, exceto Energia, sempre que terminar um Descanso Curto ou Longo. Você tem Resistência a esse tipo de dano até escolher um diferente com esta característica."
+  },
+  {
+    "index": "fiend-patron-hurl-through-hell",
+    "name": "Lançar no Inferno",
+    "level": {
+      "index": "warlock-14",
+      "url": "/api/2024/classes/warlock/levels/14",
+      "name": "Bruxo 14"
+    },
+    "class": {
+      "index": "warlock",
+      "url": "/api/2024/classes/warlock",
+      "name": "Bruxo"
+    },
+    "subclass": {
+      "index": "fiend-patron",
+      "url": "/api/2024/subclasses/fiend-patron",
+      "name": "Patrono Corruptor"
+    },
+    "description": "Uma vez por turno, quando atingir uma criatura com uma jogada de ataque, você pode tentar transportar instantaneamente o alvo através dos Planos Inferiores. O alvo deve ser bem-sucedido em um teste de resistência de Carisma contra sua CD de resistência de magia, ou o alvo desaparece e é arremessado por uma paisagem de pesadelo. O alvo sofre 8d10 de dano psíquico se não for um Corruptor, e fica com a condição Incapacitado até o final do seu próximo turno, quando retorna ao espaço que ocupava anteriormente ou ao espaço desocupado mais próximo.\nApós usar esta característica, você não pode usá-la novamente até terminar um Descanso Longo, a menos que gaste um espaço de magia de Magia de Pacto (nenhuma ação é necessária) para restaurar seu uso."
+  },
+  {
+    "index": "wizard-spellcasting",
+    "name": "Conjuração",
+    "level": {
+      "index": "wizard-1",
+      "url": "/api/2024/classes/wizard/levels/1",
+      "name": "Mago 1"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "description": "Como estudante de magia arcana, você aprendeu a conjurar magias. Veja \"Magias\" para as regras de conjuração.\nAs informações abaixo detalham como você usa essas regras com magias de Mago, que aparecem na lista de magias de Mago mais adiante na descrição da classe.\nTruques. Você conhece três truques de Mago à sua escolha. Luz, Mãos Mágicas e Raio de Gelo são recomendados.\nSempre que terminar um Descanso Longo, você pode substituir um dos seus truques desta característica por outro truque de Mago à sua escolha.\nQuando alcançar os níveis 4 e 10 de Mago, você aprende outro truque de Mago à sua escolha, como mostrado na coluna Truques da tabela Características de Mago.\nGrimório. Seu aprendizado como mago culminou na criação de um livro único: seu grimório. Ele é um objeto Miúdo que pesa 1,5 kg, contém 100 páginas e só pode ser lido por você ou por alguém que conjure Identificação. Você determina a aparência e os materiais do livro, como um tomo com bordas douradas ou uma coleção de velinos amarrados com barbante.\nO livro contém as magias de nível 1+ que você conhece. Ele começa com seis magias de Mago de nível 1 à sua escolha.\nDetectar Magia, Queda Suave, Armadura Arcana, Mísseis Mágicos, Sono e Onda Trovejante são recomendadas.\nSempre que ganhar um nível de Mago após o 1º, adicione duas magias de Mago à sua escolha ao seu grimório. Cada uma dessas magias deve ser de um nível para o qual você tenha espaços de magia, como mostrado na tabela Características de Mago.\nAs magias são o ápice da pesquisa arcana que você realiza regularmente.\nEspaços de Magia. A tabela Características de Mago mostra quantos espaços de magia você tem para conjurar suas magias de nível 1+. Você recupera todos os espaços gastos quando terminar um Descanso Longo.\nMagias Preparadas de Nível 1+. Você prepara a lista de magias de nível 1+ que estão disponíveis para você conjurar com esta característica. Para isso, escolha quatro magias do seu grimório. As magias escolhidas devem ser de um nível para o qual você tenha espaços de magia.\nO número de magias na sua lista aumenta conforme você ganha níveis de Mago, como mostrado na coluna Magias Preparadas da tabela Características de Mago. Sempre que esse número aumentar, escolha magias de Mago adicionais até que o número de magias na sua lista corresponda ao número na tabela. As magias escolhidas devem ser de um nível para o qual você tenha espaços de magia. Por exemplo, se você for um Mago de nível 3, sua lista de magias preparadas pode incluir seis magias de níveis 1 e 2 em qualquer combinação, escolhidas do seu grimório.\nSe outra característica de Mago lhe der magias que você sempre tem preparadas, essas magias não contam para o número de magias que você pode preparar com esta característica, mas, fora isso, contam como magias de Mago para você.\nMudando Suas Magias Preparadas. Sempre que terminar um Descanso Longo, você pode mudar sua lista de magias preparadas, substituindo quaisquer magias nela por magias do seu grimório.\nHabilidade de Conjuração. Inteligência é sua habilidade de conjuração para suas magias de Mago.\nFoco de Conjuração. Você pode usar um Foco Arcano ou seu grimório como Foco de Conjuração para suas magias de Mago."
+  },
+  {
+    "index": "wizard-ritual-adept",
+    "name": "Adepto de Rituais",
+    "level": {
+      "index": "wizard-1",
+      "url": "/api/2024/classes/wizard/levels/1",
+      "name": "Mago 1"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "description": "Você pode conjurar qualquer magia como um Ritual se essa magia tiver o descritor Ritual e estiver no seu grimório. Você não precisa ter a magia preparada, mas deve ler do livro para conjurar uma magia dessa forma."
+  },
+  {
+    "index": "wizard-arcane-recovery",
+    "name": "Recuperação Arcana",
+    "level": {
+      "index": "wizard-1",
+      "url": "/api/2024/classes/wizard/levels/1",
+      "name": "Mago 1"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "description": "Você pode recuperar parte da sua energia mágica estudando seu grimório. Quando terminar um Descanso Curto, você pode escolher espaços de magia gastos para recuperar.\nOs espaços de magia podem ter um nível combinado igual a no máximo metade do seu nível de Mago (arredondado para cima), e nenhum dos espaços pode ser de nível 6 ou superior.\nPor exemplo, se você for um Mago de nível 4, pode recuperar até dois níveis de espaços de magia, recuperando um espaço de magia de nível 2 ou dois espaços de magia de nível 1.\nApós usar esta característica, você não pode fazê-lo novamente até terminar um Descanso Longo."
+  },
+  {
+    "index": "wizard-scholar",
+    "name": "Erudito",
+    "level": {
+      "index": "wizard-2",
+      "url": "/api/2024/classes/wizard/levels/2",
+      "name": "Mago 2"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "description": "Enquanto estudava magia, você também se especializou em outro campo de estudo. Escolha uma das seguintes perícias na qual você tenha proficiência: Arcanismo, História, Investigação, Medicina, Natureza ou Religião.\nVocê tem Especialização na perícia escolhida."
+  },
+  {
+    "index": "wizard-subclass",
+    "name": "Subclasse de Mago",
+    "level": {
+      "index": "wizard-3",
+      "url": "/api/2024/classes/wizard/levels/3",
+      "name": "Mago 3"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "description": "Você ganha uma subclasse de Mago à sua escolha. A subclasse Evocador é detalhada após a descrição desta classe.\nUma subclasse é uma especialização que concede a você características em certos níveis de Mago. Pelo resto de sua carreira, você ganha cada uma das características da sua subclasse que sejam do seu nível de Mago ou inferior."
+  },
+  {
+    "index": "wizard-ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "level": {
+      "index": "wizard-4",
+      "url": "/api/2024/classes/wizard/levels/4",
+      "name": "Mago 4"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "description": "Você ganha o talento Incremento no Valor de Habilidade (veja \"Talentos\") ou outro talento à sua escolha para o qual você se qualifique. Você ganha esta característica novamente nos níveis 8, 12 e 16 de Mago."
+  },
+  {
+    "index": "wizard-memorize-spell",
+    "name": "Memorizar Magia",
+    "level": {
+      "index": "wizard-5",
+      "url": "/api/2024/classes/wizard/levels/5",
+      "name": "Mago 5"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "description": "Sempre que terminar um Descanso Curto, você pode estudar seu grimório e substituir uma das magias de Mago de nível 1+ que preparou para sua característica Conjuração por outra magia de nível 1+ do livro."
+  },
+  {
+    "index": "wizard-spell-mastery",
+    "name": "Maestria em Magia",
+    "level": {
+      "index": "wizard-18",
+      "url": "/api/2024/classes/wizard/levels/18",
+      "name": "Mago 18"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "description": "Você alcançou tal maestria sobre certas magias que pode conjurá-las à vontade. Escolha uma magia de nível 1 e uma de nível 2 no seu grimório que tenham tempo de conjuração de uma ação. Você sempre tem essas magias preparadas e pode conjurá-las no nível mais baixo delas sem gastar um espaço de magia. Para conjurar qualquer uma delas em um nível superior, você deve gastar um espaço de magia.\nSempre que terminar um Descanso Longo, você pode estudar seu grimório e substituir uma dessas magias por uma magia elegível do mesmo nível do livro."
+  },
+  {
+    "index": "wizard-epic-boon",
+    "name": "Dádiva Épica",
+    "level": {
+      "index": "wizard-19",
+      "url": "/api/2024/classes/wizard/levels/19",
+      "name": "Mago 19"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "description": "Você ganha um talento de Dádiva Épica (veja \"Talentos\") ou outro talento à sua escolha para o qual se qualifique. A Dádiva da Recordação Magia é recomendada."
+  },
+  {
+    "index": "wizard-signature-spells",
+    "name": "Assinaturas Mágicas",
+    "level": {
+      "index": "wizard-20",
+      "url": "/api/2024/classes/wizard/levels/20",
+      "name": "Mago 20"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "description": "Escolha duas magias de nível 3 no seu grimório como suas assinaturas mágicas. Você sempre tem essas magias preparadas e pode conjurar cada uma delas uma vez no nível 3 sem gastar um espaço de magia. Quando fizer isso, você não pode conjurá-las dessa forma novamente até terminar um Descanso Curto ou Longo. Para conjurar qualquer uma delas em um nível superior, você deve gastar um espaço de magia."
+  },
+  {
+    "index": "evoker-evocation-savant",
+    "name": "Especialista em Evocação",
+    "level": {
+      "index": "wizard-3",
+      "url": "/api/2024/classes/wizard/levels/3",
+      "name": "Mago 3"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "subclass": {
+      "index": "evoker",
+      "url": "/api/2024/subclasses/evoker",
+      "name": "Evocador"
+    },
+    "description": "Escolha duas magias de Mago da escola de Evocação, cada uma delas de no máximo nível 2, e adicione-as ao seu grimório gratuitamente.\nAlém disso, sempre que ganhar acesso a um novo nível de espaços de magia nesta classe, você pode adicionar gratuitamente uma magia de Mago da escola de Evocação ao seu grimório. A magia escolhida deve ser de um nível para o qual você tenha espaços de magia."
+  },
+  {
+    "index": "evoker-potent-cantrip",
+    "name": "Truque Potente",
+    "level": {
+      "index": "wizard-3",
+      "url": "/api/2024/classes/wizard/levels/3",
+      "name": "Mago 3"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "subclass": {
+      "index": "evoker",
+      "url": "/api/2024/subclasses/evoker",
+      "name": "Evocador"
+    },
+    "description": "Seus truques que causam dano afetam até mesmo criaturas que evitam o grosso do efeito. Quando você conjurar um truque em uma criatura e errar a jogada de ataque, ou o alvo for bem-sucedido em um teste de resistência contra o truque, o alvo sofre metade do dano do truque (se houver), mas não sofre nenhum efeito adicional do truque."
+  },
+  {
+    "index": "evoker-sculpt-spells",
+    "name": "Esculpir Magias",
+    "level": {
+      "index": "wizard-6",
+      "url": "/api/2024/classes/wizard/levels/6",
+      "name": "Mago 6"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "subclass": {
+      "index": "evoker",
+      "url": "/api/2024/subclasses/evoker",
+      "name": "Evocador"
+    },
+    "description": "Você pode criar bolsões de relativa segurança dentro dos efeitos das suas evocações. Quando conjurar uma magia de Evocação que afete outras criaturas que você possa ver, você pode escolher um número delas igual a 1 mais o nível da magia. As criaturas escolhidas são automaticamente bem-sucedidas nos testes de resistência contra a magia e não sofrem dano se normalmente sofreriam metade do dano em um sucesso."
+  },
+  {
+    "index": "evoker-empowered-evocation",
+    "name": "Evocação Potencializada",
+    "level": {
+      "index": "wizard-10",
+      "url": "/api/2024/classes/wizard/levels/10",
+      "name": "Mago 10"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "subclass": {
+      "index": "evoker",
+      "url": "/api/2024/subclasses/evoker",
+      "name": "Evocador"
+    },
+    "description": "Sempre que conjurar uma magia de Mago da escola de Evocação, você pode adicionar seu modificador de Inteligência a uma jogada de dano dessa magia."
+  },
+  {
+    "index": "evoker-overchannel",
+    "name": "Sobrecanalizar",
+    "level": {
+      "index": "wizard-14",
+      "url": "/api/2024/classes/wizard/levels/14",
+      "name": "Mago 14"
+    },
+    "class": {
+      "index": "wizard",
+      "url": "/api/2024/classes/wizard",
+      "name": "Mago"
+    },
+    "subclass": {
+      "index": "evoker",
+      "url": "/api/2024/subclasses/evoker",
+      "name": "Evocador"
+    },
+    "description": "Você pode aumentar o poder das suas magias. Quando conjurar uma magia de Mago com um espaço de magia de níveis 1–5 que cause dano, você pode causar o dano máximo com essa magia no turno em que a conjurar.\nNa primeira vez que fizer isso, você não sofre nenhum efeito adverso.\nSe usar esta característica novamente antes de terminar um Descanso Longo, você sofre 2d12 de dano necrótico para cada nível do espaço de magia imediatamente após conjurá-la.\nEste dano ignora Resistência e Imunidade.\nCada vez que usar esta característica novamente antes de terminar um Descanso Longo, o dano necrótico por nível de magia aumenta em 1d12."
+  }
+]
