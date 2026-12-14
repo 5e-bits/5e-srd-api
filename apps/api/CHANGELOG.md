@@ -5,6 +5,16 @@
 
 * **api:** set up Sentry releases ([#1337](https://github.com/5e-bits/5e-srd-api/issues/1337)) ([0d07384](https://github.com/5e-bits/5e-srd-api/commit/0d073848f9378bc711c412e87184377ab864c141))
 
+## [7.3.11](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.10...5e-srd-api-v7.3.11) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump @sentry/node from 11.24.0 to 11.25.0 in the sentry group ([#1561](https://github.com/5e-bits/5e-srd-api/issues/1561)) ([1c0134a](https://github.com/5e-bits/5e-srd-api/commit/1c0134a209119b3cb6bbc0152dbcebbba6d75ec6))
+* **deps:** bump @typegoose/typegoose from 13.5.0 to 13.6.0 ([#1566](https://github.com/5e-bits/5e-srd-api/issues/1566)) ([c80d924](https://github.com/5e-bits/5e-srd-api/commit/c80d9248e6b46e219664251963f622711039c5db))
+* **deps:** bump mongoose from 9.13.1 to 9.13.2 ([#1552](https://github.com/5e-bits/5e-srd-api/issues/1552)) ([191b581](https://github.com/5e-bits/5e-srd-api/commit/191b581ffd28498cb238d2a1504cf2835ae28097))
+* **deps:** bump mongoose from 9.13.2 to 9.13.3 ([#1564](https://github.com/5e-bits/5e-srd-api/issues/1564)) ([72b48bb](https://github.com/5e-bits/5e-srd-api/commit/72b48bb8531956ed9cdc51ab1fdf185fc79545e3))
+
 ## [7.3.10](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.9...5e-srd-api-v7.3.10) (2026-12-09)
 
 
