@@ -16,7 +16,6 @@ publicHoistPattern:
 overrides:
   '@graphql-tools/utils@>=12.0.0 <12.0.2': ^12.0.2
   'ajv@>=8.0.0 <8.18.0': ^8.18.0
-  'graphql-scalars@>=1.24.1 <=2.0.0': ^2.0.1
   'js-yaml@>=4.0.0 <4.3.2': ^4.3.2
   'lodash@>=4.0.0 <4.18.1': ^4.18.1
   'minimatch@>=11.0.0 <11.0.10': ^11.0.10

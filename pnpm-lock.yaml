@@ -165,7 +165,6 @@ settings:
 overrides:
   '@graphql-tools/utils@>=12.0.0 <12.0.2': ^12.0.2
   ajv@>=8.0.0 <8.18.0: ^8.18.0
-  graphql-scalars@>=1.24.1 <=2.0.0: ^2.0.1
   js-yaml@>=4.0.0 <4.3.2: ^4.3.2
   lodash@>=4.0.0 <4.18.1: ^4.18.1
   minimatch@>=11.0.0 <11.0.10: ^11.0.10
@@ -208,6 +207,9 @@ importers:
       graphql-depth-limit:
         specifier: ^1.1.0
         version: 1.1.0(graphql@16.15.0)
+      graphql-scalars:
+        specifier: ^2.0.1
+        version: 2.0.1(graphql@16.15.0)
       mongoose:
         specifier: 9.13.3
         version: 9.13.3
@@ -8466,7 +8468,7 @@ packages:
     peerDependencies:
       class-validator: '>=0.14.3'
       graphql: ^16.12.0
-      graphql-scalars: ^2.0.1
+      graphql-scalars: ^1.25.0
     peerDependenciesMeta:
       class-validator:
         optional: true
