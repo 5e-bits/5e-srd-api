@@ -1,0 +1,182 @@
+[
+  {
+    "index": "acrobatics",
+    "name": "Acrobacia",
+    "description": "Manter-se de pé em uma situação difícil ou realizar uma manobra acrobática.",
+    "ability_score": {
+      "index": "dex",
+      "name": "DES",
+      "url": "/api/2024/ability-scores/dex"
+    }
+  },
+  {
+    "index": "animal-handling",
+    "name": "Adestrar Animais",
+    "description": "Acalmar ou treinar um animal, ou fazer com que um animal se comporte de determinada maneira.",
+    "ability_score": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    }
+  },
+  {
+    "index": "arcana",
+    "name": "Arcanismo",
+    "description": "Lembrar conhecimentos sobre magias, itens mágicos e os planos da existência.",
+    "ability_score": {
+      "index": "int",
+      "name": "INT",
+      "url": "/api/2024/ability-scores/int"
+    }
+  },
+  {
+    "index": "athletics",
+    "name": "Atletismo",
+    "description": "Saltar mais longe que o normal, manter-se à tona em águas revoltas ou quebrar algo.",
+    "ability_score": {
+      "index": "str",
+      "name": "FOR",
+      "url": "/api/2024/ability-scores/str"
+    }
+  },
+  {
+    "index": "deception",
+    "name": "Enganação",
+    "description": "Contar uma mentira convincente ou usar um disfarce de forma convincente.",
+    "ability_score": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    }
+  },
+  {
+    "index": "history",
+    "name": "História",
+    "description": "Lembrar conhecimentos sobre eventos históricos, pessoas, nações e culturas.",
+    "ability_score": {
+      "index": "int",
+      "name": "INT",
+      "url": "/api/2024/ability-scores/int"
+    }
+  },
+  {
+    "index": "insight",
+    "name": "Intuição",
+    "description": "Discernir o humor e as intenções de uma pessoa.",
+    "ability_score": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    }
+  },
+  {
+    "index": "intimidation",
+    "name": "Intimidação",
+    "description": "Impressionar ou ameaçar alguém para que faça o que você quer.",
+    "ability_score": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    }
+  },
+  {
+    "index": "investigation",
+    "name": "Investigação",
+    "description": "Encontrar informações obscuras em livros ou deduzir como algo funciona.",
+    "ability_score": {
+      "index": "int",
+      "name": "INT",
+      "url": "/api/2024/ability-scores/int"
+    }
+  },
+  {
+    "index": "medicine",
+    "name": "Medicina",
+    "description": "Diagnosticar uma doença ou determinar o que matou alguém recentemente.",
+    "ability_score": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    }
+  },
+  {
+    "index": "nature",
+    "name": "Natureza",
+    "description": "Lembrar conhecimentos sobre terrenos, plantas, animais e clima.",
+    "ability_score": {
+      "index": "int",
+      "name": "INT",
+      "url": "/api/2024/ability-scores/int"
+    }
+  },
+  {
+    "index": "perception",
+    "name": "Percepção",
+    "description": "Usando uma combinação de sentidos, perceber algo que passaria facilmente despercebido.",
+    "ability_score": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    }
+  },
+  {
+    "index": "performance",
+    "name": "Atuação",
+    "description": "Atuar, contar uma história, tocar música ou dançar.",
+    "ability_score": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    }
+  },
+  {
+    "index": "persuasion",
+    "name": "Persuasão",
+    "description": "Convencer alguém de algo com honestidade e gentileza.",
+    "ability_score": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    }
+  },
+  {
+    "index": "religion",
+    "name": "Religião",
+    "description": "Lembrar conhecimentos sobre deuses, rituais religiosos e símbolos sagrados.",
+    "ability_score": {
+      "index": "int",
+      "name": "INT",
+      "url": "/api/2024/ability-scores/int"
+    }
+  },
+  {
+    "index": "sleight-of-hand",
+    "name": "Prestidigitação",
+    "description": "Bater uma carteira, ocultar um objeto na mão ou fazer truques de prestidigitação.",
+    "ability_score": {
+      "index": "dex",
+      "name": "DES",
+      "url": "/api/2024/ability-scores/dex"
+    }
+  },
+  {
+    "index": "stealth",
+    "name": "Furtividade",
+    "description": "Passar despercebido movendo-se em silêncio e escondendo-se atrás das coisas.",
+    "ability_score": {
+      "index": "dex",
+      "name": "DES",
+      "url": "/api/2024/ability-scores/dex"
+    }
+  },
+  {
+    "index": "survival",
+    "name": "Sobrevivência",
+    "description": "Seguir rastros, forragear, encontrar uma trilha ou evitar perigos naturais.",
+    "ability_score": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    }
+  }
+]
