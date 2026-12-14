@@ -1,0 +1,1612 @@
+[
+  {
+    "index": "darkvision",
+    "races": [
+      {
+        "index": "dwarf",
+        "name": "Anão",
+        "url": "/api/2014/races/dwarf"
+      },
+      {
+        "index": "elf",
+        "name": "Elfo",
+        "url": "/api/2014/races/elf"
+      },
+      {
+        "index": "gnome",
+        "name": "Gnomo",
+        "url": "/api/2014/races/gnome"
+      },
+      {
+        "index": "half-elf",
+        "name": "Meio-Elfo",
+        "url": "/api/2014/races/half-elf"
+      },
+      {
+        "index": "half-orc",
+        "name": "Meio-Orc",
+        "url": "/api/2014/races/half-orc"
+      },
+      {
+        "index": "tiefling",
+        "name": "Tiefling",
+        "url": "/api/2014/races/tiefling"
+      }
+    ],
+    "name": "Visão no Escuro",
+    "desc": [
+      "Você tem visão superior no escuro e na penumbra. Você enxerga na penumbra a até 18 metros de você como se fosse luz plena, e na escuridão como se fosse penumbra. Você não distingue cores no escuro, apenas tons de cinza."
+    ]
+  },
+  {
+    "index": "dwarven-resilience",
+    "races": [
+      {
+        "index": "dwarf",
+        "name": "Anão",
+        "url": "/api/2014/races/dwarf"
+      }
+    ],
+    "name": "Resiliência Anã",
+    "desc": [
+      "Você tem vantagem em testes de resistência contra veneno e tem resistência a dano de veneno."
+    ]
+  },
+  {
+    "index": "dwarven-combat-training",
+    "races": [
+      {
+        "index": "dwarf",
+        "name": "Anão",
+        "url": "/api/2014/races/dwarf"
+      }
+    ],
+    "name": "Treinamento Anão em Combate",
+    "desc": [
+      "Você tem proficiência com o machado de batalha, a machadinha, o martelo leve e o martelo de guerra."
+    ],
+    "proficiencies": [
+      {
+        "index": "battleaxes",
+        "name": "Machados de Batalha",
+        "url": "/api/2014/proficiencies/battleaxes"
+      },
+      {
+        "index": "handaxes",
+        "name": "Machadinhas",
+        "url": "/api/2014/proficiencies/handaxes"
+      },
+      {
+        "index": "light-hammers",
+        "name": "Martelos leves",
+        "url": "/api/2014/proficiencies/light-hammers"
+      },
+      {
+        "index": "warhammers",
+        "name": "Martelos de Guerra",
+        "url": "/api/2014/proficiencies/warhammers"
+      }
+    ]
+  },
+  {
+    "index": "tool-proficiency",
+    "races": [
+      {
+        "index": "dwarf",
+        "name": "Anão",
+        "url": "/api/2014/races/dwarf"
+      }
+    ],
+    "name": "Proficiência com Ferramentas",
+    "desc": [
+      "Você ganha proficiência com as ferramentas de artesão à sua escolha: ferramentas de ferreiro, suprimentos de cervejeiro ou ferramentas de pedreiro."
+    ],
+    "proficiency_choices": {
+      "choose": 1,
+      "type": "proficiencies",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "smiths-tools",
+              "name": "Ferramentas de Ferreiro",
+              "url": "/api/2014/proficiencies/smiths-tools"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "brewers-supplies",
+              "name": "Suprimentos de Cervejeiro",
+              "url": "/api/2014/proficiencies/brewers-supplies"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "masons-tools",
+              "name": "Ferramentas de Pedreiro",
+              "url": "/api/2014/proficiencies/masons-tools"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "stonecunning",
+    "races": [
+      {
+        "index": "dwarf",
+        "name": "Anão",
+        "url": "/api/2014/races/dwarf"
+      }
+    ],
+    "name": "Especialização em Rochas",
+    "desc": [
+      "Sempre que fizer um teste de Inteligência (História) relacionado à origem de um trabalho em pedra, você é considerado proficiente na perícia História e adiciona o dobro do seu bônus de proficiência ao teste, em vez do seu bônus de proficiência normal."
+    ]
+  },
+  {
+    "index": "dwarven-toughness",
+    "subraces": [
+      {
+        "index": "hill-dwarf",
+        "name": "Anão da Colina",
+        "url": "/api/2014/subraces/hill-dwarf"
+      }
+    ],
+    "name": "Robustez Anã",
+    "desc": [
+      "Seu máximo de pontos de vida aumenta em 1, e aumenta em 1 cada vez que você sobe de nível."
+    ]
+  },
+  {
+    "index": "keen-senses",
+    "races": [
+      {
+        "index": "elf",
+        "name": "Elfo",
+        "url": "/api/2014/races/elf"
+      }
+    ],
+    "name": "Sentidos Aguçados",
+    "desc": ["Você tem proficiência na perícia Percepção."],
+    "proficiencies": [
+      {
+        "index": "skill-perception",
+        "name": "Perícia: Percepção",
+        "url": "/api/2014/proficiencies/skill-perception"
+      }
+    ]
+  },
+  {
+    "index": "fey-ancestry",
+    "races": [
+      {
+        "index": "elf",
+        "name": "Elfo",
+        "url": "/api/2014/races/elf"
+      },
+      {
+        "index": "half-elf",
+        "name": "Meio-Elfo",
+        "url": "/api/2014/races/half-elf"
+      }
+    ],
+    "name": "Ancestral Feérico",
+    "desc": [
+      "Você tem vantagem em testes de resistência contra ser enfeitiçado, e magia não pode colocar você para dormir."
+    ]
+  },
+  {
+    "index": "trance",
+    "races": [
+      {
+        "index": "elf",
+        "name": "Elfo",
+        "url": "/api/2014/races/elf"
+      }
+    ],
+    "name": "Transe",
+    "desc": [
+      "Elfos não precisam dormir. Em vez disso, eles meditam profundamente, permanecendo semiconscientes, por 4 horas por dia. (A palavra em Comum para essa meditação é \"transe\".) Enquanto medita, você pode sonhar de certa forma; esses sonhos são, na verdade, exercícios mentais que se tornaram reflexivos após anos de prática. Depois de descansar dessa forma, você recebe o mesmo benefício que um humano recebe com 8 horas de sono."
+    ]
+  },
+  {
+    "index": "elf-weapon-training",
+    "subraces": [
+      {
+        "index": "high-elf",
+        "name": "Alto Elfo",
+        "url": "/api/2014/subraces/high-elf"
+      }
+    ],
+    "name": "Treinamento Élfico com Armas",
+    "desc": [
+      "Você tem proficiência com a espada longa, a espada curta, o arco curto e o arco longo."
+    ],
+    "proficiencies": [
+      {
+        "index": "longswords",
+        "name": "Espadas Longas",
+        "url": "/api/2014/proficiencies/longswords"
+      },
+      {
+        "index": "shortswords",
+        "name": "Espadas Curtas",
+        "url": "/api/2014/proficiencies/shortswords"
+      },
+      {
+        "index": "shortbows",
+        "name": "Arcos Curtos",
+        "url": "/api/2014/proficiencies/shortbows"
+      },
+      {
+        "index": "longbows",
+        "name": "Arcos Longos",
+        "url": "/api/2014/proficiencies/longbows"
+      }
+    ]
+  },
+  {
+    "index": "high-elf-cantrip",
+    "subraces": [
+      {
+        "index": "high-elf",
+        "name": "Alto Elfo",
+        "url": "/api/2014/subraces/high-elf"
+      }
+    ],
+    "name": "Truque de Alto Elfo",
+    "desc": [
+      "Você conhece um truque à sua escolha da lista de magias de mago. Inteligência é a sua habilidade de conjuração para ele."
+    ],
+    "trait_specific": {
+      "spell_options": {
+        "choose": 1,
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "light",
+                "name": "Luz",
+                "url": "/api/2014/spells/light"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "mage-hand",
+                "name": "Mãos Mágicas",
+                "url": "/api/2014/spells/mage-hand"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "mending",
+                "name": "Consertar",
+                "url": "/api/2014/spells/mending"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "message",
+                "name": "Mensagem",
+                "url": "/api/2014/spells/message"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "minor-illusion",
+                "name": "Ilusão Menor",
+                "url": "/api/2014/spells/minor-illusion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "acid-splash",
+                "name": "Espirro Ácido",
+                "url": "/api/2014/spells/acid-splash"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "prestidigitation",
+                "name": "Prestidigitação",
+                "url": "/api/2014/spells/prestidigitation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "ray-of-frost",
+                "name": "Raio de Gelo",
+                "url": "/api/2014/spells/ray-of-frost"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "shocking-grasp",
+                "name": "Toque Chocante",
+                "url": "/api/2014/spells/shocking-grasp"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "true-strike",
+                "name": "Ataque Certeiro",
+                "url": "/api/2014/spells/true-strike"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "chill-touch",
+                "name": "Toque Arrepiante",
+                "url": "/api/2014/spells/chill-touch"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "dancing-lights",
+                "name": "Globos de Luz",
+                "url": "/api/2014/spells/dancing-lights"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "fire-bolt",
+                "name": "Raio de Fogo",
+                "url": "/api/2014/spells/fire-bolt"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "poison-spray",
+                "name": "Rajada de Veneno",
+                "url": "/api/2014/spells/poison-spray"
+              }
+            }
+          ]
+        },
+        "type": "spell"
+      }
+    }
+  },
+  {
+    "index": "extra-language",
+    "subraces": [
+      {
+        "index": "high-elf",
+        "name": "Alto Elfo",
+        "url": "/api/2014/subraces/high-elf"
+      }
+    ],
+    "name": "Idioma Adicional",
+    "desc": ["Você pode falar, ler e escrever um idioma adicional à sua escolha."],
+    "language_options": {
+      "choose": 1,
+      "type": "languages",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "dwarvish",
+              "name": "Anão",
+              "url": "/api/2014/languages/dwarvish"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "giant",
+              "name": "Gigante",
+              "url": "/api/2014/languages/giant"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "gnomish",
+              "name": "Gnômico",
+              "url": "/api/2014/languages/gnomish"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "goblin",
+              "name": "Goblin",
+              "url": "/api/2014/languages/goblin"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "halfling",
+              "name": "Halfling",
+              "url": "/api/2014/languages/halfling"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "orc",
+              "name": "Orc",
+              "url": "/api/2014/languages/orc"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "abyssal",
+              "name": "Abissal",
+              "url": "/api/2014/languages/abyssal"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "celestial",
+              "name": "Celestial",
+              "url": "/api/2014/languages/celestial"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "draconic",
+              "name": "Dracônico",
+              "url": "/api/2014/languages/draconic"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "deep-speech",
+              "name": "Dialeto Subterrâneo",
+              "url": "/api/2014/languages/deep-speech"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "infernal",
+              "name": "Infernal",
+              "url": "/api/2014/languages/infernal"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "primordial",
+              "name": "Primordial",
+              "url": "/api/2014/languages/primordial"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "sylvan",
+              "name": "Silvestre",
+              "url": "/api/2014/languages/sylvan"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "undercommon",
+              "name": "Subcomum",
+              "url": "/api/2014/languages/undercommon"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "lucky",
+    "races": [
+      {
+        "index": "halfling",
+        "name": "Halfling",
+        "url": "/api/2014/races/halfling"
+      }
+    ],
+    "name": "Sortudo",
+    "desc": [
+      "Quando obtiver um 1 no d20 em uma jogada de ataque, teste de habilidade ou teste de resistência, você pode jogar o dado novamente e deve usar o novo resultado."
+    ]
+  },
+  {
+    "index": "brave",
+    "races": [
+      {
+        "index": "halfling",
+        "name": "Halfling",
+        "url": "/api/2014/races/halfling"
+      }
+    ],
+    "name": "Bravura",
+    "desc": ["Você tem vantagem em testes de resistência contra ser amedrontado."]
+  },
+  {
+    "index": "halfling-nimbleness",
+    "races": [
+      {
+        "index": "halfling",
+        "name": "Halfling",
+        "url": "/api/2014/races/halfling"
+      }
+    ],
+    "name": "Agilidade Halfling",
+    "desc": [
+      "Você pode se mover através do espaço de qualquer criatura que seja de um tamanho maior que o seu."
+    ]
+  },
+  {
+    "index": "naturally-stealthy",
+    "subraces": [
+      {
+        "index": "lightfoot-halfling",
+        "name": "Pés Leves",
+        "url": "/api/2014/subraces/lightfoot-halfling"
+      }
+    ],
+    "name": "Furtividade Natural",
+    "desc": [
+      "Você pode tentar se esconder mesmo quando estiver obscurecido apenas por uma criatura que seja pelo menos um tamanho maior que você."
+    ]
+  },
+  {
+    "index": "draconic-ancestry",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Ancestral Dracônico",
+    "desc": [
+      "Você tem um ancestral dracônico. Escolha um tipo de dragão na tabela Ancestral Dracônico. Sua arma de sopro e sua resistência a dano são determinadas pelo tipo de dragão, como mostrado na tabela."
+    ],
+    "trait_specific": {
+      "subtrait_options": {
+        "choose": 1,
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "draconic-ancestry-black",
+                "name": "Ancestral Dracônico (Negro)",
+                "url": "/api/2014/traits/draconic-ancestry-black"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "draconic-ancestry-blue",
+                "name": "Ancestral Dracônico (Azul)",
+                "url": "/api/2014/traits/draconic-ancestry-blue"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "draconic-ancestry-brass",
+                "name": "Ancestral Dracônico (Latão)",
+                "url": "/api/2014/traits/draconic-ancestry-brass"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "draconic-ancestry-bronze",
+                "name": "Ancestral Dracônico (Bronze)",
+                "url": "/api/2014/traits/draconic-ancestry-bronze"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "draconic-ancestry-copper",
+                "name": "Ancestral Dracônico (Cobre)",
+                "url": "/api/2014/traits/draconic-ancestry-copper"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "draconic-ancestry-gold",
+                "name": "Ancestral Dracônico (Ouro)",
+                "url": "/api/2014/traits/draconic-ancestry-gold"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "draconic-ancestry-green",
+                "name": "Ancestral Dracônico (Verde)",
+                "url": "/api/2014/traits/draconic-ancestry-green"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "draconic-ancestry-red",
+                "name": "Ancestral Dracônico (Vermelho)",
+                "url": "/api/2014/traits/draconic-ancestry-red"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "draconic-ancestry-silver",
+                "name": "Ancestral Dracônico (Prata)",
+                "url": "/api/2014/traits/draconic-ancestry-silver"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "draconic-ancestry-white",
+                "name": "Ancestral Dracônico (Branco)",
+                "url": "/api/2014/traits/draconic-ancestry-white"
+              }
+            }
+          ]
+        },
+        "type": "trait"
+      }
+    }
+  },
+  {
+    "index": "draconic-ancestry-black",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Ancestral Dracônico (Negro)",
+    "desc": [
+      "Você tem um ancestral dracônico. Escolha um tipo de dragão na tabela Ancestral Dracônico. Sua arma de sopro e sua resistência a dano são determinadas pelo tipo de dragão, como mostrado na tabela."
+    ],
+    "parent": {
+      "index": "draconic-ancestry",
+      "name": "Ancestral Dracônico",
+      "url": "/api/2014/traits/draconic-ancestry"
+    },
+    "trait_specific": {
+      "damage_type": {
+        "index": "acid",
+        "name": "Ácido",
+        "url": "/api/2014/damage-types/acid"
+      },
+      "breath_weapon": {
+        "name": "Arma de Sopro",
+        "desc": "Você pode usar sua ação para exalar energia destrutiva. Seu ancestral dracônico determina o tamanho, o formato e o tipo de dano da exalação. Quando você usa sua arma de sopro, cada criatura na área da exalação deve realizar um teste de resistência, cujo tipo é determinado pelo seu ancestral dracônico. A CD desse teste de resistência é igual a 8 + seu modificador de Constituição + seu bônus de proficiência. Uma criatura sofre 2d6 de dano se falhar na resistência, ou metade desse dano se for bem-sucedida. O dano aumenta para 3d6 no 6º nível, 4d6 no 11º nível e 5d6 no 16º nível. Depois de usar sua arma de sopro, você não pode usá-la novamente até terminar um descanso curto ou longo.",
+        "area_of_effect": {
+          "size": 30,
+          "type": "line"
+        },
+        "usage": {
+          "type": "per rest",
+          "times": 1
+        },
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2014/ability-scores/dex"
+          },
+          "success_type": "half"
+        },
+        "damage": [
+          {
+            "damage_type": {
+              "index": "acid",
+              "name": "Ácido",
+              "url": "/api/2014/damage-types/acid"
+            },
+            "damage_at_character_level": {
+              "1": "2d6",
+              "6": "3d6",
+              "11": "4d6",
+              "16": "5d6"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "draconic-ancestry-blue",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Ancestral Dracônico (Azul)",
+    "desc": [
+      "Você tem um ancestral dracônico. Escolha um tipo de dragão na tabela Ancestral Dracônico. Sua arma de sopro e sua resistência a dano são determinadas pelo tipo de dragão, como mostrado na tabela."
+    ],
+    "parent": {
+      "index": "draconic-ancestry",
+      "name": "Ancestral Dracônico",
+      "url": "/api/2014/traits/draconic-ancestry"
+    },
+    "trait_specific": {
+      "damage_type": {
+        "index": "lightning",
+        "name": "Elétrico",
+        "url": "/api/2014/damage-types/lightning"
+      },
+      "breath_weapon": {
+        "name": "Arma de Sopro",
+        "desc": "Você pode usar sua ação para exalar energia destrutiva. Seu ancestral dracônico determina o tamanho, o formato e o tipo de dano da exalação. Quando você usa sua arma de sopro, cada criatura na área da exalação deve realizar um teste de resistência, cujo tipo é determinado pelo seu ancestral dracônico. A CD desse teste de resistência é igual a 8 + seu modificador de Constituição + seu bônus de proficiência. Uma criatura sofre 2d6 de dano se falhar na resistência, ou metade desse dano se for bem-sucedida. O dano aumenta para 3d6 no 6º nível, 4d6 no 11º nível e 5d6 no 16º nível. Depois de usar sua arma de sopro, você não pode usá-la novamente até terminar um descanso curto ou longo.",
+        "area_of_effect": {
+          "size": 30,
+          "type": "line"
+        },
+        "usage": {
+          "type": "per rest",
+          "times": 1
+        },
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2014/ability-scores/dex"
+          },
+          "success_type": "half"
+        },
+        "damage": [
+          {
+            "damage_type": {
+              "index": "lightning",
+              "name": "Elétrico",
+              "url": "/api/2014/damage-types/lightning"
+            },
+            "damage_at_character_level": {
+              "1": "2d6",
+              "6": "3d6",
+              "11": "4d6",
+              "16": "5d6"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "draconic-ancestry-brass",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Ancestral Dracônico (Latão)",
+    "desc": [
+      "Você tem um ancestral dracônico. Escolha um tipo de dragão na tabela Ancestral Dracônico. Sua arma de sopro e sua resistência a dano são determinadas pelo tipo de dragão, como mostrado na tabela."
+    ],
+    "parent": {
+      "index": "draconic-ancestry",
+      "name": "Ancestral Dracônico",
+      "url": "/api/2014/traits/draconic-ancestry"
+    },
+    "trait_specific": {
+      "damage_type": {
+        "index": "fire",
+        "name": "Fogo",
+        "url": "/api/2014/damage-types/fire"
+      },
+      "breath_weapon": {
+        "name": "Arma de Sopro",
+        "desc": "Você pode usar sua ação para exalar energia destrutiva. Seu ancestral dracônico determina o tamanho, o formato e o tipo de dano da exalação. Quando você usa sua arma de sopro, cada criatura na área da exalação deve realizar um teste de resistência, cujo tipo é determinado pelo seu ancestral dracônico. A CD desse teste de resistência é igual a 8 + seu modificador de Constituição + seu bônus de proficiência. Uma criatura sofre 2d6 de dano se falhar na resistência, ou metade desse dano se for bem-sucedida. O dano aumenta para 3d6 no 6º nível, 4d6 no 11º nível e 5d6 no 16º nível. Depois de usar sua arma de sopro, você não pode usá-la novamente até terminar um descanso curto ou longo.",
+        "area_of_effect": {
+          "size": 30,
+          "type": "line"
+        },
+        "usage": {
+          "type": "per rest",
+          "times": 1
+        },
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2014/ability-scores/dex"
+          },
+          "success_type": "half"
+        },
+        "damage": [
+          {
+            "damage_type": {
+              "index": "fire",
+              "name": "Fogo",
+              "url": "/api/2014/damage-types/fire"
+            },
+            "damage_at_character_level": {
+              "1": "2d6",
+              "6": "3d6",
+              "11": "4d6",
+              "16": "5d6"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "draconic-ancestry-bronze",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Ancestral Dracônico (Bronze)",
+    "desc": [
+      "Você tem um ancestral dracônico. Escolha um tipo de dragão na tabela Ancestral Dracônico. Sua arma de sopro e sua resistência a dano são determinadas pelo tipo de dragão, como mostrado na tabela."
+    ],
+    "parent": {
+      "index": "draconic-ancestry",
+      "name": "Ancestral Dracônico",
+      "url": "/api/2014/traits/draconic-ancestry"
+    },
+    "trait_specific": {
+      "damage_type": {
+        "index": "lightning",
+        "name": "Elétrico",
+        "url": "/api/2014/damage-types/lightning"
+      },
+      "breath_weapon": {
+        "name": "Arma de Sopro",
+        "desc": "Você pode usar sua ação para exalar energia destrutiva. Seu ancestral dracônico determina o tamanho, o formato e o tipo de dano da exalação. Quando você usa sua arma de sopro, cada criatura na área da exalação deve realizar um teste de resistência, cujo tipo é determinado pelo seu ancestral dracônico. A CD desse teste de resistência é igual a 8 + seu modificador de Constituição + seu bônus de proficiência. Uma criatura sofre 2d6 de dano se falhar na resistência, ou metade desse dano se for bem-sucedida. O dano aumenta para 3d6 no 6º nível, 4d6 no 11º nível e 5d6 no 16º nível. Depois de usar sua arma de sopro, você não pode usá-la novamente até terminar um descanso curto ou longo.",
+        "area_of_effect": {
+          "size": 30,
+          "type": "line"
+        },
+        "usage": {
+          "type": "per rest",
+          "times": 1
+        },
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2014/ability-scores/dex"
+          },
+          "success_type": "half"
+        },
+        "damage": [
+          {
+            "damage_type": {
+              "index": "lightning",
+              "name": "Elétrico",
+              "url": "/api/2014/damage-types/lightning"
+            },
+            "damage_at_character_level": {
+              "1": "2d6",
+              "6": "3d6",
+              "11": "4d6",
+              "16": "5d6"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "draconic-ancestry-copper",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Ancestral Dracônico (Cobre)",
+    "desc": [
+      "Você tem um ancestral dracônico. Escolha um tipo de dragão na tabela Ancestral Dracônico. Sua arma de sopro e sua resistência a dano são determinadas pelo tipo de dragão, como mostrado na tabela."
+    ],
+    "parent": {
+      "index": "draconic-ancestry",
+      "name": "Ancestral Dracônico",
+      "url": "/api/2014/traits/draconic-ancestry"
+    },
+    "trait_specific": {
+      "damage_type": {
+        "index": "acid",
+        "name": "Ácido",
+        "url": "/api/2014/damage-types/acid"
+      },
+      "breath_weapon": {
+        "name": "Arma de Sopro",
+        "desc": "Você pode usar sua ação para exalar energia destrutiva. Seu ancestral dracônico determina o tamanho, o formato e o tipo de dano da exalação. Quando você usa sua arma de sopro, cada criatura na área da exalação deve realizar um teste de resistência, cujo tipo é determinado pelo seu ancestral dracônico. A CD desse teste de resistência é igual a 8 + seu modificador de Constituição + seu bônus de proficiência. Uma criatura sofre 2d6 de dano se falhar na resistência, ou metade desse dano se for bem-sucedida. O dano aumenta para 3d6 no 6º nível, 4d6 no 11º nível e 5d6 no 16º nível. Depois de usar sua arma de sopro, você não pode usá-la novamente até terminar um descanso curto ou longo.",
+        "area_of_effect": {
+          "size": 30,
+          "type": "line"
+        },
+        "usage": {
+          "type": "per rest",
+          "times": 1
+        },
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2014/ability-scores/dex"
+          },
+          "success_type": "half"
+        },
+        "damage": [
+          {
+            "damage_type": {
+              "index": "acid",
+              "name": "Ácido",
+              "url": "/api/2014/damage-types/acid"
+            },
+            "damage_at_character_level": {
+              "1": "2d6",
+              "6": "3d6",
+              "11": "4d6",
+              "16": "5d6"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "draconic-ancestry-gold",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Ancestral Dracônico (Ouro)",
+    "desc": [
+      "Você tem um ancestral dracônico. Escolha um tipo de dragão na tabela Ancestral Dracônico. Sua arma de sopro e sua resistência a dano são determinadas pelo tipo de dragão, como mostrado na tabela."
+    ],
+    "parent": {
+      "index": "draconic-ancestry",
+      "name": "Ancestral Dracônico",
+      "url": "/api/2014/traits/draconic-ancestry"
+    },
+    "trait_specific": {
+      "damage_type": {
+        "index": "fire",
+        "name": "Fogo",
+        "url": "/api/2014/damage-types/fire"
+      },
+      "breath_weapon": {
+        "name": "Arma de Sopro",
+        "desc": "Você pode usar sua ação para exalar energia destrutiva. Seu ancestral dracônico determina o tamanho, o formato e o tipo de dano da exalação. Quando você usa sua arma de sopro, cada criatura na área da exalação deve realizar um teste de resistência, cujo tipo é determinado pelo seu ancestral dracônico. A CD desse teste de resistência é igual a 8 + seu modificador de Constituição + seu bônus de proficiência. Uma criatura sofre 2d6 de dano se falhar na resistência, ou metade desse dano se for bem-sucedida. O dano aumenta para 3d6 no 6º nível, 4d6 no 11º nível e 5d6 no 16º nível. Depois de usar sua arma de sopro, você não pode usá-la novamente até terminar um descanso curto ou longo.",
+        "area_of_effect": {
+          "size": 15,
+          "type": "cone"
+        },
+        "usage": {
+          "type": "per rest",
+          "times": 1
+        },
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2014/ability-scores/dex"
+          },
+          "success_type": "half"
+        },
+        "damage": [
+          {
+            "damage_type": {
+              "index": "fire",
+              "name": "Fogo",
+              "url": "/api/2014/damage-types/fire"
+            },
+            "damage_at_character_level": {
+              "1": "2d6",
+              "6": "3d6",
+              "11": "4d6",
+              "16": "5d6"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "draconic-ancestry-green",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Ancestral Dracônico (Verde)",
+    "desc": [
+      "Você tem um ancestral dracônico. Escolha um tipo de dragão na tabela Ancestral Dracônico. Sua arma de sopro e sua resistência a dano são determinadas pelo tipo de dragão, como mostrado na tabela."
+    ],
+    "parent": {
+      "index": "draconic-ancestry",
+      "name": "Ancestral Dracônico",
+      "url": "/api/2014/traits/draconic-ancestry"
+    },
+    "trait_specific": {
+      "damage_type": {
+        "index": "poison",
+        "name": "Veneno",
+        "url": "/api/2014/damage-types/poison"
+      },
+      "breath_weapon": {
+        "name": "Arma de Sopro",
+        "desc": "Você pode usar sua ação para exalar energia destrutiva. Seu ancestral dracônico determina o tamanho, o formato e o tipo de dano da exalação. Quando você usa sua arma de sopro, cada criatura na área da exalação deve realizar um teste de resistência, cujo tipo é determinado pelo seu ancestral dracônico. A CD desse teste de resistência é igual a 8 + seu modificador de Constituição + seu bônus de proficiência. Uma criatura sofre 2d6 de dano se falhar na resistência, ou metade desse dano se for bem-sucedida. O dano aumenta para 3d6 no 6º nível, 4d6 no 11º nível e 5d6 no 16º nível. Depois de usar sua arma de sopro, você não pode usá-la novamente até terminar um descanso curto ou longo.",
+        "area_of_effect": {
+          "size": 15,
+          "type": "cone"
+        },
+        "usage": {
+          "type": "per rest",
+          "times": 1
+        },
+        "dc": {
+          "dc_type": {
+            "index": "con",
+            "name": "CON",
+            "url": "/api/2014/ability-scores/con"
+          },
+          "success_type": "half"
+        },
+        "damage": [
+          {
+            "damage_type": {
+              "index": "poison",
+              "name": "Veneno",
+              "url": "/api/2014/damage-types/poison"
+            },
+            "damage_at_character_level": {
+              "1": "2d6",
+              "6": "3d6",
+              "11": "4d6",
+              "16": "5d6"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "draconic-ancestry-red",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Ancestral Dracônico (Vermelho)",
+    "desc": [
+      "Você tem um ancestral dracônico. Escolha um tipo de dragão na tabela Ancestral Dracônico. Sua arma de sopro e sua resistência a dano são determinadas pelo tipo de dragão, como mostrado na tabela."
+    ],
+    "parent": {
+      "index": "draconic-ancestry",
+      "name": "Ancestral Dracônico",
+      "url": "/api/2014/traits/draconic-ancestry"
+    },
+    "trait_specific": {
+      "damage_type": {
+        "index": "fire",
+        "name": "Fogo",
+        "url": "/api/2014/damage-types/fire"
+      },
+      "breath_weapon": {
+        "name": "Arma de Sopro",
+        "desc": "Você pode usar sua ação para exalar energia destrutiva. Seu ancestral dracônico determina o tamanho, o formato e o tipo de dano da exalação. Quando você usa sua arma de sopro, cada criatura na área da exalação deve realizar um teste de resistência, cujo tipo é determinado pelo seu ancestral dracônico. A CD desse teste de resistência é igual a 8 + seu modificador de Constituição + seu bônus de proficiência. Uma criatura sofre 2d6 de dano se falhar na resistência, ou metade desse dano se for bem-sucedida. O dano aumenta para 3d6 no 6º nível, 4d6 no 11º nível e 5d6 no 16º nível. Depois de usar sua arma de sopro, você não pode usá-la novamente até terminar um descanso curto ou longo.",
+        "area_of_effect": {
+          "size": 15,
+          "type": "cone"
+        },
+        "usage": {
+          "type": "per rest",
+          "times": 1
+        },
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2014/ability-scores/dex"
+          },
+          "success_type": "half"
+        },
+        "damage": [
+          {
+            "damage_type": {
+              "index": "fire",
+              "name": "Fogo",
+              "url": "/api/2014/damage-types/fire"
+            },
+            "damage_at_character_level": {
+              "1": "2d6",
+              "6": "3d6",
+              "11": "4d6",
+              "16": "5d6"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "draconic-ancestry-silver",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Ancestral Dracônico (Prata)",
+    "desc": [
+      "Você tem um ancestral dracônico. Escolha um tipo de dragão na tabela Ancestral Dracônico. Sua arma de sopro e sua resistência a dano são determinadas pelo tipo de dragão, como mostrado na tabela."
+    ],
+    "parent": {
+      "index": "draconic-ancestry",
+      "name": "Ancestral Dracônico",
+      "url": "/api/2014/traits/draconic-ancestry"
+    },
+    "trait_specific": {
+      "damage_type": {
+        "index": "cold",
+        "name": "Frio",
+        "url": "/api/2014/damage-types/cold"
+      },
+      "breath_weapon": {
+        "name": "Arma de Sopro",
+        "desc": "Você pode usar sua ação para exalar energia destrutiva. Seu ancestral dracônico determina o tamanho, o formato e o tipo de dano da exalação. Quando você usa sua arma de sopro, cada criatura na área da exalação deve realizar um teste de resistência, cujo tipo é determinado pelo seu ancestral dracônico. A CD desse teste de resistência é igual a 8 + seu modificador de Constituição + seu bônus de proficiência. Uma criatura sofre 2d6 de dano se falhar na resistência, ou metade desse dano se for bem-sucedida. O dano aumenta para 3d6 no 6º nível, 4d6 no 11º nível e 5d6 no 16º nível. Depois de usar sua arma de sopro, você não pode usá-la novamente até terminar um descanso curto ou longo.",
+        "area_of_effect": {
+          "size": 15,
+          "type": "cone"
+        },
+        "usage": {
+          "type": "per rest",
+          "times": 1
+        },
+        "dc": {
+          "dc_type": {
+            "index": "con",
+            "name": "CON",
+            "url": "/api/2014/ability-scores/con"
+          },
+          "success_type": "half"
+        },
+        "damage": [
+          {
+            "damage_type": {
+              "index": "cold",
+              "name": "Frio",
+              "url": "/api/2014/damage-types/cold"
+            },
+            "damage_at_character_level": {
+              "1": "2d6",
+              "6": "3d6",
+              "11": "4d6",
+              "16": "5d6"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "draconic-ancestry-white",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Ancestral Dracônico (Branco)",
+    "desc": [
+      "Você tem um ancestral dracônico. Escolha um tipo de dragão na tabela Ancestral Dracônico. Sua arma de sopro e sua resistência a dano são determinadas pelo tipo de dragão, como mostrado na tabela."
+    ],
+    "parent": {
+      "index": "draconic-ancestry",
+      "name": "Ancestral Dracônico",
+      "url": "/api/2014/traits/draconic-ancestry"
+    },
+    "trait_specific": {
+      "damage_type": {
+        "index": "cold",
+        "name": "Frio",
+        "url": "/api/2014/damage-types/cold"
+      },
+      "breath_weapon": {
+        "name": "Arma de Sopro",
+        "desc": "Você pode usar sua ação para exalar energia destrutiva. Seu ancestral dracônico determina o tamanho, o formato e o tipo de dano da exalação. Quando você usa sua arma de sopro, cada criatura na área da exalação deve realizar um teste de resistência, cujo tipo é determinado pelo seu ancestral dracônico. A CD desse teste de resistência é igual a 8 + seu modificador de Constituição + seu bônus de proficiência. Uma criatura sofre 2d6 de dano se falhar na resistência, ou metade desse dano se for bem-sucedida. O dano aumenta para 3d6 no 6º nível, 4d6 no 11º nível e 5d6 no 16º nível. Depois de usar sua arma de sopro, você não pode usá-la novamente até terminar um descanso curto ou longo.",
+        "area_of_effect": {
+          "size": 15,
+          "type": "cone"
+        },
+        "usage": {
+          "type": "per rest",
+          "times": 1
+        },
+        "dc": {
+          "dc_type": {
+            "index": "con",
+            "name": "CON",
+            "url": "/api/2014/ability-scores/con"
+          },
+          "success_type": "half"
+        },
+        "damage": [
+          {
+            "damage_type": {
+              "index": "cold",
+              "name": "Frio",
+              "url": "/api/2014/damage-types/cold"
+            },
+            "damage_at_character_level": {
+              "1": "2d6",
+              "6": "3d6",
+              "11": "4d6",
+              "16": "5d6"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "breath-weapon",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Arma de Sopro",
+    "desc": [
+      "Você pode usar sua ação para exalar energia destrutiva. Seu ancestral dracônico determina o tamanho, o formato e o tipo de dano da exalação.",
+      "Quando você usa sua arma de sopro, cada criatura na área da exalação deve realizar um teste de resistência, cujo tipo é determinado pelo seu ancestral dracônico. A CD desse teste de resistência é igual a 8 + seu modificador de Constituição + seu bônus de proficiência. Uma criatura sofre 2d6 de dano se falhar na resistência, ou metade desse dano se for bem-sucedida. O dano aumenta para 3d6 no 6º nível, 4d6 no 11º nível e 5d6 no 16º nível.",
+      "Depois de usar sua arma de sopro, você não pode usá-la novamente até terminar um descanso curto ou longo."
+    ]
+  },
+  {
+    "index": "damage-resistance",
+    "races": [
+      {
+        "index": "dragonborn",
+        "name": "Draconato",
+        "url": "/api/2014/races/dragonborn"
+      }
+    ],
+    "name": "Resistência a Dano",
+    "desc": ["Você tem resistência ao tipo de dano associado ao seu ancestral dracônico."]
+  },
+  {
+    "index": "gnome-cunning",
+    "races": [
+      {
+        "index": "gnome",
+        "name": "Gnomo",
+        "url": "/api/2014/races/gnome"
+      }
+    ],
+    "name": "Esperteza Gnômica",
+    "desc": [
+      "Você tem vantagem em todos os testes de resistência de Inteligência, Sabedoria e Carisma contra magia."
+    ]
+  },
+  {
+    "index": "artificers-lore",
+    "subraces": [
+      {
+        "index": "rock-gnome",
+        "name": "Gnomo das Rochas",
+        "url": "/api/2014/subraces/rock-gnome"
+      }
+    ],
+    "name": "Conhecimento de Artífice",
+    "desc": [
+      "Sempre que fizer um teste de Inteligência (História) relacionado a itens mágicos, objetos alquímicos ou dispositivos tecnológicos, você pode adicionar o dobro do seu bônus de proficiência, em vez de qualquer bônus de proficiência que normalmente aplicaria."
+    ]
+  },
+  {
+    "index": "tinker",
+    "subraces": [
+      {
+        "index": "rock-gnome",
+        "name": "Gnomo das Rochas",
+        "url": "/api/2014/subraces/rock-gnome"
+      }
+    ],
+    "name": "Engenhoqueiro",
+    "desc": [
+      "Você tem proficiência com ferramentas de artesão (ferramentas de funileiro). Usando essas ferramentas, você pode gastar 1 hora e 10 po em materiais para construir um dispositivo mecânico Miúdo (CA 5, 1 PV). O dispositivo para de funcionar após 24 horas (a menos que você gaste 1 hora consertando-o para mantê-lo funcionando), ou quando você usar sua ação para desmontá-lo; nesse momento, você pode recuperar os materiais usados para criá-lo. Você pode ter até três desses dispositivos ativos ao mesmo tempo.",
+      "Quando criar um dispositivo, escolha uma das seguintes opções:",
+      "Brinquedo Mecânico: Este brinquedo é um animal, monstro ou pessoa mecânica, como uma rã, um camundongo, um pássaro, um dragão ou um soldado. Quando colocado no chão, o brinquedo se move 1,5 metro pelo chão em cada um dos seus turnos em uma direção aleatória. Ele faz ruídos apropriados à criatura que representa.",
+      "Acendedor: O dispositivo produz uma chama em miniatura, que você pode usar para acender uma vela, tocha ou fogueira. Usar o dispositivo requer sua ação.",
+      "Caixa de Música: Quando aberta, esta caixa de música toca uma única canção em volume moderado. A caixa para de tocar quando chega ao fim da canção ou quando é fechada."
+    ],
+    "proficiencies": [
+      {
+        "index": "tinkers-tools",
+        "name": "Ferramentas de Funileiro",
+        "url": "/api/2014/proficiencies/tinkers-tools"
+      }
+    ]
+  },
+  {
+    "index": "skill-versatility",
+    "races": [
+      {
+        "index": "half-elf",
+        "name": "Meio-Elfo",
+        "url": "/api/2014/races/half-elf"
+      }
+    ],
+    "name": "Versatilidade em Perícia",
+    "desc": ["Você ganha proficiência em duas perícias à sua escolha."],
+    "proficiency_choices": {
+      "choose": 2,
+      "type": "proficiencies",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-acrobatics",
+              "name": "Perícia: Acrobacia",
+              "url": "/api/2014/proficiencies/skill-acrobatics"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-animal-handling",
+              "name": "Perícia: Adestrar Animais",
+              "url": "/api/2014/proficiencies/skill-animal-handling"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-arcana",
+              "name": "Perícia: Arcanismo",
+              "url": "/api/2014/proficiencies/skill-arcana"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-athletics",
+              "name": "Perícia: Atletismo",
+              "url": "/api/2014/proficiencies/skill-athletics"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-deception",
+              "name": "Perícia: Enganação",
+              "url": "/api/2014/proficiencies/skill-deception"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-history",
+              "name": "Perícia: História",
+              "url": "/api/2014/proficiencies/skill-history"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-insight",
+              "name": "Perícia: Intuição",
+              "url": "/api/2014/proficiencies/skill-insight"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-intimidation",
+              "name": "Perícia: Intimidação",
+              "url": "/api/2014/proficiencies/skill-intimidation"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-investigation",
+              "name": "Perícia: Investigação",
+              "url": "/api/2014/proficiencies/skill-investigation"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-medicine",
+              "name": "Perícia: Medicina",
+              "url": "/api/2014/proficiencies/skill-medicine"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-nature",
+              "name": "Perícia: Natureza",
+              "url": "/api/2014/proficiencies/skill-nature"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-perception",
+              "name": "Perícia: Percepção",
+              "url": "/api/2014/proficiencies/skill-perception"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-performance",
+              "name": "Perícia: Atuação",
+              "url": "/api/2014/proficiencies/skill-performance"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-persuasion",
+              "name": "Perícia: Persuasão",
+              "url": "/api/2014/proficiencies/skill-persuasion"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-religion",
+              "name": "Perícia: Religião",
+              "url": "/api/2014/proficiencies/skill-religion"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-sleight-of-hand",
+              "name": "Perícia: Prestidigitação",
+              "url": "/api/2014/proficiencies/skill-sleight-of-hand"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-stealth",
+              "name": "Perícia: Furtividade",
+              "url": "/api/2014/proficiencies/skill-stealth"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "skill-survival",
+              "name": "Perícia: Sobrevivência",
+              "url": "/api/2014/proficiencies/skill-survival"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "menacing",
+    "races": [
+      {
+        "index": "half-orc",
+        "name": "Meio-Orc",
+        "url": "/api/2014/races/half-orc"
+      }
+    ],
+    "name": "Ameaçador",
+    "desc": ["Você ganha proficiência na perícia Intimidação."],
+    "proficiencies": [
+      {
+        "index": "skill-intimidation",
+        "name": "Perícia: Intimidação",
+        "url": "/api/2014/proficiencies/skill-intimidation"
+      }
+    ]
+  },
+  {
+    "index": "relentless-endurance",
+    "races": [
+      {
+        "index": "half-orc",
+        "name": "Meio-Orc",
+        "url": "/api/2014/races/half-orc"
+      }
+    ],
+    "name": "Resistência Implacável",
+    "desc": [
+      "Quando for reduzido a 0 pontos de vida, mas não for morto imediatamente, você pode cair para 1 ponto de vida em vez disso. Você não pode usar esta característica novamente até terminar um descanso longo."
+    ]
+  },
+  {
+    "index": "savage-attacks",
+    "races": [
+      {
+        "index": "half-orc",
+        "name": "Meio-Orc",
+        "url": "/api/2014/races/half-orc"
+      }
+    ],
+    "name": "Ataques Selvagens",
+    "desc": [
+      "Quando obtiver um acerto crítico com um ataque com arma corpo a corpo, você pode jogar um dos dados de dano da arma uma vez adicional e somá-lo ao dano extra do acerto crítico."
+    ]
+  },
+  {
+    "index": "hellish-resistance",
+    "races": [
+      {
+        "index": "tiefling",
+        "name": "Tiefling",
+        "url": "/api/2014/races/tiefling"
+      }
+    ],
+    "name": "Resistência Infernal",
+    "desc": ["Você tem resistência a dano de fogo."]
+  },
+  {
+    "index": "infernal-legacy",
+    "races": [
+      {
+        "index": "tiefling",
+        "name": "Tiefling",
+        "url": "/api/2014/races/tiefling"
+      }
+    ],
+    "name": "Legado Infernal",
+    "desc": [
+      "Você conhece o truque taumaturgia. Quando alcança o 3º nível, você pode conjurar a magia repreensão infernal como uma magia de 2º nível uma vez com este traço e recupera a capacidade de fazê-lo ao terminar um descanso longo. Quando alcança o 5º nível, você pode conjurar a magia escuridão uma vez com este traço e recupera a capacidade de fazê-lo ao terminar um descanso longo. Carisma é a sua habilidade de conjuração para essas magias."
+    ]
+  }
+]
