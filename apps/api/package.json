@@ -35,6 +35,7 @@
     "express-rate-limit": "^8.7.5",
     "graphql": "^16.15.0",
     "graphql-depth-limit": "^1.1.0",
+    "graphql-scalars": "^2.0.1",
     "mongoose": "9.13.3",
     "morgan": "^1.12.1",
     "redis": "^6.4.0",
