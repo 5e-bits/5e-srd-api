@@ -1,0 +1,86 @@
+[
+  {
+    "index": "assassins-blood",
+    "name": "Sangue de Assassino",
+    "type": "ingerido",
+    "description": "Uma criatura exposta ao Sangue de Assassino realiza um teste de resistência de Constituição CD 10. Se falhar, a criatura sofre 6 (1d12) de dano de veneno e fica com a condição Envenenado por 24 horas. Se passar, a criatura sofre apenas metade desse dano."
+  },
+  {
+    "index": "burnt-othur-fumes",
+    "name": "Fumaça de Othur Queimado",
+    "type": "inalado",
+    "description": "Uma criatura exposta à Fumaça de Othur Queimado deve ser bem-sucedida em um teste de resistência de Constituição CD 13 ou sofrer 10 (3d6) de dano de veneno, e deve repetir o teste no início de cada um de seus turnos. A cada falha sucessiva, a criatura sofre 3 (1d6) de dano de veneno. Após três testes bem-sucedidos, o veneno termina."
+  },
+  {
+    "index": "crawler-mucus",
+    "name": "Muco de Rastejante",
+    "type": "contato",
+    "description": "Uma criatura exposta ao Muco de Rastejante deve ser bem-sucedida em um teste de resistência de Constituição CD 13 ou ficar com a condição Envenenado por 1 minuto. A criatura também fica com a condição Paralisado enquanto estiver Envenenada dessa forma. A criatura repete o teste no final de cada um de seus turnos, encerrando o efeito sobre si mesma se passar."
+  },
+  {
+    "index": "essence-of-ether",
+    "name": "Essência de Éter",
+    "type": "inalado",
+    "description": "Uma criatura exposta à Essência de Éter deve ser bem-sucedida em um teste de resistência de Constituição CD 15 ou ficar com a condição Envenenado por 8 horas. A criatura também fica com a condição Inconsciente enquanto estiver Envenenada dessa forma. A criatura acorda se sofrer dano ou se outra criatura usar uma ação para sacudi-la até que desperte."
+  },
+  {
+    "index": "malice",
+    "name": "Malícia",
+    "type": "inalado",
+    "description": "Uma criatura exposta à Malícia deve ser bem-sucedida em um teste de resistência de Constituição CD 15 ou ficar com a condição Envenenado por 1 hora. A criatura também fica com a condição Cego enquanto estiver Envenenada dessa forma."
+  },
+  {
+    "index": "midnight-tears",
+    "name": "Lágrimas da Meia-Noite",
+    "type": "ingerido",
+    "description": "Uma criatura que ingere Lágrimas da Meia-Noite não sofre nenhum efeito até o soar da meia-noite. Qualquer efeito que encerre a condição Envenenado neutraliza este veneno. Se o veneno não tiver sido neutralizado antes da meia-noite, a criatura realiza um teste de resistência de Constituição CD 17, sofrendo 31 (9d6) de dano de veneno se falhar ou metade desse dano se passar."
+  },
+  {
+    "index": "oil-of-taggit",
+    "name": "Óleo de Taggit",
+    "type": "contato",
+    "description": "Uma criatura exposta ao Óleo de Taggit deve ser bem-sucedida em um teste de resistência de Constituição CD 13 ou ficar com a condição Envenenado por 24 horas. A criatura também fica com a condição Inconsciente enquanto estiver Envenenada dessa forma. Ela acorda se sofrer dano."
+  },
+  {
+    "index": "pale-tincture",
+    "name": "Tintura Pálida",
+    "type": "ingerido",
+    "description": "Uma criatura exposta à Tintura Pálida deve ser bem-sucedida em um teste de resistência de Constituição CD 16 ou sofrer 3 (1d6) de dano de veneno e ficar com a condição Envenenado. A criatura Envenenada repete o teste a cada 24 horas, sofrendo 3 (1d6) de dano de veneno se falhar. O dano causado pelo veneno não pode ser curado de nenhuma forma enquanto a criatura permanecer Envenenada. Após sete testes bem-sucedidos contra o veneno, a criatura deixa de estar Envenenada."
+  },
+  {
+    "index": "purple-worm-poison",
+    "name": "Veneno de Verme Púrpura",
+    "type": "ferimento",
+    "description": "Uma criatura exposta ao Veneno de Verme Púrpura realiza um teste de resistência de Constituição CD 21, sofrendo 35 (10d6) de dano de veneno se falhar ou metade desse dano se passar."
+  },
+  {
+    "index": "serpent-venom",
+    "name": "Peçonha de Serpente",
+    "type": "ferimento",
+    "description": "Uma criatura exposta à Peçonha de Serpente deve ser bem-sucedida em um teste de resistência de Constituição CD 11, sofrendo 10 (3d6) de dano de veneno se falhar ou metade desse dano se passar."
+  },
+  {
+    "index": "spiders-sting",
+    "name": "Ferroada de Aranha",
+    "type": "ferimento",
+    "description": "Uma criatura exposta à Ferroada de Aranha deve ser bem-sucedida em um teste de resistência de Constituição CD 13 ou ficar com a condição Envenenado por 1 hora. Se a criatura falhar no teste por 5 ou mais, ela também fica com a condição Inconsciente enquanto estiver Envenenada dessa forma. A criatura acorda se sofrer dano ou se outra criatura usar uma ação para sacudi-la até que desperte."
+  },
+  {
+    "index": "torpor",
+    "name": "Torpor",
+    "type": "ingerido",
+    "description": "Uma criatura exposta ao veneno Torpor deve ser bem-sucedida em um teste de resistência de Constituição CD 15 ou ficar com a condição Envenenado por 4d6 horas. O Deslocamento da criatura é reduzido à metade enquanto ela estiver Envenenada dessa forma."
+  },
+  {
+    "index": "truth-serum",
+    "name": "Soro da Verdade",
+    "type": "ingerido",
+    "description": "Uma criatura exposta ao Soro da Verdade deve ser bem-sucedida em um teste de resistência de Constituição CD 11 ou ficar com a condição Envenenado por 1 hora. A criatura Envenenada não consegue comunicar uma mentira conscientemente."
+  },
+  {
+    "index": "wyvern-poison",
+    "name": "Veneno de Wyvern",
+    "type": "ferimento",
+    "description": "Uma criatura exposta ao Veneno de Wyvern realiza um teste de resistência de Constituição CD 14, sofrendo 24 (7d6) de dano de veneno se falhar ou metade desse dano se passar."
+  }
+]
