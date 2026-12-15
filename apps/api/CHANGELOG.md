@@ -5,6 +5,16 @@
 
 * **api:** set up Sentry releases ([#1337](https://github.com/5e-bits/5e-srd-api/issues/1337)) ([0d07384](https://github.com/5e-bits/5e-srd-api/commit/0d073848f9378bc711c412e87184377ab864c141))
 
+## [7.3.13](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.12...5e-srd-api-v7.3.13) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** bump @as-integrations/express5 from 1.1.2 to 2.0.0 ([#1583](https://github.com/5e-bits/5e-srd-api/issues/1583)) ([396bcc3](https://github.com/5e-bits/5e-srd-api/commit/396bcc345268406b978cf5b355d9563ab922ddbb))
+* **deps:** bump @sentry/node from 11.25.0 to 11.27.0 in the sentry group ([#1576](https://github.com/5e-bits/5e-srd-api/issues/1576)) ([e77de6d](https://github.com/5e-bits/5e-srd-api/commit/e77de6daa9538b7755e1dba9139a1cad687e7ac5))
+* **deps:** bump express-rate-limit from 8.7.5 to 8.7.6 ([#1582](https://github.com/5e-bits/5e-srd-api/issues/1582)) ([8c2577a](https://github.com/5e-bits/5e-srd-api/commit/8c2577a70324407f5dfab34d6753cf85d4b449ec))
+* **deps:** bump mongoose from 9.13.3 to 9.13.4 ([#1584](https://github.com/5e-bits/5e-srd-api/issues/1584)) ([0775135](https://github.com/5e-bits/5e-srd-api/commit/0775135e81f8252c32d05b8b7b3502e2a217eafa))
+
 ## [7.3.12](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.11...5e-srd-api-v7.3.12) (2026-12-14)
 
 
