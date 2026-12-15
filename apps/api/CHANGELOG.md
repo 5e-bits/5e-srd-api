@@ -5,6 +5,13 @@
 
 * **api:** set up Sentry releases ([#1337](https://github.com/5e-bits/5e-srd-api/issues/1337)) ([0d07384](https://github.com/5e-bits/5e-srd-api/commit/0d073848f9378bc711c412e87184377ab864c141))
 
+## [7.3.12](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.11...5e-srd-api-v7.3.12) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** patch vulnerable transitive dependencies ([#1574](https://github.com/5e-bits/5e-srd-api/issues/1574)) ([5324f35](https://github.com/5e-bits/5e-srd-api/commit/5324f35090d0631e77597f8dc1f55bf2f131f8d5))
+
 ## [7.3.11](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.10...5e-srd-api-v7.3.11) (2026-12-14)
 
 
