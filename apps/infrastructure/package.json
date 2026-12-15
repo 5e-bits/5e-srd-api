@@ -18,7 +18,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "aws-cdk-lib": "2.278.0",
+    "aws-cdk-lib": "2.279.0",
     "constructs": "^10.8.1"
   },
   "engines": {
