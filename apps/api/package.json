@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "@apollo/server": "^5.5.4",
-    "@as-integrations/express5": "^1.1.2",
+    "@as-integrations/express5": "^2.0.0",
     "@sentry/node": "^11.27.0",
     "@typegoose/typegoose": "^13.6.0",
     "class-validator": "^0.15.1",
