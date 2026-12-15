@@ -183,8 +183,8 @@ importers:
         specifier: ^5.5.4
         version: 5.5.4(graphql@16.15.0)(supports-color@5.5.0)
       '@as-integrations/express5':
-        specifier: ^1.1.2
-        version: 1.1.2(@apollo/server@5.5.4(graphql@16.15.0)(supports-color@5.5.0))(express@5.3.0(supports-color@5.5.0))
+        specifier: ^2.0.0
+        version: 2.0.0(@apollo/server@5.5.4(graphql@16.15.0)(supports-color@5.5.0))(express@5.3.0(supports-color@5.5.0))
       '@sentry/node':
         specifier: ^11.27.0
         version: 11.27.0(webpack@5.113.0(clean-css@5.3.3)(cssnano@6.1.2(postcss@8.5.33))(csso@5.0.5)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.33)(svgo@3.3.5))
@@ -627,11 +627,11 @@ packages:
     resolution: {integrity: sha512-aaxeavfJ+RHboh7c2ofO5HHtQobGX4AgUujXP4CXpREHp9fQ9jPi6K9T1jrAKe7HIipoP0OJ1gd6JamSkFIpvA==}
     engines: {node: '>=16'}
 
-  '@as-integrations/express5@1.1.2':
-    resolution: {integrity: sha512-BxfwtcWNf2CELDkuPQxi5Zl3WqY/dQVJYafeCBOGoFQjv5M0fjhxmAFZ9vKx/5YKKNeok4UY6PkFbHzmQrdxIA==}
-    engines: {node: '>=20'}
+  '@as-integrations/express5@2.0.0':
+    resolution: {integrity: sha512-wlhFuDZ5XLUWqkDuCxvLrxg61NdBNx9KLAaH/u1aAoScPbJRy07oiYqmhQHoHeDW1pLU0jHeWHIs40wBvzlu3w==}
+    engines: {node: '>=22.18'}
     peerDependencies:
-      '@apollo/server': ^4.0.0 || ^5.0.0
+      '@apollo/server': ^6.0.0
       express: ^5.0.0
 
   '@aws-cdk/asset-awscli-v1@2.2.298':
@@ -9252,7 +9252,7 @@ snapshots:
 
   '@apollo/utils.withrequired@3.0.0': {}
 
-  '@as-integrations/express5@1.1.2(@apollo/server@5.5.4(graphql@16.15.0)(supports-color@5.5.0))(express@5.3.0(supports-color@5.5.0))':
+  '@as-integrations/express5@2.0.0(@apollo/server@5.5.4(graphql@16.15.0)(supports-color@5.5.0))(express@5.3.0(supports-color@5.5.0))':
     dependencies:
       '@apollo/server': 5.5.4(graphql@16.15.0)(supports-color@5.5.0)
       express: 5.3.0(supports-color@5.5.0)
