@@ -1,0 +1,42 @@
+[
+  {
+    "index": "cleave",
+    "name": "Trespassar",
+    "description": "Se você atingir uma criatura com uma jogada de ataque corpo a corpo usando esta arma, você pode fazer uma jogada de ataque corpo a corpo com a arma contra uma segunda criatura a até 1,5 metro da primeira que também esteja dentro do seu alcance. Se acertar, a segunda criatura sofre o dano da arma, mas não adicione seu modificador de habilidade a esse dano, a menos que o modificador seja negativo. Você pode realizar esse ataque extra apenas uma vez por turno."
+  },
+  {
+    "index": "graze",
+    "name": "Raspão",
+    "description": "Se a sua jogada de ataque com esta arma errar uma criatura, você pode causar a essa criatura dano igual ao modificador de habilidade que usou na jogada de ataque. Esse dano é do mesmo tipo causado pela arma, e só pode ser aumentado aumentando-se o modificador de habilidade."
+  },
+  {
+    "index": "nick",
+    "name": "Talho",
+    "description": "Quando você realizar o ataque extra da propriedade Leve, pode realizá-lo como parte da ação Ataque em vez de como uma Ação Bônus. Você pode realizar esse ataque extra apenas uma vez por turno."
+  },
+  {
+    "index": "push",
+    "name": "Empurrar",
+    "description": "Se você atingir uma criatura com esta arma, pode empurrá-la até 3 metros em linha reta para longe de você, caso ela seja Grande ou menor."
+  },
+  {
+    "index": "sap",
+    "name": "Drenar",
+    "description": "Se você atingir uma criatura com esta arma, essa criatura tem Desvantagem na próxima jogada de ataque dela antes do início do seu próximo turno."
+  },
+  {
+    "index": "slow",
+    "name": "Lentidão",
+    "description": "Se você atingir uma criatura com esta arma e causar dano a ela, pode reduzir o Deslocamento dela em 3 metros até o início do seu próximo turno. Se a criatura for atingida mais de uma vez por armas que possuam esta propriedade, a redução de Deslocamento não ultrapassa 3 metros."
+  },
+  {
+    "index": "topple",
+    "name": "Derrubar",
+    "description": "Se você atingir uma criatura com esta arma, pode forçá-la a realizar um teste de resistência de Constituição (CD 8 mais o modificador de habilidade usado na jogada de ataque e seu Bônus de Proficiência). Se falhar, a criatura fica com a condição Caído."
+  },
+  {
+    "index": "vex",
+    "name": "Afligir",
+    "description": "Se você atingir uma criatura com esta arma e causar dano a ela, você tem Vantagem na sua próxima jogada de ataque contra essa criatura antes do final do seu próximo turno."
+  }
+]

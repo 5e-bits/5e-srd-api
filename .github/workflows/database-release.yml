@@ -28,6 +28,7 @@ jobs:
       version: ${{ steps.tag.outputs.version }}
     permissions:
       contents: read
+      actions: read
     steps:
       - name: Determine Release Tag
         id: tag
@@ -40,14 +41,12 @@ jobs:
           echo "version=${TAG#5e-database-}" >> $GITHUB_OUTPUT
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Determine Previous Database Release Tag
+      - name: Determine Last Deployed Database Release Tag
         id: prev-tag
         run: |
-          # The second-most-recent 5e-database-v* release, i.e. the one
-          # before the tag being deployed. Must be filtered to this
-          # component's tags -- with apps/api releasing in the same repo,
-          # "the previous tag overall" is often an apps/api tag instead.
-          PREV_TAG=$(gh api repos/${{ github.repository }}/releases --jq '[.[] | select(.tag_name | startswith("5e-database-v"))][1].tag_name // empty')
+          # Diff from the last successful deploy so a failed release's changes aren't skipped.
+          PREV_TAG=$(gh run list -R ${{ github.repository }} --workflow release.yml --status success --limit 100 --json headBranch \
+            --jq '[.[].headBranch | select(startswith("5e-database-v")) | select(. != "${{ steps.tag.outputs.tag }}")][0] // empty')
           echo "prev_tag=$PREV_TAG" >> $GITHUB_OUTPUT
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

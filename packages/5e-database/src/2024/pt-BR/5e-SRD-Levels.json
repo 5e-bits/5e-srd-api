@@ -1,0 +1,4918 @@
+[
+  {
+    "index": "barbarian-1",
+    "name": "Bárbaro 1",
+    "features": [
+      {
+        "index": "barbarian-rage",
+        "name": "Fúria",
+        "url": "/api/2024/features/barbarian-rage"
+      },
+      {
+        "index": "barbarian-unarmored-defense",
+        "name": "Defesa sem Armadura",
+        "url": "/api/2024/features/barbarian-unarmored-defense"
+      },
+      {
+        "index": "barbarian-weapon-mastery",
+        "name": "Maestria em Arma",
+        "url": "/api/2024/features/barbarian-weapon-mastery"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-2",
+    "name": "Bárbaro 2",
+    "features": [
+      {
+        "index": "barbarian-danger-sense",
+        "name": "Sentido de Perigo",
+        "url": "/api/2024/features/barbarian-danger-sense"
+      },
+      {
+        "index": "barbarian-reckless-attack",
+        "name": "Ataque Descuidado",
+        "url": "/api/2024/features/barbarian-reckless-attack"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-3",
+    "name": "Bárbaro 3",
+    "features": [
+      {
+        "index": "barbarian-subclass",
+        "name": "Subclasse de Bárbaro",
+        "url": "/api/2024/features/barbarian-subclass"
+      },
+      {
+        "index": "barbarian-primal-knowledge",
+        "name": "Conhecimento Primitivo",
+        "url": "/api/2024/features/barbarian-primal-knowledge"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-4",
+    "name": "Bárbaro 4",
+    "features": [
+      {
+        "index": "barbarian-ability-score-improvement",
+        "url": "/api/2024/features/barbarian-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-5",
+    "name": "Bárbaro 5",
+    "features": [
+      {
+        "index": "barbarian-extra-attack",
+        "url": "/api/2024/features/barbarian-extra-attack",
+        "name": "Ataque Extra"
+      },
+      {
+        "index": "barbarian-fast-movement",
+        "url": "/api/2024/features/barbarian-fast-movement",
+        "name": "Movimento Rápido"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-6",
+    "name": "Bárbaro 6",
+    "features": [
+      {
+        "index": "barbarian-subclass",
+        "url": "/api/2024/features/barbarian-subclass",
+        "name": "Subclasse de Bárbaro"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-7",
+    "name": "Bárbaro 7",
+    "features": [
+      {
+        "index": "barbarian-feral-instinct",
+        "url": "/api/2024/features/barbarian-feral-instinct",
+        "name": "Instinto Selvagem"
+      },
+      {
+        "index": "barbarian-instinctive-pounce",
+        "url": "/api/2024/features/barbarian-instinctive-pounce",
+        "name": "Bote Instintivo"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-8",
+    "name": "Bárbaro 8",
+    "features": [
+      {
+        "index": "barbarian-ability-score-improvement",
+        "url": "/api/2024/features/barbarian-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-9",
+    "name": "Bárbaro 9",
+    "features": [
+      {
+        "index": "barbarian-brutal-strike",
+        "url": "/api/2024/features/barbarian-brutal-strike",
+        "name": "Golpe Brutal"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-10",
+    "name": "Bárbaro 10",
+    "features": [
+      {
+        "index": "barbarian-subclass",
+        "url": "/api/2024/features/barbarian-subclass",
+        "name": "Subclasse de Bárbaro"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-11",
+    "name": "Bárbaro 11",
+    "features": [
+      {
+        "index": "barbarian-relentless-rage",
+        "url": "/api/2024/features/barbarian-relentless-rage",
+        "name": "Fúria Implacável"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-12",
+    "name": "Bárbaro 12",
+    "features": [
+      {
+        "index": "barbarian-ability-score-improvement",
+        "url": "/api/2024/features/barbarian-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-13",
+    "name": "Bárbaro 13",
+    "features": [
+      {
+        "index": "barbarian-improved-brutal-strike-1",
+        "url": "/api/2024/features/barbarian-improved-brutal-strike-1",
+        "name": "Golpe Brutal Aprimorado"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-14",
+    "name": "Bárbaro 14",
+    "features": [
+      {
+        "index": "barbarian-subclass",
+        "url": "/api/2024/features/barbarian-subclass",
+        "name": "Subclasse de Bárbaro"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-15",
+    "name": "Bárbaro 15",
+    "features": [
+      {
+        "index": "barbarian-persistent-rage",
+        "url": "/api/2024/features/barbarian-persistent-rage",
+        "name": "Fúria Persistente"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-16",
+    "name": "Bárbaro 16",
+    "features": [
+      {
+        "index": "barbarian-ability-score-improvement",
+        "url": "/api/2024/features/barbarian-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-17",
+    "name": "Bárbaro 17",
+    "features": [
+      {
+        "index": "barbarian-improved-brutal-strike-2",
+        "url": "/api/2024/features/barbarian-improved-brutal-strike-2",
+        "name": "Golpe Brutal Aprimorado"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-18",
+    "name": "Bárbaro 18",
+    "features": [
+      {
+        "index": "barbarian-indomitable-might",
+        "url": "/api/2024/features/barbarian-indomitable-might",
+        "name": "Força Indomável"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-19",
+    "name": "Bárbaro 19",
+    "features": [
+      {
+        "index": "barbarian-epic-boon",
+        "url": "/api/2024/features/barbarian-epic-boon",
+        "name": "Dádiva Épica"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "barbarian-20",
+    "name": "Bárbaro 20",
+    "features": [
+      {
+        "index": "barbarian-primal-champion",
+        "url": "/api/2024/features/barbarian-primal-champion",
+        "name": "Campeão Primitivo"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    }
+  },
+  {
+    "index": "berserker-3",
+    "name": "Furioso 3",
+    "features": [
+      {
+        "index": "berserker-frenzy",
+        "url": "/api/2024/features/berserker-frenzy",
+        "name": "Frenesi"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "subclass": {
+      "index": "path-of-the-berserker",
+      "name": "Caminho do Furioso",
+      "url": "/api/2024/subclasses/path-of-the-berserker"
+    }
+  },
+  {
+    "index": "berserker-6",
+    "name": "Furioso 6",
+    "features": [
+      {
+        "index": "berserker-mindless-rage",
+        "url": "/api/2024/features/berserker-mindless-rage",
+        "name": "Fúria Inconsciente"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "subclass": {
+      "index": "path-of-the-berserker",
+      "name": "Caminho do Furioso",
+      "url": "/api/2024/subclasses/path-of-the-berserker"
+    }
+  },
+  {
+    "index": "berserker-10",
+    "name": "Furioso 10",
+    "features": [
+      {
+        "index": "berserker-retaliation",
+        "url": "/api/2024/features/berserker-retaliation",
+        "name": "Retaliação"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "subclass": {
+      "index": "path-of-the-berserker",
+      "name": "Caminho do Furioso",
+      "url": "/api/2024/subclasses/path-of-the-berserker"
+    }
+  },
+  {
+    "index": "berserker-14",
+    "name": "Furioso 14",
+    "features": [
+      {
+        "index": "berserker-intimidating-presence",
+        "url": "/api/2024/features/berserker-intimidating-presence",
+        "name": "Presença Intimidante"
+      }
+    ],
+    "class": {
+      "index": "barbarian",
+      "name": "Bárbaro",
+      "url": "/api/2024/classes/barbarian"
+    },
+    "subclass": {
+      "index": "path-of-the-berserker",
+      "name": "Caminho do Furioso",
+      "url": "/api/2024/subclasses/path-of-the-berserker"
+    }
+  },
+  {
+    "index": "bard-1",
+    "name": "Bardo 1",
+    "features": [
+      {
+        "index": "bard-bardic-inspiration",
+        "name": "Inspiração de Bardo",
+        "url": "/api/2024/features/bard-bardic-inspiration"
+      },
+      {
+        "index": "bard-spellcasting",
+        "name": "Conjuração",
+        "url": "/api/2024/features/bard-spellcasting"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-2",
+    "name": "Bardo 2",
+    "features": [
+      {
+        "index": "bard-expertise",
+        "name": "Especialização",
+        "url": "/api/2024/features/bard-expertise"
+      },
+      {
+        "index": "bard-jack-of-all-trades",
+        "name": "Versatilidade",
+        "url": "/api/2024/features/bard-jack-of-all-trades"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-3",
+    "name": "Bardo 3",
+    "features": [
+      {
+        "index": "bard-subclass",
+        "name": "Subclasse de Bardo",
+        "url": "/api/2024/features/bard-subclass"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-4",
+    "name": "Bardo 4",
+    "features": [
+      {
+        "index": "bard-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/bard-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-5",
+    "name": "Bardo 5",
+    "features": [
+      {
+        "index": "bard-font-of-inspiration",
+        "name": "Fonte de Inspiração",
+        "url": "/api/2024/features/bard-font-of-inspiration"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-6",
+    "name": "Bardo 6",
+    "features": [
+      {
+        "index": "bard-subclass",
+        "name": "Subclasse de Bardo",
+        "url": "/api/2024/features/bard-subclass"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-7",
+    "name": "Bardo 7",
+    "features": [
+      {
+        "index": "bard-countercharm",
+        "name": "Canção de Proteção",
+        "url": "/api/2024/features/bard-countercharm"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-8",
+    "name": "Bardo 8",
+    "features": [
+      {
+        "index": "bard-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/bard-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-9",
+    "name": "Bardo 9",
+    "features": [
+      {
+        "index": "bard-expertise",
+        "name": "Especialização",
+        "url": "/api/2024/features/bard-expertise"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-10",
+    "name": "Bardo 10",
+    "features": [
+      {
+        "index": "bard-magical-secrets",
+        "name": "Segredos Mágicos",
+        "url": "/api/2024/features/bard-magical-secrets"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-11",
+    "name": "Bardo 11",
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-12",
+    "name": "Bardo 12",
+    "features": [
+      {
+        "index": "bard-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/bard-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-13",
+    "name": "Bardo 13",
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-14",
+    "name": "Bardo 14",
+    "features": [
+      {
+        "index": "bard-subclass",
+        "name": "Subclasse de Bardo",
+        "url": "/api/2024/features/bard-subclass"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-15",
+    "name": "Bardo 15",
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-16",
+    "name": "Bardo 16",
+    "features": [
+      {
+        "index": "bard-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/bard-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-17",
+    "name": "Bardo 17",
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-18",
+    "name": "Bardo 18",
+    "features": [
+      {
+        "index": "bard-superior-inspiration",
+        "name": "Inspiração Superior",
+        "url": "/api/2024/features/bard-superior-inspiration"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-19",
+    "name": "Bardo 19",
+    "features": [
+      {
+        "index": "bard-epic-boon",
+        "name": "Dádiva Épica",
+        "url": "/api/2024/features/bard-epic-boon"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "bard-20",
+    "name": "Bardo 20",
+    "features": [
+      {
+        "index": "bard-words-of-creation",
+        "name": "Palavras da Criação",
+        "url": "/api/2024/features/bard-words-of-creation"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    }
+  },
+  {
+    "index": "lore-3",
+    "name": "Conhecimento 3",
+    "features": [
+      {
+        "index": "lore-bonus-proficiencies",
+        "url": "/api/2024/features/lore-bonus-proficiencies",
+        "name": "Proficiências Adicionais"
+      },
+      {
+        "index": "lore-cutting-words",
+        "url": "/api/2024/features/lore-cutting-words",
+        "name": "Palavras de Interrupção"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "subclass": {
+      "index": "college-of-lore",
+      "name": "Colégio do Conhecimento",
+      "url": "/api/2024/subclasses/college-of-lore"
+    }
+  },
+  {
+    "index": "lore-6",
+    "name": "Conhecimento 6",
+    "features": [
+      {
+        "index": "lore-magical-discoveries",
+        "url": "/api/2024/features/lore-magical-discoveries",
+        "name": "Descobertas Mágicas"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "subclass": {
+      "index": "college-of-lore",
+      "name": "Colégio do Conhecimento",
+      "url": "/api/2024/subclasses/college-of-lore"
+    }
+  },
+  {
+    "index": "lore-14",
+    "name": "Conhecimento 14",
+    "features": [
+      {
+        "index": "lore-peerless-skill",
+        "url": "/api/2024/features/lore-peerless-skill",
+        "name": "Perícia Inigualável"
+      }
+    ],
+    "class": {
+      "index": "bard",
+      "name": "Bardo",
+      "url": "/api/2024/classes/bard"
+    },
+    "subclass": {
+      "index": "college-of-lore",
+      "name": "Colégio do Conhecimento",
+      "url": "/api/2024/subclasses/college-of-lore"
+    }
+  },
+  {
+    "index": "cleric-1",
+    "name": "Clérigo 1",
+    "features": [
+      {
+        "index": "cleric-divine-order",
+        "name": "Ordem Divina",
+        "url": "/api/2024/features/cleric-divine-order"
+      },
+      {
+        "index": "cleric-spellcasting",
+        "name": "Conjuração",
+        "url": "/api/2024/features/cleric-spellcasting"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-2",
+    "name": "Clérigo 2",
+    "features": [
+      {
+        "index": "cleric-channel-divinity",
+        "name": "Canalizar Divindade",
+        "url": "/api/2024/features/cleric-channel-divinity"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-3",
+    "name": "Clérigo 3",
+    "features": [
+      {
+        "index": "cleric-subclass",
+        "name": "Subclasse de Clérigo",
+        "url": "/api/2024/features/cleric-subclass"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-4",
+    "name": "Clérigo 4",
+    "features": [
+      {
+        "index": "cleric-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/cleric-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-5",
+    "name": "Clérigo 5",
+    "features": [
+      {
+        "index": "cleric-sear-undead",
+        "name": "Calcinar Mortos-vivos",
+        "url": "/api/2024/features/cleric-sear-undead"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-6",
+    "name": "Clérigo 6",
+    "features": [
+      {
+        "index": "cleric-subclass",
+        "name": "Subclasse de Clérigo",
+        "url": "/api/2024/features/cleric-subclass"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-7",
+    "name": "Clérigo 7",
+    "features": [
+      {
+        "index": "cleric-blessed-strikes",
+        "name": "Golpes Abençoados",
+        "url": "/api/2024/features/cleric-blessed-strikes"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-8",
+    "name": "Clérigo 8",
+    "features": [
+      {
+        "index": "cleric-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/cleric-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-9",
+    "name": "Clérigo 9",
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-10",
+    "name": "Clérigo 10",
+    "features": [
+      {
+        "index": "cleric-divine-intervention",
+        "name": "Intervenção Divina",
+        "url": "/api/2024/features/cleric-divine-intervention"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-11",
+    "name": "Clérigo 11",
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-12",
+    "name": "Clérigo 12",
+    "features": [
+      {
+        "index": "cleric-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/cleric-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-13",
+    "name": "Clérigo 13",
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-14",
+    "name": "Clérigo 14",
+    "features": [
+      {
+        "index": "cleric-improved-blessed-strikes",
+        "name": "Golpes Abençoados Aprimorados",
+        "url": "/api/2024/features/cleric-improved-blessed-strikes"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-15",
+    "name": "Clérigo 15",
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-16",
+    "name": "Clérigo 16",
+    "features": [
+      {
+        "index": "cleric-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/cleric-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-17",
+    "name": "Clérigo 17",
+    "features": [
+      {
+        "index": "cleric-subclass",
+        "name": "Subclasse de Clérigo",
+        "url": "/api/2024/features/cleric-subclass"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-18",
+    "name": "Clérigo 18",
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-19",
+    "name": "Clérigo 19",
+    "features": [
+      {
+        "index": "cleric-epic-boon",
+        "name": "Dádiva Épica",
+        "url": "/api/2024/features/cleric-epic-boon"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "cleric-20",
+    "name": "Clérigo 20",
+    "features": [
+      {
+        "index": "cleric-greater-divine-intervention",
+        "name": "Intervenção Divina Maior",
+        "url": "/api/2024/features/cleric-greater-divine-intervention"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    }
+  },
+  {
+    "index": "life-3",
+    "name": "Vida 3",
+    "features": [
+      {
+        "index": "life-disciple-of-life",
+        "url": "/api/2024/features/life-disciple-of-life",
+        "name": "Discípulo da Vida"
+      },
+      {
+        "index": "life-domain-spells",
+        "url": "/api/2024/features/life-domain-spells",
+        "name": "Magias do Domínio da Vida"
+      },
+      {
+        "index": "life-preserve-life",
+        "url": "/api/2024/features/life-preserve-life",
+        "name": "Preservar a Vida"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "subclass": {
+      "index": "life-domain",
+      "name": "Domínio da Vida",
+      "url": "/api/2024/subclasses/life-domain"
+    }
+  },
+  {
+    "index": "life-6",
+    "name": "Vida 6",
+    "features": [
+      {
+        "index": "life-blessed-healer",
+        "url": "/api/2024/features/life-blessed-healer",
+        "name": "Curandeiro Abençoado"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "subclass": {
+      "index": "life-domain",
+      "name": "Domínio da Vida",
+      "url": "/api/2024/subclasses/life-domain"
+    }
+  },
+  {
+    "index": "life-17",
+    "name": "Vida 17",
+    "features": [
+      {
+        "index": "life-supreme-healing",
+        "url": "/api/2024/features/life-supreme-healing",
+        "name": "Cura Suprema"
+      }
+    ],
+    "class": {
+      "index": "cleric",
+      "name": "Clérigo",
+      "url": "/api/2024/classes/cleric"
+    },
+    "subclass": {
+      "index": "life-domain",
+      "name": "Domínio da Vida",
+      "url": "/api/2024/subclasses/life-domain"
+    }
+  },
+  {
+    "index": "druid-1",
+    "name": "Druida 1",
+    "features": [
+      {
+        "index": "druid-druidic",
+        "name": "Druídico",
+        "url": "/api/2024/features/druid-druidic"
+      },
+      {
+        "index": "druid-primal-order",
+        "name": "Ordem Primitiva",
+        "url": "/api/2024/features/druid-primal-order"
+      },
+      {
+        "index": "druid-spellcasting",
+        "name": "Conjuração",
+        "url": "/api/2024/features/druid-spellcasting"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-2",
+    "name": "Druida 2",
+    "features": [
+      {
+        "index": "druid-wild-shape",
+        "name": "Forma Selvagem",
+        "url": "/api/2024/features/druid-wild-shape"
+      },
+      {
+        "index": "druid-wild-companion",
+        "name": "Companheiro Selvagem",
+        "url": "/api/2024/features/druid-wild-companion"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-3",
+    "name": "Druida 3",
+    "features": [
+      {
+        "index": "druid-subclass",
+        "name": "Subclasse de Druida",
+        "url": "/api/2024/features/druid-subclass"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-4",
+    "name": "Druida 4",
+    "features": [
+      {
+        "index": "druid-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/druid-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-5",
+    "name": "Druida 5",
+    "features": [
+      {
+        "index": "druid-wild-resurgence",
+        "name": "Ressurgimento Selvagem",
+        "url": "/api/2024/features/druid-wild-resurgence"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-6",
+    "name": "Druida 6",
+    "features": [
+      {
+        "index": "druid-subclass",
+        "name": "Subclasse de Druida",
+        "url": "/api/2024/features/druid-subclass"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-7",
+    "name": "Druida 7",
+    "features": [
+      {
+        "index": "druid-elemental-fury",
+        "name": "Fúria Elemental",
+        "url": "/api/2024/features/druid-elemental-fury"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-8",
+    "name": "Druida 8",
+    "features": [
+      {
+        "index": "druid-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/druid-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-9",
+    "name": "Druida 9",
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-10",
+    "name": "Druida 10",
+    "features": [
+      {
+        "index": "druid-subclass",
+        "name": "Subclasse de Druida",
+        "url": "/api/2024/features/druid-subclass"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-11",
+    "name": "Druida 11",
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-12",
+    "name": "Druida 12",
+    "features": [
+      {
+        "index": "druid-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/druid-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-13",
+    "name": "Druida 13",
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-14",
+    "name": "Druida 14",
+    "features": [
+      {
+        "index": "druid-subclass",
+        "name": "Subclasse de Druida",
+        "url": "/api/2024/features/druid-subclass"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-15",
+    "name": "Druida 15",
+    "features": [
+      {
+        "index": "druid-improved-elemental-fury",
+        "name": "Fúria Elemental Aprimorada",
+        "url": "/api/2024/features/druid-improved-elemental-fury"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-16",
+    "name": "Druida 16",
+    "features": [
+      {
+        "index": "druid-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/druid-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-17",
+    "name": "Druida 17",
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-18",
+    "name": "Druida 18",
+    "features": [
+      {
+        "index": "druid-beast-spells",
+        "name": "Magias Bestiais",
+        "url": "/api/2024/features/druid-beast-spells"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-19",
+    "name": "Druida 19",
+    "features": [
+      {
+        "index": "druid-epic-boon",
+        "name": "Dádiva Épica",
+        "url": "/api/2024/features/druid-epic-boon"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "druid-20",
+    "name": "Druida 20",
+    "features": [
+      {
+        "index": "druid-archdruid",
+        "name": "Arquidruida",
+        "url": "/api/2024/features/druid-archdruid"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    }
+  },
+  {
+    "index": "land-3",
+    "name": "Terra 3",
+    "features": [
+      {
+        "index": "land-circle-of-the-land-spells",
+        "url": "/api/2024/features/land-circle-of-the-land-spells",
+        "name": "Magias do Círculo da Terra"
+      },
+      {
+        "index": "land-lands-aid",
+        "url": "/api/2024/features/land-lands-aid",
+        "name": "Auxílio da Terra"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "subclass": {
+      "index": "circle-of-the-land",
+      "name": "Círculo da Terra",
+      "url": "/api/2024/subclasses/circle-of-the-land"
+    }
+  },
+  {
+    "index": "land-6",
+    "name": "Terra 6",
+    "features": [
+      {
+        "index": "land-natural-recovery",
+        "url": "/api/2024/features/land-natural-recovery",
+        "name": "Recuperação Natural"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "subclass": {
+      "index": "circle-of-the-land",
+      "name": "Círculo da Terra",
+      "url": "/api/2024/subclasses/circle-of-the-land"
+    }
+  },
+  {
+    "index": "land-10",
+    "name": "Terra 10",
+    "features": [
+      {
+        "index": "land-natures-ward",
+        "url": "/api/2024/features/land-natures-ward",
+        "name": "Proteção da Natureza"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "subclass": {
+      "index": "circle-of-the-land",
+      "name": "Círculo da Terra",
+      "url": "/api/2024/subclasses/circle-of-the-land"
+    }
+  },
+  {
+    "index": "land-14",
+    "name": "Terra 14",
+    "features": [
+      {
+        "index": "land-natures-sanctuary",
+        "url": "/api/2024/features/land-natures-sanctuary",
+        "name": "Santuário Natural"
+      }
+    ],
+    "class": {
+      "index": "druid",
+      "name": "Druida",
+      "url": "/api/2024/classes/druid"
+    },
+    "subclass": {
+      "index": "circle-of-the-land",
+      "name": "Círculo da Terra",
+      "url": "/api/2024/subclasses/circle-of-the-land"
+    }
+  },
+  {
+    "index": "fighter-1",
+    "name": "Guerreiro 1",
+    "features": [
+      {
+        "index": "fighter-fighting-style",
+        "name": "Estilo de Luta",
+        "url": "/api/2024/features/fighter-fighting-style"
+      },
+      {
+        "index": "fighter-second-wind",
+        "name": "Retomar o Fôlego",
+        "url": "/api/2024/features/fighter-second-wind"
+      },
+      {
+        "index": "fighter-weapon-mastery",
+        "name": "Maestria em Arma",
+        "url": "/api/2024/features/fighter-weapon-mastery"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-2",
+    "name": "Guerreiro 2",
+    "features": [
+      {
+        "index": "fighter-action-surge",
+        "name": "Surto de Ação",
+        "url": "/api/2024/features/fighter-action-surge"
+      },
+      {
+        "index": "fighter-tactical-mind",
+        "name": "Mente Tática",
+        "url": "/api/2024/features/fighter-tactical-mind"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-3",
+    "name": "Guerreiro 3",
+    "features": [
+      {
+        "index": "fighter-subclass",
+        "name": "Subclasse de Guerreiro",
+        "url": "/api/2024/features/fighter-subclass"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-4",
+    "name": "Guerreiro 4",
+    "features": [
+      {
+        "index": "fighter-ability-score-improvement",
+        "url": "/api/2024/features/fighter-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-5",
+    "name": "Guerreiro 5",
+    "features": [
+      {
+        "index": "fighter-extra-attack",
+        "url": "/api/2024/features/fighter-extra-attack",
+        "name": "Ataque Extra"
+      },
+      {
+        "index": "fighter-tactical-shift",
+        "url": "/api/2024/features/fighter-tactical-shift",
+        "name": "Deslocamento Tático"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-6",
+    "name": "Guerreiro 6",
+    "features": [
+      {
+        "index": "fighter-ability-score-improvement",
+        "url": "/api/2024/features/fighter-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-7",
+    "name": "Guerreiro 7",
+    "features": [
+      {
+        "index": "fighter-subclass",
+        "url": "/api/2024/features/fighter-subclass",
+        "name": "Subclasse de Guerreiro"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-8",
+    "name": "Guerreiro 8",
+    "features": [
+      {
+        "index": "fighter-ability-score-improvement",
+        "url": "/api/2024/features/fighter-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-9",
+    "name": "Guerreiro 9",
+    "features": [
+      {
+        "index": "fighter-indomitable",
+        "url": "/api/2024/features/fighter-indomitable",
+        "name": "Indomável"
+      },
+      {
+        "index": "fighter-tactical-master",
+        "url": "/api/2024/features/fighter-tactical-master",
+        "name": "Mestre Tático"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-10",
+    "name": "Guerreiro 10",
+    "features": [
+      {
+        "index": "fighter-subclass",
+        "url": "/api/2024/features/fighter-subclass",
+        "name": "Subclasse de Guerreiro"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-11",
+    "name": "Guerreiro 11",
+    "features": [
+      {
+        "index": "fighter-two-extra-attacks",
+        "url": "/api/2024/features/fighter-two-extra-attacks",
+        "name": "Dois Ataques Extras"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-12",
+    "name": "Guerreiro 12",
+    "features": [
+      {
+        "index": "fighter-ability-score-improvement",
+        "url": "/api/2024/features/fighter-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-13",
+    "name": "Guerreiro 13",
+    "features": [
+      {
+        "index": "fighter-indomitable",
+        "url": "/api/2024/features/fighter-indomitable",
+        "name": "Indomável"
+      },
+      {
+        "index": "fighter-studied-attacks",
+        "url": "/api/2024/features/fighter-studied-attacks",
+        "name": "Ataques Estudados"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-14",
+    "name": "Guerreiro 14",
+    "features": [
+      {
+        "index": "fighter-ability-score-improvement",
+        "url": "/api/2024/features/fighter-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-15",
+    "name": "Guerreiro 15",
+    "features": [
+      {
+        "index": "fighter-subclass",
+        "url": "/api/2024/features/fighter-subclass",
+        "name": "Subclasse de Guerreiro"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-16",
+    "name": "Guerreiro 16",
+    "features": [
+      {
+        "index": "fighter-ability-score-improvement",
+        "url": "/api/2024/features/fighter-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-17",
+    "name": "Guerreiro 17",
+    "features": [
+      {
+        "index": "fighter-action-surge",
+        "url": "/api/2024/features/fighter-action-surge",
+        "name": "Surto de Ação"
+      },
+      {
+        "index": "fighter-indomitable",
+        "url": "/api/2024/features/fighter-indomitable",
+        "name": "Indomável"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-18",
+    "name": "Guerreiro 18",
+    "features": [
+      {
+        "index": "fighter-subclass",
+        "url": "/api/2024/features/fighter-subclass",
+        "name": "Subclasse de Guerreiro"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-19",
+    "name": "Guerreiro 19",
+    "features": [
+      {
+        "index": "fighter-epic-boon",
+        "url": "/api/2024/features/fighter-epic-boon",
+        "name": "Dádiva Épica"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "fighter-20",
+    "name": "Guerreiro 20",
+    "features": [
+      {
+        "index": "fighter-three-extra-attacks",
+        "url": "/api/2024/features/fighter-three-extra-attacks",
+        "name": "Três Ataques Extras"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    }
+  },
+  {
+    "index": "champion-3",
+    "name": "Campeão 3",
+    "features": [
+      {
+        "index": "champion-improved-critical",
+        "url": "/api/2024/features/champion-improved-critical",
+        "name": "Crítico Aprimorado"
+      },
+      {
+        "index": "champion-remarkable-athlete",
+        "url": "/api/2024/features/champion-remarkable-athlete",
+        "name": "Atleta Extraordinário"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    },
+    "subclass": {
+      "index": "champion",
+      "name": "Campeão",
+      "url": "/api/2024/subclasses/champion"
+    }
+  },
+  {
+    "index": "champion-7",
+    "name": "Campeão 7",
+    "features": [
+      {
+        "index": "champion-additional-fighting-style",
+        "url": "/api/2024/features/champion-additional-fighting-style",
+        "name": "Estilo de Luta Adicional"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    },
+    "subclass": {
+      "index": "champion",
+      "name": "Campeão",
+      "url": "/api/2024/subclasses/champion"
+    }
+  },
+  {
+    "index": "champion-10",
+    "name": "Campeão 10",
+    "features": [
+      {
+        "index": "champion-heroic-warrior",
+        "url": "/api/2024/features/champion-heroic-warrior",
+        "name": "Guerreiro Heroico"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    },
+    "subclass": {
+      "index": "champion",
+      "name": "Campeão",
+      "url": "/api/2024/subclasses/champion"
+    }
+  },
+  {
+    "index": "champion-15",
+    "name": "Campeão 15",
+    "features": [
+      {
+        "index": "champion-superior-critical",
+        "url": "/api/2024/features/champion-superior-critical",
+        "name": "Crítico Superior"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    },
+    "subclass": {
+      "index": "champion",
+      "name": "Campeão",
+      "url": "/api/2024/subclasses/champion"
+    }
+  },
+  {
+    "index": "champion-18",
+    "name": "Campeão 18",
+    "features": [
+      {
+        "index": "champion-survivor",
+        "url": "/api/2024/features/champion-survivor",
+        "name": "Sobrevivente"
+      }
+    ],
+    "class": {
+      "index": "fighter",
+      "name": "Guerreiro",
+      "url": "/api/2024/classes/fighter"
+    },
+    "subclass": {
+      "index": "champion",
+      "name": "Campeão",
+      "url": "/api/2024/subclasses/champion"
+    }
+  },
+  {
+    "index": "monk-1",
+    "name": "Monge 1",
+    "features": [
+      {
+        "index": "monk-martial-arts",
+        "name": "Artes Marciais",
+        "url": "/api/2024/features/monk-martial-arts"
+      },
+      {
+        "index": "monk-unarmored-defense",
+        "name": "Defesa sem Armadura",
+        "url": "/api/2024/features/monk-unarmored-defense"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-2",
+    "name": "Monge 2",
+    "features": [
+      {
+        "index": "monk-monks-focus",
+        "name": "Foco do Monge",
+        "url": "/api/2024/features/monk-monks-focus"
+      },
+      {
+        "index": "monk-unarmored-movement",
+        "name": "Movimento sem Armadura",
+        "url": "/api/2024/features/monk-unarmored-movement"
+      },
+      {
+        "index": "monk-uncanny-metabolism",
+        "name": "Metabolismo Sobrenatural",
+        "url": "/api/2024/features/monk-uncanny-metabolism"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-3",
+    "name": "Monge 3",
+    "features": [
+      {
+        "index": "monk-subclass",
+        "name": "Subclasse de Monge",
+        "url": "/api/2024/features/monk-subclass"
+      },
+      {
+        "index": "monk-deflect-attacks",
+        "name": "Defletir Ataques",
+        "url": "/api/2024/features/monk-deflect-attacks"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-4",
+    "name": "Monge 4",
+    "features": [
+      {
+        "index": "monk-ability-score-improvement",
+        "url": "/api/2024/features/monk-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      },
+      {
+        "index": "monk-slow-fall",
+        "name": "Queda Lenta",
+        "url": "/api/2024/features/monk-slow-fall"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-5",
+    "name": "Monge 5",
+    "features": [
+      {
+        "index": "monk-extra-attack",
+        "url": "/api/2024/features/monk-extra-attack",
+        "name": "Ataque Extra"
+      },
+      {
+        "index": "monk-stunning-strike",
+        "url": "/api/2024/features/monk-stunning-strike",
+        "name": "Ataque Atordoante"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-6",
+    "name": "Monge 6",
+    "features": [
+      {
+        "index": "monk-subclass",
+        "name": "Subclasse de Monge",
+        "url": "/api/2024/features/monk-subclass"
+      },
+      {
+        "index": "monk-empowered-strikes",
+        "url": "/api/2024/features/monk-empowered-strikes",
+        "name": "Golpes Potencializados"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-7",
+    "name": "Monge 7",
+    "features": [
+      {
+        "index": "monk-evasion",
+        "url": "/api/2024/features/monk-evasion",
+        "name": "Evasão"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-8",
+    "name": "Monge 8",
+    "features": [
+      {
+        "index": "monk-ability-score-improvement",
+        "url": "/api/2024/features/monk-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-9",
+    "name": "Monge 9",
+    "features": [
+      {
+        "index": "monk-acrobatic-movement",
+        "url": "/api/2024/features/monk-acrobatic-movement",
+        "name": "Movimento Acrobático"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-10",
+    "name": "Monge 10",
+    "features": [
+      {
+        "index": "monk-heightened-focus",
+        "url": "/api/2024/features/monk-heightened-focus",
+        "name": "Foco Aumentado"
+      },
+      {
+        "index": "monk-self-restoration",
+        "url": "/api/2024/features/monk-self-restoration",
+        "name": "Autorrestauração"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-11",
+    "name": "Monge 11",
+    "features": [
+      {
+        "index": "monk-subclass",
+        "url": "/api/2024/features/monk-subclass",
+        "name": "Subclasse de Monge"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-12",
+    "name": "Monge 12",
+    "features": [
+      {
+        "index": "monk-ability-score-improvement",
+        "url": "/api/2024/features/monk-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-13",
+    "name": "Monge 13",
+    "features": [
+      {
+        "index": "monk-deflect-energy",
+        "url": "/api/2024/features/monk-deflect-energy",
+        "name": "Defletir Energia"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-14",
+    "name": "Monge 14",
+    "features": [
+      {
+        "index": "monk-disciplined-survivor",
+        "url": "/api/2024/features/monk-disciplined-survivor",
+        "name": "Sobrevivente Disciplinado"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-15",
+    "name": "Monge 15",
+    "features": [
+      {
+        "index": "monk-perfect-focus",
+        "url": "/api/2024/features/monk-perfect-focus",
+        "name": "Foco Perfeito"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-16",
+    "name": "Monge 16",
+    "features": [
+      {
+        "index": "monk-ability-score-improvement",
+        "url": "/api/2024/features/monk-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-17",
+    "name": "Monge 17",
+    "features": [
+      {
+        "index": "monk-subclass",
+        "url": "/api/2024/features/monk-subclass",
+        "name": "Subclasse de Monge"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-18",
+    "name": "Monge 18",
+    "features": [
+      {
+        "index": "monk-superior-defense",
+        "url": "/api/2024/features/monk-superior-defense",
+        "name": "Defesa Superior"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-19",
+    "name": "Monge 19",
+    "features": [
+      {
+        "index": "monk-epic-boon",
+        "url": "/api/2024/features/monk-epic-boon",
+        "name": "Dádiva Épica"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "monk-20",
+    "name": "Monge 20",
+    "features": [
+      {
+        "index": "monk-body-and-mind",
+        "url": "/api/2024/features/monk-body-and-mind",
+        "name": "Corpo e Mente"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    }
+  },
+  {
+    "index": "open-hand-3",
+    "name": "Mão Aberta 3",
+    "features": [
+      {
+        "index": "open-hand-technique",
+        "url": "/api/2024/features/open-hand-technique",
+        "name": "Técnica da Mão Aberta"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    },
+    "subclass": {
+      "index": "warrior-of-the-open-hand",
+      "name": "Guerreiro da Mão Aberta",
+      "url": "/api/2024/subclasses/warrior-of-the-open-hand"
+    }
+  },
+  {
+    "index": "open-hand-6",
+    "name": "Mão Aberta 6",
+    "features": [
+      {
+        "index": "open-hand-wholeness-of-body",
+        "url": "/api/2024/features/open-hand-wholeness-of-body",
+        "name": "Integridade Corporal"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    },
+    "subclass": {
+      "index": "warrior-of-the-open-hand",
+      "name": "Guerreiro da Mão Aberta",
+      "url": "/api/2024/subclasses/warrior-of-the-open-hand"
+    }
+  },
+  {
+    "index": "open-hand-11",
+    "name": "Mão Aberta 11",
+    "features": [
+      {
+        "index": "open-hand-fleet-step",
+        "url": "/api/2024/features/open-hand-fleet-step",
+        "name": "Passo Veloz"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    },
+    "subclass": {
+      "index": "warrior-of-the-open-hand",
+      "name": "Guerreiro da Mão Aberta",
+      "url": "/api/2024/subclasses/warrior-of-the-open-hand"
+    }
+  },
+  {
+    "index": "open-hand-17",
+    "name": "Mão Aberta 17",
+    "features": [
+      {
+        "index": "open-hand-quivering-palm",
+        "url": "/api/2024/features/open-hand-quivering-palm",
+        "name": "Palma Vibrante"
+      }
+    ],
+    "class": {
+      "index": "monk",
+      "name": "Monge",
+      "url": "/api/2024/classes/monk"
+    },
+    "subclass": {
+      "index": "warrior-of-the-open-hand",
+      "name": "Guerreiro da Mão Aberta",
+      "url": "/api/2024/subclasses/warrior-of-the-open-hand"
+    }
+  },
+  {
+    "index": "paladin-1",
+    "name": "Paladino 1",
+    "features": [
+      {
+        "index": "paladin-lay-on-hands",
+        "name": "Cura pelas Mãos",
+        "url": "/api/2024/features/paladin-lay-on-hands"
+      },
+      {
+        "index": "paladin-spellcasting",
+        "name": "Conjuração",
+        "url": "/api/2024/features/paladin-spellcasting"
+      },
+      {
+        "index": "paladin-weapon-mastery",
+        "name": "Maestria em Arma",
+        "url": "/api/2024/features/paladin-weapon-mastery"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-2",
+    "name": "Paladino 2",
+    "features": [
+      {
+        "index": "paladin-fighting-style",
+        "name": "Estilo de Luta",
+        "url": "/api/2024/features/paladin-fighting-style"
+      },
+      {
+        "index": "paladin-paladins-smite",
+        "name": "Destruição do Paladino",
+        "url": "/api/2024/features/paladin-paladins-smite"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-3",
+    "name": "Paladino 3",
+    "features": [
+      {
+        "index": "paladin-channel-divinity",
+        "name": "Canalizar Divindade",
+        "url": "/api/2024/features/paladin-channel-divinity"
+      },
+      {
+        "index": "paladin-subclass",
+        "name": "Subclasse de Paladino",
+        "url": "/api/2024/features/paladin-subclass"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-4",
+    "name": "Paladino 4",
+    "features": [
+      {
+        "index": "paladin-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/paladin-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-5",
+    "name": "Paladino 5",
+    "features": [
+      {
+        "index": "paladin-extra-attack",
+        "name": "Ataque Extra",
+        "url": "/api/2024/features/paladin-extra-attack"
+      },
+      {
+        "index": "paladin-faithful-steed",
+        "name": "Montaria Fiel",
+        "url": "/api/2024/features/paladin-faithful-steed"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-6",
+    "name": "Paladino 6",
+    "features": [
+      {
+        "index": "paladin-aura-of-protection",
+        "name": "Aura de Proteção",
+        "url": "/api/2024/features/paladin-aura-of-protection"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-7",
+    "name": "Paladino 7",
+    "features": [
+      {
+        "index": "paladin-subclass",
+        "name": "Subclasse de Paladino",
+        "url": "/api/2024/features/paladin-subclass"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-8",
+    "name": "Paladino 8",
+    "features": [
+      {
+        "index": "paladin-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/paladin-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-9",
+    "name": "Paladino 9",
+    "features": [
+      {
+        "index": "paladin-abjure-foes",
+        "name": "Abjurar Inimigos",
+        "url": "/api/2024/features/paladin-abjure-foes"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-10",
+    "name": "Paladino 10",
+    "features": [
+      {
+        "index": "paladin-aura-of-courage",
+        "name": "Aura de Coragem",
+        "url": "/api/2024/features/paladin-aura-of-courage"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-11",
+    "name": "Paladino 11",
+    "features": [
+      {
+        "index": "paladin-radiant-strikes",
+        "name": "Golpes Radiantes",
+        "url": "/api/2024/features/paladin-radiant-strikes"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-12",
+    "name": "Paladino 12",
+    "features": [
+      {
+        "index": "paladin-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/paladin-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-13",
+    "name": "Paladino 13",
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-14",
+    "name": "Paladino 14",
+    "features": [
+      {
+        "index": "paladin-restoring-touch",
+        "name": "Toque Restaurador",
+        "url": "/api/2024/features/paladin-restoring-touch"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-15",
+    "name": "Paladino 15",
+    "features": [
+      {
+        "index": "paladin-subclass",
+        "name": "Subclasse de Paladino",
+        "url": "/api/2024/features/paladin-subclass"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-16",
+    "name": "Paladino 16",
+    "features": [
+      {
+        "index": "paladin-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/paladin-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-17",
+    "name": "Paladino 17",
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-18",
+    "name": "Paladino 18",
+    "features": [
+      {
+        "index": "paladin-aura-expansion",
+        "name": "Expansão de Aura",
+        "url": "/api/2024/features/paladin-aura-expansion"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-19",
+    "name": "Paladino 19",
+    "features": [
+      {
+        "index": "paladin-epic-boon",
+        "name": "Dádiva Épica",
+        "url": "/api/2024/features/paladin-epic-boon"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "paladin-20",
+    "name": "Paladino 20",
+    "features": [
+      {
+        "index": "paladin-subclass",
+        "name": "Subclasse de Paladino",
+        "url": "/api/2024/features/paladin-subclass"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    }
+  },
+  {
+    "index": "devotion-3",
+    "name": "Devoção 3",
+    "features": [
+      {
+        "index": "devotion-oath-of-devotion-spells",
+        "url": "/api/2024/features/devotion-oath-of-devotion-spells",
+        "name": "Magias do Juramento de Devoção"
+      },
+      {
+        "index": "devotion-sacred-weapon",
+        "url": "/api/2024/features/devotion-sacred-weapon",
+        "name": "Arma Sagrada"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    },
+    "subclass": {
+      "index": "oath-of-devotion",
+      "name": "Juramento de Devoção",
+      "url": "/api/2024/subclasses/oath-of-devotion"
+    }
+  },
+  {
+    "index": "devotion-7",
+    "name": "Devoção 7",
+    "features": [
+      {
+        "index": "devotion-aura-of-devotion",
+        "url": "/api/2024/features/devotion-aura-of-devotion",
+        "name": "Aura de Devoção"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    },
+    "subclass": {
+      "index": "oath-of-devotion",
+      "name": "Juramento de Devoção",
+      "url": "/api/2024/subclasses/oath-of-devotion"
+    }
+  },
+  {
+    "index": "devotion-15",
+    "name": "Devoção 15",
+    "features": [
+      {
+        "index": "devotion-smite-of-protection",
+        "url": "/api/2024/features/devotion-smite-of-protection",
+        "name": "Destruição Protetora"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    },
+    "subclass": {
+      "index": "oath-of-devotion",
+      "name": "Juramento de Devoção",
+      "url": "/api/2024/subclasses/oath-of-devotion"
+    }
+  },
+  {
+    "index": "devotion-20",
+    "name": "Devoção 20",
+    "features": [
+      {
+        "index": "devotion-holy-nimbus",
+        "url": "/api/2024/features/devotion-holy-nimbus",
+        "name": "Halo Sagrado"
+      }
+    ],
+    "class": {
+      "index": "paladin",
+      "name": "Paladino",
+      "url": "/api/2024/classes/paladin"
+    },
+    "subclass": {
+      "index": "oath-of-devotion",
+      "name": "Juramento de Devoção",
+      "url": "/api/2024/subclasses/oath-of-devotion"
+    }
+  },
+  {
+    "index": "ranger-1",
+    "name": "Patrulheiro 1",
+    "features": [
+      {
+        "index": "ranger-favored-enemy",
+        "name": "Inimigo Favorito",
+        "url": "/api/2024/features/ranger-favored-enemy"
+      },
+      {
+        "index": "ranger-spellcasting",
+        "name": "Conjuração",
+        "url": "/api/2024/features/ranger-spellcasting"
+      },
+      {
+        "index": "ranger-weapon-mastery",
+        "name": "Maestria em Arma",
+        "url": "/api/2024/features/ranger-weapon-mastery"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-2",
+    "name": "Patrulheiro 2",
+    "features": [
+      {
+        "index": "ranger-deft-explorer",
+        "name": "Explorador Hábil",
+        "url": "/api/2024/features/ranger-deft-explorer"
+      },
+      {
+        "index": "ranger-fighting-style",
+        "name": "Estilo de Luta",
+        "url": "/api/2024/features/ranger-fighting-style"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-3",
+    "name": "Patrulheiro 3",
+    "features": [
+      {
+        "index": "ranger-subclass",
+        "name": "Subclasse de Patrulheiro",
+        "url": "/api/2024/features/ranger-subclass"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-4",
+    "name": "Patrulheiro 4",
+    "features": [
+      {
+        "index": "ranger-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/ranger-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-5",
+    "name": "Patrulheiro 5",
+    "features": [
+      {
+        "index": "ranger-extra-attack",
+        "name": "Ataque Extra",
+        "url": "/api/2024/features/ranger-extra-attack"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-6",
+    "name": "Patrulheiro 6",
+    "features": [
+      {
+        "index": "ranger-roving",
+        "name": "Andarilho",
+        "url": "/api/2024/features/ranger-roving"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-7",
+    "name": "Patrulheiro 7",
+    "features": [
+      {
+        "index": "ranger-subclass",
+        "name": "Subclasse de Patrulheiro",
+        "url": "/api/2024/features/ranger-subclass"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-8",
+    "name": "Patrulheiro 8",
+    "features": [
+      {
+        "index": "ranger-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/ranger-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-9",
+    "name": "Patrulheiro 9",
+    "features": [
+      {
+        "index": "ranger-expertise",
+        "name": "Especialização",
+        "url": "/api/2024/features/ranger-expertise"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-10",
+    "name": "Patrulheiro 10",
+    "features": [
+      {
+        "index": "ranger-tireless",
+        "name": "Incansável",
+        "url": "/api/2024/features/ranger-tireless"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-11",
+    "name": "Patrulheiro 11",
+    "features": [
+      {
+        "index": "ranger-subclass",
+        "name": "Subclasse de Patrulheiro",
+        "url": "/api/2024/features/ranger-subclass"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-12",
+    "name": "Patrulheiro 12",
+    "features": [
+      {
+        "index": "ranger-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/ranger-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-13",
+    "name": "Patrulheiro 13",
+    "features": [
+      {
+        "index": "ranger-relentless-hunter",
+        "name": "Caçador Implacável",
+        "url": "/api/2024/features/ranger-relentless-hunter"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-14",
+    "name": "Patrulheiro 14",
+    "features": [
+      {
+        "index": "ranger-natures-veil",
+        "name": "Véu da Natureza",
+        "url": "/api/2024/features/ranger-natures-veil"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-15",
+    "name": "Patrulheiro 15",
+    "features": [
+      {
+        "index": "ranger-subclass",
+        "name": "Subclasse de Patrulheiro",
+        "url": "/api/2024/features/ranger-subclass"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-16",
+    "name": "Patrulheiro 16",
+    "features": [
+      {
+        "index": "ranger-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/ranger-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-17",
+    "name": "Patrulheiro 17",
+    "features": [
+      {
+        "index": "ranger-precise-hunter",
+        "name": "Caçador Preciso",
+        "url": "/api/2024/features/ranger-precise-hunter"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-18",
+    "name": "Patrulheiro 18",
+    "features": [
+      {
+        "index": "ranger-feral-senses",
+        "name": "Sentidos Selvagens",
+        "url": "/api/2024/features/ranger-feral-senses"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-19",
+    "name": "Patrulheiro 19",
+    "features": [
+      {
+        "index": "ranger-epic-boon",
+        "name": "Dádiva Épica",
+        "url": "/api/2024/features/ranger-epic-boon"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "ranger-20",
+    "name": "Patrulheiro 20",
+    "features": [
+      {
+        "index": "ranger-foe-slayer",
+        "name": "Matador de Inimigos",
+        "url": "/api/2024/features/ranger-foe-slayer"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    }
+  },
+  {
+    "index": "hunter-3",
+    "name": "Caçador 3",
+    "features": [
+      {
+        "index": "hunter-hunters-lore",
+        "url": "/api/2024/features/hunter-hunters-lore",
+        "name": "Saber do Caçador"
+      },
+      {
+        "index": "hunter-hunters-prey",
+        "url": "/api/2024/features/hunter-hunters-prey",
+        "name": "Presa do Caçador"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    },
+    "subclass": {
+      "index": "hunter",
+      "name": "Caçador",
+      "url": "/api/2024/subclasses/hunter"
+    }
+  },
+  {
+    "index": "hunter-7",
+    "name": "Caçador 7",
+    "features": [
+      {
+        "index": "hunter-defensive-tactics",
+        "url": "/api/2024/features/hunter-defensive-tactics",
+        "name": "Táticas Defensivas"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    },
+    "subclass": {
+      "index": "hunter",
+      "name": "Caçador",
+      "url": "/api/2024/subclasses/hunter"
+    }
+  },
+  {
+    "index": "hunter-11",
+    "name": "Caçador 11",
+    "features": [
+      {
+        "index": "hunter-superior-hunters-prey",
+        "url": "/api/2024/features/hunter-superior-hunters-prey",
+        "name": "Presa de Caçador Superior"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    },
+    "subclass": {
+      "index": "hunter",
+      "name": "Caçador",
+      "url": "/api/2024/subclasses/hunter"
+    }
+  },
+  {
+    "index": "hunter-15",
+    "name": "Caçador 15",
+    "features": [
+      {
+        "index": "hunter-superior-hunters-defense",
+        "url": "/api/2024/features/hunter-superior-hunters-defense",
+        "name": "Defesa de Caçador Superior"
+      }
+    ],
+    "class": {
+      "index": "ranger",
+      "name": "Patrulheiro",
+      "url": "/api/2024/classes/ranger"
+    },
+    "subclass": {
+      "index": "hunter",
+      "name": "Caçador",
+      "url": "/api/2024/subclasses/hunter"
+    }
+  },
+  {
+    "index": "rogue-1",
+    "name": "Ladino 1",
+    "features": [
+      {
+        "index": "rogue-expertise",
+        "name": "Especialização",
+        "url": "/api/2024/features/rogue-expertise"
+      },
+      {
+        "index": "rogue-sneak-attack",
+        "name": "Ataque Furtivo",
+        "url": "/api/2024/features/rogue-sneak-attack"
+      },
+      {
+        "index": "rogue-thieves-cant",
+        "name": "Gíria de Ladrão",
+        "url": "/api/2024/features/rogue-thieves-cant"
+      },
+      {
+        "index": "rogue-weapon-mastery",
+        "name": "Maestria em Arma",
+        "url": "/api/2024/features/rogue-weapon-mastery"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-2",
+    "name": "Ladino 2",
+    "features": [
+      {
+        "index": "rogue-cunning-action",
+        "name": "Ação Ardilosa",
+        "url": "/api/2024/features/rogue-cunning-action"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-3",
+    "name": "Ladino 3",
+    "features": [
+      {
+        "index": "rogue-subclass",
+        "name": "Subclasse de Ladino",
+        "url": "/api/2024/features/rogue-subclass"
+      },
+      {
+        "index": "rogue-steady-aim",
+        "name": "Mira Firme",
+        "url": "/api/2024/features/rogue-steady-aim"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-4",
+    "name": "Ladino 4",
+    "features": [
+      {
+        "index": "rogue-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/rogue-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-5",
+    "name": "Ladino 5",
+    "features": [
+      {
+        "index": "rogue-cunning-strike",
+        "name": "Golpe Ardiloso",
+        "url": "/api/2024/features/rogue-cunning-strike"
+      },
+      {
+        "index": "rogue-uncanny-dodge",
+        "name": "Esquiva Sobrenatural",
+        "url": "/api/2024/features/rogue-uncanny-dodge"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-6",
+    "name": "Ladino 6",
+    "features": [
+      {
+        "index": "rogue-expertise",
+        "name": "Especialização",
+        "url": "/api/2024/features/rogue-expertise"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-7",
+    "name": "Ladino 7",
+    "features": [
+      {
+        "index": "rogue-evasion",
+        "name": "Evasão",
+        "url": "/api/2024/features/rogue-evasion"
+      },
+      {
+        "index": "rogue-reliable-talent",
+        "name": "Talento Confiável",
+        "url": "/api/2024/features/rogue-reliable-talent"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-8",
+    "name": "Ladino 8",
+    "features": [
+      {
+        "index": "rogue-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/rogue-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-9",
+    "name": "Ladino 9",
+    "features": [
+      {
+        "index": "rogue-subclass",
+        "name": "Subclasse de Ladino",
+        "url": "/api/2024/features/rogue-subclass"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-10",
+    "name": "Ladino 10",
+    "features": [
+      {
+        "index": "rogue-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/rogue-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-11",
+    "name": "Ladino 11",
+    "features": [
+      {
+        "index": "rogue-improved-cunning-strike",
+        "name": "Golpe Ardiloso Aprimorado",
+        "url": "/api/2024/features/rogue-improved-cunning-strike"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-12",
+    "name": "Ladino 12",
+    "features": [
+      {
+        "index": "rogue-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/rogue-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-13",
+    "name": "Ladino 13",
+    "features": [
+      {
+        "index": "rogue-subclass",
+        "name": "Subclasse de Ladino",
+        "url": "/api/2024/features/rogue-subclass"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-14",
+    "name": "Ladino 14",
+    "features": [
+      {
+        "index": "rogue-devious-strikes",
+        "name": "Golpes Traiçoeiros",
+        "url": "/api/2024/features/rogue-devious-strikes"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-15",
+    "name": "Ladino 15",
+    "features": [
+      {
+        "index": "rogue-slippery-mind",
+        "name": "Mente Escorregadia",
+        "url": "/api/2024/features/rogue-slippery-mind"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-16",
+    "name": "Ladino 16",
+    "features": [
+      {
+        "index": "rogue-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/rogue-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-17",
+    "name": "Ladino 17",
+    "features": [
+      {
+        "index": "rogue-subclass",
+        "name": "Subclasse de Ladino",
+        "url": "/api/2024/features/rogue-subclass"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-18",
+    "name": "Ladino 18",
+    "features": [
+      {
+        "index": "rogue-elusive",
+        "name": "Elusivo",
+        "url": "/api/2024/features/rogue-elusive"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-19",
+    "name": "Ladino 19",
+    "features": [
+      {
+        "index": "rogue-epic-boon",
+        "name": "Dádiva Épica",
+        "url": "/api/2024/features/rogue-epic-boon"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "rogue-20",
+    "name": "Ladino 20",
+    "features": [
+      {
+        "index": "rogue-stroke-of-luck",
+        "name": "Golpe de Sorte",
+        "url": "/api/2024/features/rogue-stroke-of-luck"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    }
+  },
+  {
+    "index": "thief-3",
+    "name": "Ladrão 3",
+    "features": [
+      {
+        "index": "thief-fast-hands",
+        "url": "/api/2024/features/thief-fast-hands",
+        "name": "Mãos Rápidas"
+      },
+      {
+        "index": "thief-second-story-work",
+        "url": "/api/2024/features/thief-second-story-work",
+        "name": "Trabalho no Segundo Andar"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    },
+    "subclass": {
+      "index": "thief",
+      "name": "Ladrão",
+      "url": "/api/2024/subclasses/thief"
+    }
+  },
+  {
+    "index": "thief-9",
+    "name": "Ladrão 9",
+    "features": [
+      {
+        "index": "thief-supreme-sneak",
+        "url": "/api/2024/features/thief-supreme-sneak",
+        "name": "Furtividade Suprema"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    },
+    "subclass": {
+      "index": "thief",
+      "name": "Ladrão",
+      "url": "/api/2024/subclasses/thief"
+    }
+  },
+  {
+    "index": "thief-13",
+    "name": "Ladrão 13",
+    "features": [
+      {
+        "index": "thief-use-magic-device",
+        "url": "/api/2024/features/thief-use-magic-device",
+        "name": "Usar Instrumento Mágico"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    },
+    "subclass": {
+      "index": "thief",
+      "name": "Ladrão",
+      "url": "/api/2024/subclasses/thief"
+    }
+  },
+  {
+    "index": "thief-17",
+    "name": "Ladrão 17",
+    "features": [
+      {
+        "index": "thief-thiefs-reflexes",
+        "url": "/api/2024/features/thief-thiefs-reflexes",
+        "name": "Reflexos de Ladrão"
+      }
+    ],
+    "class": {
+      "index": "rogue",
+      "name": "Ladino",
+      "url": "/api/2024/classes/rogue"
+    },
+    "subclass": {
+      "index": "thief",
+      "name": "Ladrão",
+      "url": "/api/2024/subclasses/thief"
+    }
+  },
+  {
+    "index": "sorcerer-1",
+    "name": "Feiticeiro 1",
+    "features": [
+      {
+        "index": "sorcerer-innate-sorcery",
+        "name": "Feitiçaria Inata",
+        "url": "/api/2024/features/sorcerer-innate-sorcery"
+      },
+      {
+        "index": "sorcerer-spellcasting",
+        "name": "Conjuração",
+        "url": "/api/2024/features/sorcerer-spellcasting"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-2",
+    "name": "Feiticeiro 2",
+    "features": [
+      {
+        "index": "sorcerer-font-of-magic",
+        "name": "Fonte de Magia",
+        "url": "/api/2024/features/sorcerer-font-of-magic"
+      },
+      {
+        "index": "sorcerer-metamagic",
+        "name": "Metamagia",
+        "url": "/api/2024/features/sorcerer-metamagic"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-3",
+    "name": "Feiticeiro 3",
+    "features": [
+      {
+        "index": "sorcerer-subclass",
+        "name": "Subclasse de Feiticeiro",
+        "url": "/api/2024/features/sorcerer-subclass"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-4",
+    "name": "Feiticeiro 4",
+    "features": [
+      {
+        "index": "sorcerer-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/sorcerer-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-5",
+    "name": "Feiticeiro 5",
+    "features": [
+      {
+        "index": "sorcerer-sorcerous-restoration",
+        "name": "Restauração Feiticeira",
+        "url": "/api/2024/features/sorcerer-sorcerous-restoration"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-6",
+    "name": "Feiticeiro 6",
+    "features": [
+      {
+        "index": "sorcerer-subclass",
+        "name": "Subclasse de Feiticeiro",
+        "url": "/api/2024/features/sorcerer-subclass"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-7",
+    "name": "Feiticeiro 7",
+    "features": [
+      {
+        "index": "sorcerer-sorcery-incarnate",
+        "name": "Feitiçaria Encarnada",
+        "url": "/api/2024/features/sorcerer-sorcery-incarnate"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-8",
+    "name": "Feiticeiro 8",
+    "features": [
+      {
+        "index": "sorcerer-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/sorcerer-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-9",
+    "name": "Feiticeiro 9",
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-10",
+    "name": "Feiticeiro 10",
+    "features": [
+      {
+        "index": "sorcerer-metamagic",
+        "name": "Metamagia",
+        "url": "/api/2024/features/sorcerer-metamagic"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-11",
+    "name": "Feiticeiro 11",
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-12",
+    "name": "Feiticeiro 12",
+    "features": [
+      {
+        "index": "sorcerer-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/sorcerer-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-13",
+    "name": "Feiticeiro 13",
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-14",
+    "name": "Feiticeiro 14",
+    "features": [
+      {
+        "index": "sorcerer-subclass",
+        "name": "Subclasse de Feiticeiro",
+        "url": "/api/2024/features/sorcerer-subclass"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-15",
+    "name": "Feiticeiro 15",
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-16",
+    "name": "Feiticeiro 16",
+    "features": [
+      {
+        "index": "sorcerer-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/sorcerer-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-17",
+    "name": "Feiticeiro 17",
+    "features": [
+      {
+        "index": "sorcerer-metamagic",
+        "name": "Metamagia",
+        "url": "/api/2024/features/sorcerer-metamagic"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-18",
+    "name": "Feiticeiro 18",
+    "features": [
+      {
+        "index": "sorcerer-subclass",
+        "name": "Subclasse de Feiticeiro",
+        "url": "/api/2024/features/sorcerer-subclass"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-19",
+    "name": "Feiticeiro 19",
+    "features": [
+      {
+        "index": "sorcerer-epic-boon",
+        "name": "Dádiva Épica",
+        "url": "/api/2024/features/sorcerer-epic-boon"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "sorcerer-20",
+    "name": "Feiticeiro 20",
+    "features": [
+      {
+        "index": "sorcerer-arcane-apotheosis",
+        "name": "Apoteose Arcana",
+        "url": "/api/2024/features/sorcerer-arcane-apotheosis"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    }
+  },
+  {
+    "index": "draconic-sorcery-3",
+    "name": "Feitiçaria Dracônica 3",
+    "features": [
+      {
+        "index": "draconic-sorcery-draconic-resilience",
+        "url": "/api/2024/features/draconic-sorcery-draconic-resilience",
+        "name": "Resiliência Dracônica"
+      },
+      {
+        "index": "draconic-sorcery-draconic-spells",
+        "url": "/api/2024/features/draconic-sorcery-draconic-spells",
+        "name": "Magias Dracônicas"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    },
+    "subclass": {
+      "index": "draconic-sorcery",
+      "name": "Feitiçaria Dracônica",
+      "url": "/api/2024/subclasses/draconic-sorcery"
+    }
+  },
+  {
+    "index": "draconic-sorcery-6",
+    "name": "Feitiçaria Dracônica 6",
+    "features": [
+      {
+        "index": "draconic-sorcery-elemental-affinity",
+        "url": "/api/2024/features/draconic-sorcery-elemental-affinity",
+        "name": "Afinidade Elemental"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    },
+    "subclass": {
+      "index": "draconic-sorcery",
+      "name": "Feitiçaria Dracônica",
+      "url": "/api/2024/subclasses/draconic-sorcery"
+    }
+  },
+  {
+    "index": "draconic-sorcery-14",
+    "name": "Feitiçaria Dracônica 14",
+    "features": [
+      {
+        "index": "draconic-sorcery-dragon-wings",
+        "url": "/api/2024/features/draconic-sorcery-dragon-wings",
+        "name": "Asas de Dragão"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    },
+    "subclass": {
+      "index": "draconic-sorcery",
+      "name": "Feitiçaria Dracônica",
+      "url": "/api/2024/subclasses/draconic-sorcery"
+    }
+  },
+  {
+    "index": "draconic-sorcery-18",
+    "name": "Feitiçaria Dracônica 18",
+    "features": [
+      {
+        "index": "draconic-sorcery-dragon-companion",
+        "url": "/api/2024/features/draconic-sorcery-dragon-companion",
+        "name": "Companheiro Dracônico"
+      }
+    ],
+    "class": {
+      "index": "sorcerer",
+      "name": "Feiticeiro",
+      "url": "/api/2024/classes/sorcerer"
+    },
+    "subclass": {
+      "index": "draconic-sorcery",
+      "name": "Feitiçaria Dracônica",
+      "url": "/api/2024/subclasses/draconic-sorcery"
+    }
+  },
+  {
+    "index": "warlock-1",
+    "name": "Bruxo 1",
+    "features": [
+      {
+        "index": "warlock-eldritch-invocations",
+        "name": "Invocações Místicas",
+        "url": "/api/2024/features/warlock-eldritch-invocations"
+      },
+      {
+        "index": "warlock-pact-magic",
+        "name": "Magia de Pacto",
+        "url": "/api/2024/features/warlock-pact-magic"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-2",
+    "name": "Bruxo 2",
+    "features": [
+      {
+        "index": "warlock-magical-cunning",
+        "name": "Astúcia Mágica",
+        "url": "/api/2024/features/warlock-magical-cunning"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-3",
+    "name": "Bruxo 3",
+    "features": [
+      {
+        "index": "warlock-subclass",
+        "name": "Subclasse de Bruxo",
+        "url": "/api/2024/features/warlock-subclass"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-4",
+    "name": "Bruxo 4",
+    "features": [
+      {
+        "index": "warlock-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/warlock-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-5",
+    "name": "Bruxo 5",
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-6",
+    "name": "Bruxo 6",
+    "features": [
+      {
+        "index": "warlock-subclass",
+        "name": "Subclasse de Bruxo",
+        "url": "/api/2024/features/warlock-subclass"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-7",
+    "name": "Bruxo 7",
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-8",
+    "name": "Bruxo 8",
+    "features": [
+      {
+        "index": "warlock-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/warlock-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-9",
+    "name": "Bruxo 9",
+    "features": [
+      {
+        "index": "warlock-contact-patron",
+        "name": "Contatar Patrono",
+        "url": "/api/2024/features/warlock-contact-patron"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-10",
+    "name": "Bruxo 10",
+    "features": [
+      {
+        "index": "warlock-subclass",
+        "name": "Subclasse de Bruxo",
+        "url": "/api/2024/features/warlock-subclass"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-11",
+    "name": "Bruxo 11",
+    "features": [
+      {
+        "index": "warlock-mystic-arcanum",
+        "name": "Arcana Mística",
+        "url": "/api/2024/features/warlock-mystic-arcanum"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-12",
+    "name": "Bruxo 12",
+    "features": [
+      {
+        "index": "warlock-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/warlock-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-13",
+    "name": "Bruxo 13",
+    "features": [
+      {
+        "index": "warlock-mystic-arcanum",
+        "name": "Arcana Mística",
+        "url": "/api/2024/features/warlock-mystic-arcanum"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-14",
+    "name": "Bruxo 14",
+    "features": [
+      {
+        "index": "warlock-subclass",
+        "name": "Subclasse de Bruxo",
+        "url": "/api/2024/features/warlock-subclass"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-15",
+    "name": "Bruxo 15",
+    "features": [
+      {
+        "index": "warlock-mystic-arcanum",
+        "name": "Arcana Mística",
+        "url": "/api/2024/features/warlock-mystic-arcanum"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-16",
+    "name": "Bruxo 16",
+    "features": [
+      {
+        "index": "warlock-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/warlock-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-17",
+    "name": "Bruxo 17",
+    "features": [
+      {
+        "index": "warlock-mystic-arcanum",
+        "name": "Arcana Mística",
+        "url": "/api/2024/features/warlock-mystic-arcanum"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-18",
+    "name": "Bruxo 18",
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-19",
+    "name": "Bruxo 19",
+    "features": [
+      {
+        "index": "warlock-epic-boon",
+        "name": "Dádiva Épica",
+        "url": "/api/2024/features/warlock-epic-boon"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "warlock-20",
+    "name": "Bruxo 20",
+    "features": [
+      {
+        "index": "warlock-eldritch-master",
+        "name": "Mestre Místico",
+        "url": "/api/2024/features/warlock-eldritch-master"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    }
+  },
+  {
+    "index": "fiend-patron-3",
+    "name": "Patrono Corruptor 3",
+    "features": [
+      {
+        "index": "fiend-patron-dark-ones-blessing",
+        "url": "/api/2024/features/fiend-patron-dark-ones-blessing",
+        "name": "Bênção do Obscuro"
+      },
+      {
+        "index": "fiend-patron-fiend-spells",
+        "url": "/api/2024/features/fiend-patron-fiend-spells",
+        "name": "Magias de Corruptor"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    },
+    "subclass": {
+      "index": "fiend-patron",
+      "name": "Patrono Corruptor",
+      "url": "/api/2024/subclasses/fiend-patron"
+    }
+  },
+  {
+    "index": "fiend-patron-6",
+    "name": "Patrono Corruptor 6",
+    "features": [
+      {
+        "index": "fiend-patron-dark-ones-own-luck",
+        "url": "/api/2024/features/fiend-patron-dark-ones-own-luck",
+        "name": "Sorte do Próprio Obscuro"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    },
+    "subclass": {
+      "index": "fiend-patron",
+      "name": "Patrono Corruptor",
+      "url": "/api/2024/subclasses/fiend-patron"
+    }
+  },
+  {
+    "index": "fiend-patron-10",
+    "name": "Patrono Corruptor 10",
+    "features": [
+      {
+        "index": "fiend-patron-fiendish-resilience",
+        "url": "/api/2024/features/fiend-patron-fiendish-resilience",
+        "name": "Resiliência Corruptora"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    },
+    "subclass": {
+      "index": "fiend-patron",
+      "name": "Patrono Corruptor",
+      "url": "/api/2024/subclasses/fiend-patron"
+    }
+  },
+  {
+    "index": "fiend-patron-14",
+    "name": "Patrono Corruptor 14",
+    "features": [
+      {
+        "index": "fiend-patron-hurl-through-hell",
+        "url": "/api/2024/features/fiend-patron-hurl-through-hell",
+        "name": "Lançar no Inferno"
+      }
+    ],
+    "class": {
+      "index": "warlock",
+      "name": "Bruxo",
+      "url": "/api/2024/classes/warlock"
+    },
+    "subclass": {
+      "index": "fiend-patron",
+      "name": "Patrono Corruptor",
+      "url": "/api/2024/subclasses/fiend-patron"
+    }
+  },
+  {
+    "index": "wizard-1",
+    "name": "Mago 1",
+    "features": [
+      {
+        "index": "wizard-arcane-recovery",
+        "name": "Recuperação Arcana",
+        "url": "/api/2024/features/wizard-arcane-recovery"
+      },
+      {
+        "index": "wizard-ritual-adept",
+        "name": "Adepto de Rituais",
+        "url": "/api/2024/features/wizard-ritual-adept"
+      },
+      {
+        "index": "wizard-spellcasting",
+        "name": "Conjuração",
+        "url": "/api/2024/features/wizard-spellcasting"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-2",
+    "name": "Mago 2",
+    "features": [
+      {
+        "index": "wizard-scholar",
+        "name": "Erudito",
+        "url": "/api/2024/features/wizard-scholar"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-3",
+    "name": "Mago 3",
+    "features": [
+      {
+        "index": "wizard-subclass",
+        "name": "Subclasse de Mago",
+        "url": "/api/2024/features/wizard-subclass"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-4",
+    "name": "Mago 4",
+    "features": [
+      {
+        "index": "wizard-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/wizard-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-5",
+    "name": "Mago 5",
+    "features": [
+      {
+        "index": "wizard-memorize-spell",
+        "name": "Memorizar Magia",
+        "url": "/api/2024/features/wizard-memorize-spell"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-6",
+    "name": "Mago 6",
+    "features": [
+      {
+        "index": "wizard-subclass",
+        "name": "Subclasse de Mago",
+        "url": "/api/2024/features/wizard-subclass"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-7",
+    "name": "Mago 7",
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-8",
+    "name": "Mago 8",
+    "features": [
+      {
+        "index": "wizard-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/wizard-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-9",
+    "name": "Mago 9",
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-10",
+    "name": "Mago 10",
+    "features": [
+      {
+        "index": "wizard-subclass",
+        "name": "Subclasse de Mago",
+        "url": "/api/2024/features/wizard-subclass"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-11",
+    "name": "Mago 11",
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-12",
+    "name": "Mago 12",
+    "features": [
+      {
+        "index": "wizard-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/wizard-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-13",
+    "name": "Mago 13",
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-14",
+    "name": "Mago 14",
+    "features": [
+      {
+        "index": "wizard-subclass",
+        "name": "Subclasse de Mago",
+        "url": "/api/2024/features/wizard-subclass"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-15",
+    "name": "Mago 15",
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-16",
+    "name": "Mago 16",
+    "features": [
+      {
+        "index": "wizard-ability-score-improvement",
+        "name": "Incremento no Valor de Habilidade",
+        "url": "/api/2024/features/wizard-ability-score-improvement"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-17",
+    "name": "Mago 17",
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-18",
+    "name": "Mago 18",
+    "features": [
+      {
+        "index": "wizard-spell-mastery",
+        "name": "Maestria em Magia",
+        "url": "/api/2024/features/wizard-spell-mastery"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-19",
+    "name": "Mago 19",
+    "features": [
+      {
+        "index": "wizard-epic-boon",
+        "name": "Dádiva Épica",
+        "url": "/api/2024/features/wizard-epic-boon"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "wizard-20",
+    "name": "Mago 20",
+    "features": [
+      {
+        "index": "wizard-signature-spells",
+        "name": "Assinaturas Mágicas",
+        "url": "/api/2024/features/wizard-signature-spells"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    }
+  },
+  {
+    "index": "evoker-3",
+    "name": "Evocador 3",
+    "features": [
+      {
+        "index": "evoker-evocation-savant",
+        "url": "/api/2024/features/evoker-evocation-savant",
+        "name": "Especialista em Evocação"
+      },
+      {
+        "index": "evoker-potent-cantrip",
+        "url": "/api/2024/features/evoker-potent-cantrip",
+        "name": "Truque Potente"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    },
+    "subclass": {
+      "index": "evoker",
+      "name": "Evocador",
+      "url": "/api/2024/subclasses/evoker"
+    }
+  },
+  {
+    "index": "evoker-6",
+    "name": "Evocador 6",
+    "features": [
+      {
+        "index": "evoker-sculpt-spells",
+        "url": "/api/2024/features/evoker-sculpt-spells",
+        "name": "Esculpir Magias"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    },
+    "subclass": {
+      "index": "evoker",
+      "name": "Evocador",
+      "url": "/api/2024/subclasses/evoker"
+    }
+  },
+  {
+    "index": "evoker-10",
+    "name": "Evocador 10",
+    "features": [
+      {
+        "index": "evoker-empowered-evocation",
+        "url": "/api/2024/features/evoker-empowered-evocation",
+        "name": "Evocação Potencializada"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    },
+    "subclass": {
+      "index": "evoker",
+      "name": "Evocador",
+      "url": "/api/2024/subclasses/evoker"
+    }
+  },
+  {
+    "index": "evoker-14",
+    "name": "Evocador 14",
+    "features": [
+      {
+        "index": "evoker-overchannel",
+        "url": "/api/2024/features/evoker-overchannel",
+        "name": "Sobrecanalizar"
+      }
+    ],
+    "class": {
+      "index": "wizard",
+      "name": "Mago",
+      "url": "/api/2024/classes/wizard"
+    },
+    "subclass": {
+      "index": "evoker",
+      "name": "Evocador",
+      "url": "/api/2024/subclasses/evoker"
+    }
+  }
+]

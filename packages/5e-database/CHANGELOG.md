@@ -5,6 +5,35 @@
 
 * **db:** add pt-BR translations for 2014 monsters ([#1324](https://github.com/5e-bits/5e-srd-api/issues/1324)) ([ba4f2da](https://github.com/5e-bits/5e-srd-api/commit/ba4f2dac03ef6d42520dcd3548214959fd603e47))
 
+## [7.11.0](https://github.com/5e-bits/5e-srd-api/compare/5e-database-v7.10.2...5e-database-v7.11.0) (2026-12-14)
+
+
+### Features
+
+* **db:** add pt-BR translations for 2024 monsters ([#1571](https://github.com/5e-bits/5e-srd-api/issues/1571)) ([24e27d7](https://github.com/5e-bits/5e-srd-api/commit/24e27d7a165e76e60ff0547ac045a0a95e3cd55f))
+* **db:** add pt-BR translations for 2024 spells ([#1570](https://github.com/5e-bits/5e-srd-api/issues/1570)) ([882ae25](https://github.com/5e-bits/5e-srd-api/commit/882ae25606691f4e771568e90881774f5613b812))
+* **db:** add pt-BR translations for classes and character options ([#1568](https://github.com/5e-bits/5e-srd-api/issues/1568)) ([a15479e](https://github.com/5e-bits/5e-srd-api/commit/a15479e1abd5eee801e92b90542c020d3fdf660d))
+* **db:** add pt-BR translations for equipment and magic items ([#1569](https://github.com/5e-bits/5e-srd-api/issues/1569)) ([4c05a14](https://github.com/5e-bits/5e-srd-api/commit/4c05a14c2ed52d957eb32b53e08ac20371156f7b))
+* **db:** add pt-BR translations for small reference tables ([#1567](https://github.com/5e-bits/5e-srd-api/issues/1567)) ([06ab55f](https://github.com/5e-bits/5e-srd-api/commit/06ab55fda0fee7b15197f7082f50a82243f8cb32))
+* **db:** complete pt-BR translations for 2014 rules ([#1572](https://github.com/5e-bits/5e-srd-api/issues/1572)) ([b180913](https://github.com/5e-bits/5e-srd-api/commit/b18091377f88025edbb302b208a87802cd1fdbd1))
+
+## [7.10.2](https://github.com/5e-bits/5e-srd-api/compare/5e-database-v7.10.1...5e-database-v7.10.2) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** bump redis from 6.3.1 to 6.4.0 ([#1518](https://github.com/5e-bits/5e-srd-api/issues/1518)) ([529ac72](https://github.com/5e-bits/5e-srd-api/commit/529ac729fbe911d9c1c3df11a810a40a3b24c21d))
+* **deps:** update dependencies within existing ranges ([#1527](https://github.com/5e-bits/5e-srd-api/issues/1527)) ([950f7db](https://github.com/5e-bits/5e-srd-api/commit/950f7db3125aea0f63923103c35c9494aca63097))
+
+## [7.10.1](https://github.com/5e-bits/5e-srd-api/compare/5e-database-v7.10.0...5e-database-v7.10.1) (2026-11-28)
+
+
+### Bug Fixes
+
+* Fixed some mistake in the cost/weight and/or damages of some items ([#1459](https://github.com/5e-bits/5e-srd-api/issues/1459)) ([b751f4a](https://github.com/5e-bits/5e-srd-api/commit/b751f4a1d630e1c58bb43edb5fbaa1d0ba336c5d))
+* **spells:** Add missing damage, aoe and dc to Spells and fix some typos ([#1464](https://github.com/5e-bits/5e-srd-api/issues/1464)) ([daa4ee7](https://github.com/5e-bits/5e-srd-api/commit/daa4ee7dddb5c5b9bb89c023b6af35b06cc9af71))
+* **spells:** Fix 2024 spells with components in range data ([#1504](https://github.com/5e-bits/5e-srd-api/issues/1504)) ([ef8d74a](https://github.com/5e-bits/5e-srd-api/commit/ef8d74a78255f2d08a2a6dbbe66d519d3929912c))
+
 ## [7.10.0](https://github.com/5e-bits/5e-srd-api/compare/5e-database-v7.9.1...5e-database-v7.10.0) (2026-11-18)
 
 

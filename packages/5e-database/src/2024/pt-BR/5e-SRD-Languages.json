@@ -1,0 +1,79 @@
+[
+  {
+    "index": "common",
+    "name": "Comum"
+  },
+  {
+    "index": "common-sign-language",
+    "name": "Língua de Sinais Comum"
+  },
+  {
+    "index": "draconic",
+    "name": "Dracônico"
+  },
+  {
+    "index": "dwarvish",
+    "name": "Anão"
+  },
+  {
+    "index": "elvish",
+    "name": "Élfico"
+  },
+  {
+    "index": "giant",
+    "name": "Gigante"
+  },
+  {
+    "index": "gnomish",
+    "name": "Gnômico"
+  },
+  {
+    "index": "goblin",
+    "name": "Goblin"
+  },
+  {
+    "index": "halfling",
+    "name": "Halfling"
+  },
+  {
+    "index": "orc",
+    "name": "Orc"
+  },
+  {
+    "index": "abyssal",
+    "name": "Abissal"
+  },
+  {
+    "index": "celestial",
+    "name": "Celestial"
+  },
+  {
+    "index": "deep-speech",
+    "name": "Dialeto Subterrâneo"
+  },
+  {
+    "index": "druidic",
+    "name": "Druídico"
+  },
+  {
+    "index": "infernal",
+    "name": "Infernal"
+  },
+  {
+    "index": "primordial",
+    "name": "Primordial",
+    "note": "O Primordial inclui os dialetos Aquan, Auran, Ignan e Terran. Criaturas que conhecem um desses dialetos podem se comunicar com aquelas que conhecem um dialeto diferente."
+  },
+  {
+    "index": "sylvan",
+    "name": "Silvestre"
+  },
+  {
+    "index": "thieves-cant",
+    "name": "Gíria de Ladrão"
+  },
+  {
+    "index": "undercommon",
+    "name": "Subcomum"
+  }
+]

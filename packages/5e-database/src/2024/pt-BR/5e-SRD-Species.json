@@ -1,0 +1,393 @@
+[
+  {
+    "index": "dragonborn",
+    "name": "Draconato",
+    "type": "Humanoide",
+    "size": "Médio",
+    "subspecies": [
+      {
+        "index": "draconic-ancestor-black",
+        "url": "/api/2024/subspecies/draconic-ancestor-black",
+        "name": "Ancestral Dracônico: Negro"
+      },
+      {
+        "index": "draconic-ancestor-blue",
+        "url": "/api/2024/subspecies/draconic-ancestor-blue",
+        "name": "Ancestral Dracônico: Azul"
+      },
+      {
+        "index": "draconic-ancestor-brass",
+        "url": "/api/2024/subspecies/draconic-ancestor-brass",
+        "name": "Ancestral Dracônico: Latão"
+      },
+      {
+        "index": "draconic-ancestor-bronze",
+        "url": "/api/2024/subspecies/draconic-ancestor-bronze",
+        "name": "Ancestral Dracônico: Bronze"
+      },
+      {
+        "index": "draconic-ancestor-copper",
+        "url": "/api/2024/subspecies/draconic-ancestor-copper",
+        "name": "Ancestral Dracônico: Cobre"
+      },
+      {
+        "index": "draconic-ancestor-gold",
+        "url": "/api/2024/subspecies/draconic-ancestor-gold",
+        "name": "Ancestral Dracônico: Ouro"
+      },
+      {
+        "index": "draconic-ancestor-green",
+        "url": "/api/2024/subspecies/draconic-ancestor-green",
+        "name": "Ancestral Dracônico: Verde"
+      },
+      {
+        "index": "draconic-ancestor-red",
+        "url": "/api/2024/subspecies/draconic-ancestor-red",
+        "name": "Ancestral Dracônico: Vermelho"
+      },
+      {
+        "index": "draconic-ancestor-silver",
+        "url": "/api/2024/subspecies/draconic-ancestor-silver",
+        "name": "Ancestral Dracônico: Prata"
+      },
+      {
+        "index": "draconic-ancestor-white",
+        "url": "/api/2024/subspecies/draconic-ancestor-white",
+        "name": "Ancestral Dracônico: Branco"
+      }
+    ],
+    "traits": [
+      {
+        "index": "draconic-ancestry",
+        "url": "/api/2024/traits/draconic-ancestry",
+        "name": "Ancestral Dracônico"
+      },
+      {
+        "index": "darkvision-60",
+        "url": "/api/2024/traits/darkvision-60",
+        "name": "Visão no Escuro (18 metros)"
+      },
+      {
+        "index": "draconic-flight",
+        "url": "/api/2024/traits/draconic-flight",
+        "name": "Voo Dracônico"
+      }
+    ]
+  },
+  {
+    "index": "dwarf",
+    "name": "Anão",
+    "type": "Humanoide",
+    "size": "Médio",
+    "traits": [
+      {
+        "index": "darkvision-120",
+        "url": "/api/2024/traits/darkvision-120",
+        "name": "Visão no Escuro (36 metros)"
+      },
+      {
+        "index": "dwarven-resilience",
+        "url": "/api/2024/traits/dwarven-resilience",
+        "name": "Resiliência Anã"
+      },
+      {
+        "index": "dwarven-toughness",
+        "url": "/api/2024/traits/dwarven-toughness",
+        "name": "Robustez Anã"
+      },
+      {
+        "index": "stonecunning",
+        "url": "/api/2024/traits/stonecunning",
+        "name": "Especialização em Rochas"
+      }
+    ]
+  },
+  {
+    "index": "elf",
+    "name": "Elfo",
+    "type": "Humanoide",
+    "size": "Médio",
+    "traits": [
+      {
+        "index": "darkvision-60",
+        "url": "/api/2024/traits/darkvision-60",
+        "name": "Visão no Escuro (18 metros)"
+      },
+      {
+        "index": "elven-lineage",
+        "url": "/api/2024/traits/elven-lineage",
+        "name": "Linhagem Élfica"
+      },
+      {
+        "index": "fey-ancestry",
+        "url": "/api/2024/traits/fey-ancestry",
+        "name": "Ancestral Feérico"
+      },
+      {
+        "index": "keen-senses",
+        "url": "/api/2024/traits/keen-senses",
+        "name": "Sentidos Aguçados"
+      },
+      {
+        "index": "trance",
+        "url": "/api/2024/traits/trance",
+        "name": "Transe"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "elven-lineage-drow",
+        "url": "/api/2024/subspecies/elven-lineage-drow",
+        "name": "Linhagem Élfica: Drow"
+      },
+      {
+        "index": "elven-lineage-high-elf",
+        "url": "/api/2024/subspecies/elven-lineage-high-elf",
+        "name": "Linhagem Élfica: Alto Elfo"
+      },
+      {
+        "index": "elven-lineage-wood-elf",
+        "url": "/api/2024/subspecies/elven-lineage-wood-elf",
+        "name": "Linhagem Élfica: Elfo da Floresta"
+      }
+    ]
+  },
+  {
+    "index": "gnome",
+    "name": "Gnomo",
+    "type": "Humanoide",
+    "size": "Pequeno",
+    "traits": [
+      {
+        "index": "darkvision-60",
+        "url": "/api/2024/traits/darkvision-60",
+        "name": "Visão no Escuro (18 metros)"
+      },
+      {
+        "index": "gnomish-cunning",
+        "url": "/api/2024/traits/gnomish-cunning",
+        "name": "Esperteza Gnômica"
+      },
+      {
+        "index": "gnomish-lineage",
+        "url": "/api/2024/traits/gnomish-lineage",
+        "name": "Linhagem Gnômica"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "gnomish-lineage-forest-gnome",
+        "url": "/api/2024/subspecies/gnomish-lineage-forest-gnome",
+        "name": "Linhagem Gnômica: Gnomo da Floresta"
+      },
+      {
+        "index": "gnomish-lineage-rock-gnome",
+        "url": "/api/2024/subspecies/gnomish-lineage-rock-gnome",
+        "name": "Linhagem Gnômica: Gnomo das Rochas"
+      }
+    ]
+  },
+  {
+    "index": "goliath",
+    "name": "Golias",
+    "type": "Humanoide",
+    "size": "Médio",
+    "traits": [
+      {
+        "index": "giant-ancestry",
+        "url": "/api/2024/traits/giant-ancestry",
+        "name": "Ancestral Gigante"
+      },
+      {
+        "index": "large-form",
+        "url": "/api/2024/traits/large-form",
+        "name": "Forma Grande"
+      },
+      {
+        "index": "powerful-build",
+        "url": "/api/2024/traits/powerful-build",
+        "name": "Compleição Poderosa"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "giant-ancestry-clouds-jaunt",
+        "url": "/api/2024/subspecies/giant-ancestry-clouds-jaunt",
+        "name": "Ancestral Gigante: Salto das Nuvens"
+      },
+      {
+        "index": "giant-ancestry-fires-burn",
+        "url": "/api/2024/subspecies/giant-ancestry-fires-burn",
+        "name": "Ancestral Gigante: Queimadura do Fogo"
+      },
+      {
+        "index": "giant-ancestry-frosts-chill",
+        "url": "/api/2024/subspecies/giant-ancestry-frosts-chill",
+        "name": "Ancestral Gigante: Calafrio do Gelo"
+      },
+      {
+        "index": "giant-ancestry-hills-tumble",
+        "url": "/api/2024/subspecies/giant-ancestry-hills-tumble",
+        "name": "Ancestral Gigante: Tombo da Colina"
+      },
+      {
+        "index": "giant-ancestry-stones-endurance",
+        "url": "/api/2024/subspecies/giant-ancestry-stones-endurance",
+        "name": "Ancestral Gigante: Resistência da Pedra"
+      },
+      {
+        "index": "giant-ancestry-storms-thunder",
+        "url": "/api/2024/subspecies/giant-ancestry-storms-thunder",
+        "name": "Ancestral Gigante: Trovão da Tempestade"
+      }
+    ]
+  },
+  {
+    "index": "halfling",
+    "name": "Halfling",
+    "type": "Humanoide",
+    "size": "Pequeno",
+    "traits": [
+      {
+        "index": "brave",
+        "url": "/api/2024/traits/brave",
+        "name": "Bravura"
+      },
+      {
+        "index": "halfling-nimbleness",
+        "url": "/api/2024/traits/halfling-nimbleness",
+        "name": "Agilidade Halfling"
+      },
+      {
+        "index": "luck",
+        "url": "/api/2024/traits/luck",
+        "name": "Sorte"
+      },
+      {
+        "index": "naturally-stealthy",
+        "url": "/api/2024/traits/naturally-stealthy",
+        "name": "Furtividade Natural"
+      }
+    ]
+  },
+  {
+    "index": "human",
+    "name": "Humano",
+    "type": "Humanoide",
+    "size_options": {
+      "desc": "Escolha um tamanho quando selecionar esta espécie.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Pequeno"
+          },
+          {
+            "option_type": "size",
+            "size": "Médio"
+          }
+        ]
+      }
+    },
+    "traits": [
+      {
+        "index": "resourceful",
+        "url": "/api/2024/traits/resourceful",
+        "name": "Engenhoso"
+      },
+      {
+        "index": "skillful",
+        "url": "/api/2024/traits/skillful",
+        "name": "Habilidoso"
+      },
+      {
+        "index": "versatile",
+        "url": "/api/2024/traits/versatile",
+        "name": "Versátil"
+      }
+    ]
+  },
+  {
+    "index": "orc",
+    "name": "Orc",
+    "type": "Humanoide",
+    "size": "Médio",
+    "traits": [
+      {
+        "index": "adrenaline-rush",
+        "url": "/api/2024/traits/adrenaline-rush",
+        "name": "Surto de Adrenalina"
+      },
+      {
+        "index": "darkvision-120",
+        "url": "/api/2024/traits/darkvision-120",
+        "name": "Visão no Escuro (36 metros)"
+      },
+      {
+        "index": "relentless-endurance",
+        "url": "/api/2024/traits/relentless-endurance",
+        "name": "Resistência Implacável"
+      }
+    ]
+  },
+  {
+    "index": "tiefling",
+    "name": "Tiefling",
+    "type": "Humanoide",
+    "size_options": {
+      "desc": "Escolha um tamanho quando selecionar esta espécie.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Pequeno"
+          },
+          {
+            "option_type": "size",
+            "size": "Médio"
+          }
+        ]
+      }
+    },
+    "traits": [
+      {
+        "index": "darkvision-60",
+        "url": "/api/2024/traits/darkvision-60",
+        "name": "Visão no Escuro (18 metros)"
+      },
+      {
+        "index": "fiendish-legacy",
+        "url": "/api/2024/traits/fiendish-legacy",
+        "name": "Legado Corruptor"
+      },
+      {
+        "index": "otherworldly-presence",
+        "url": "/api/2024/traits/otherworldly-presence",
+        "name": "Presença Transcendental"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "fiendish-legacy-abyssal",
+        "url": "/api/2024/subspecies/fiendish-legacy-abyssal",
+        "name": "Legado Corruptor: Abissal"
+      },
+      {
+        "index": "fiendish-legacy-chthonic",
+        "url": "/api/2024/subspecies/fiendish-legacy-chthonic",
+        "name": "Legado Corruptor: Ctônico"
+      },
+      {
+        "index": "fiendish-legacy-infernal",
+        "url": "/api/2024/subspecies/fiendish-legacy-infernal",
+        "name": "Legado Corruptor: Infernal"
+      }
+    ]
+  }
+]

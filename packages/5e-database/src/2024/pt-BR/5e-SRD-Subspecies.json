@@ -1,0 +1,634 @@
+[
+  {
+    "index": "draconic-ancestor-black",
+    "name": "Ancestral Dracônico: Negro",
+    "damage_type": {
+      "index": "acid",
+      "name": "Ácido",
+      "url": "/api/2024/damage-types/acid"
+    },
+    "species": {
+      "index": "dragonborn",
+      "name": "Draconato",
+      "url": "/api/2024/species/dragonborn"
+    },
+    "traits": [
+      {
+        "index": "draconic-breath-weapon-acid",
+        "url": "/api/2024/traits/draconic-breath-weapon-acid",
+        "name": "Arma de Sopro: Ácido",
+        "level": 1
+      },
+      {
+        "index": "draconic-damage-resistance-acid",
+        "url": "/api/2024/traits/draconic-damage-resistance-acid",
+        "name": "Resistência a Dano: Ácido",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "index": "draconic-ancestor-blue",
+    "name": "Ancestral Dracônico: Azul",
+    "damage_type": {
+      "index": "lightning",
+      "name": "Elétrico",
+      "url": "/api/2024/damage-types/lightning"
+    },
+    "species": {
+      "index": "dragonborn",
+      "name": "Draconato",
+      "url": "/api/2024/species/dragonborn"
+    },
+    "traits": [
+      {
+        "index": "draconic-breath-weapon-lightning",
+        "url": "/api/2024/traits/draconic-breath-weapon-lightning",
+        "name": "Arma de Sopro: Elétrico",
+        "level": 1
+      },
+      {
+        "index": "draconic-damage-resistance-lightning",
+        "url": "/api/2024/traits/draconic-damage-resistance-lightning",
+        "name": "Resistência a Dano: Elétrico",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "index": "draconic-ancestor-brass",
+    "name": "Ancestral Dracônico: Latão",
+    "damage_type": {
+      "index": "fire",
+      "name": "Fogo",
+      "url": "/api/2024/damage-types/fire"
+    },
+    "species": {
+      "index": "dragonborn",
+      "name": "Draconato",
+      "url": "/api/2024/species/dragonborn"
+    },
+    "traits": [
+      {
+        "index": "draconic-breath-weapon-fire",
+        "url": "/api/2024/traits/draconic-breath-weapon-fire",
+        "name": "Arma de Sopro: Fogo",
+        "level": 1
+      },
+      {
+        "index": "draconic-damage-resistance-fire",
+        "url": "/api/2024/traits/draconic-damage-resistance-fire",
+        "name": "Resistência a Dano: Fogo",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "index": "draconic-ancestor-bronze",
+    "name": "Ancestral Dracônico: Bronze",
+    "damage_type": {
+      "index": "lightning",
+      "name": "Elétrico",
+      "url": "/api/2024/damage-types/lightning"
+    },
+    "species": {
+      "index": "dragonborn",
+      "name": "Draconato",
+      "url": "/api/2024/species/dragonborn"
+    },
+    "traits": [
+      {
+        "index": "draconic-breath-weapon-lightning",
+        "url": "/api/2024/traits/draconic-breath-weapon-lightning",
+        "name": "Arma de Sopro: Elétrico",
+        "level": 1
+      },
+      {
+        "index": "draconic-damage-resistance-lightning",
+        "url": "/api/2024/traits/draconic-damage-resistance-lightning",
+        "name": "Resistência a Dano: Elétrico",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "index": "draconic-ancestor-copper",
+    "name": "Ancestral Dracônico: Cobre",
+    "damage_type": {
+      "index": "acid",
+      "name": "Ácido",
+      "url": "/api/2024/damage-types/acid"
+    },
+    "species": {
+      "index": "dragonborn",
+      "name": "Draconato",
+      "url": "/api/2024/species/dragonborn"
+    },
+    "traits": [
+      {
+        "index": "draconic-breath-weapon-acid",
+        "url": "/api/2024/traits/draconic-breath-weapon-acid",
+        "name": "Arma de Sopro: Ácido",
+        "level": 1
+      },
+      {
+        "index": "draconic-damage-resistance-acid",
+        "url": "/api/2024/traits/draconic-damage-resistance-acid",
+        "name": "Resistência a Dano: Ácido",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "index": "draconic-ancestor-gold",
+    "name": "Ancestral Dracônico: Ouro",
+    "damage_type": {
+      "index": "fire",
+      "name": "Fogo",
+      "url": "/api/2024/damage-types/fire"
+    },
+    "species": {
+      "index": "dragonborn",
+      "name": "Draconato",
+      "url": "/api/2024/species/dragonborn"
+    },
+    "traits": [
+      {
+        "index": "draconic-breath-weapon-fire",
+        "url": "/api/2024/traits/draconic-breath-weapon-fire",
+        "name": "Arma de Sopro: Fogo",
+        "level": 1
+      },
+      {
+        "index": "draconic-damage-resistance-fire",
+        "url": "/api/2024/traits/draconic-damage-resistance-fire",
+        "name": "Resistência a Dano: Fogo",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "index": "draconic-ancestor-green",
+    "name": "Ancestral Dracônico: Verde",
+    "damage_type": {
+      "index": "poison",
+      "name": "Veneno",
+      "url": "/api/2024/damage-types/poison"
+    },
+    "species": {
+      "index": "dragonborn",
+      "name": "Draconato",
+      "url": "/api/2024/species/dragonborn"
+    },
+    "traits": [
+      {
+        "index": "draconic-breath-weapon-poison",
+        "url": "/api/2024/traits/draconic-breath-weapon-poison",
+        "name": "Arma de Sopro: Veneno",
+        "level": 1
+      },
+      {
+        "index": "draconic-damage-resistance-poison",
+        "url": "/api/2024/traits/draconic-damage-resistance-poison",
+        "name": "Resistência a Dano: Veneno",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "index": "draconic-ancestor-red",
+    "name": "Ancestral Dracônico: Vermelho",
+    "damage_type": {
+      "index": "fire",
+      "name": "Fogo",
+      "url": "/api/2024/damage-types/fire"
+    },
+    "species": {
+      "index": "dragonborn",
+      "name": "Draconato",
+      "url": "/api/2024/species/dragonborn"
+    },
+    "traits": [
+      {
+        "index": "draconic-breath-weapon-fire",
+        "url": "/api/2024/traits/draconic-breath-weapon-fire",
+        "name": "Arma de Sopro: Fogo",
+        "level": 1
+      },
+      {
+        "index": "draconic-damage-resistance-fire",
+        "url": "/api/2024/traits/draconic-damage-resistance-fire",
+        "name": "Resistência a Dano: Fogo",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "index": "draconic-ancestor-silver",
+    "name": "Ancestral Dracônico: Prata",
+    "damage_type": {
+      "index": "cold",
+      "name": "Frio",
+      "url": "/api/2024/damage-types/cold"
+    },
+    "species": {
+      "index": "dragonborn",
+      "name": "Draconato",
+      "url": "/api/2024/species/dragonborn"
+    },
+    "traits": [
+      {
+        "index": "draconic-breath-weapon-cold",
+        "url": "/api/2024/traits/draconic-breath-weapon-cold",
+        "name": "Arma de Sopro: Frio",
+        "level": 1
+      },
+      {
+        "index": "draconic-damage-resistance-cold",
+        "url": "/api/2024/traits/draconic-damage-resistance-cold",
+        "name": "Resistência a Dano: Frio",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "index": "draconic-ancestor-white",
+    "name": "Ancestral Dracônico: Branco",
+    "damage_type": {
+      "index": "cold",
+      "name": "Frio",
+      "url": "/api/2024/damage-types/cold"
+    },
+    "species": {
+      "index": "dragonborn",
+      "name": "Draconato",
+      "url": "/api/2024/species/dragonborn"
+    },
+    "traits": [
+      {
+        "index": "draconic-breath-weapon-cold",
+        "url": "/api/2024/traits/draconic-breath-weapon-cold",
+        "name": "Arma de Sopro: Frio",
+        "level": 1
+      },
+      {
+        "index": "draconic-damage-resistance-cold",
+        "url": "/api/2024/traits/draconic-damage-resistance-cold",
+        "name": "Resistência a Dano: Frio",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "index": "elven-lineage-drow",
+    "name": "Linhagem Élfica: Drow",
+    "traits": [
+      {
+        "index": "darkvision-120",
+        "name": "Visão no Escuro (36 metros)",
+        "url": "/api/2024/traits/darkvision-120",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-dancing-lights",
+        "url": "/api/2024/traits/lineage-spell-dancing-lights",
+        "name": "Globos de Luz",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-faerie-fire",
+        "url": "/api/2024/traits/lineage-spell-faerie-fire",
+        "name": "Fogo das Fadas",
+        "level": 3
+      },
+      {
+        "index": "lineage-spell-darkness",
+        "url": "/api/2024/traits/lineage-spell-darkness",
+        "name": "Escuridão",
+        "level": 5
+      }
+    ],
+    "species": {
+      "index": "elf",
+      "name": "Elfo",
+      "url": "/api/2024/species/elf"
+    }
+  },
+  {
+    "index": "elven-lineage-high-elf",
+    "name": "Linhagem Élfica: Alto Elfo",
+    "traits": [
+      {
+        "index": "high-elf-cantrip-versatility",
+        "url": "/api/2024/traits/high-elf-cantrip-versatility",
+        "name": "Alto Elfo: Versatilidade de Truques",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-detect-magic",
+        "url": "/api/2024/traits/lineage-spell-detect-magic",
+        "name": "Detectar Magia",
+        "level": 3
+      },
+      {
+        "index": "lineage-spell-misty-step",
+        "url": "/api/2024/traits/lineage-spell-misty-step",
+        "name": "Passo Nebuloso",
+        "level": 5
+      }
+    ],
+    "species": {
+      "index": "elf",
+      "name": "Elfo",
+      "url": "/api/2024/species/elf"
+    }
+  },
+  {
+    "index": "elven-lineage-wood-elf",
+    "name": "Linhagem Élfica: Elfo da Floresta",
+    "traits": [
+      {
+        "index": "wood-elf-speed-increase",
+        "url": "/api/2024/traits/wood-elf-speed-increase",
+        "name": "Elfo da Floresta: Aumento de Deslocamento",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-druidcraft",
+        "url": "/api/2024/traits/lineage-spell-druidcraft",
+        "name": "Druidismo",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-longstrider",
+        "url": "/api/2024/traits/lineage-spell-longstrider",
+        "name": "Passos Longos",
+        "level": 3
+      },
+      {
+        "index": "lineage-spell-pass-without-trace",
+        "url": "/api/2024/traits/lineage-spell-pass-without-trace",
+        "name": "Passos sem Pegadas",
+        "level": 5
+      }
+    ],
+    "species": {
+      "index": "elf",
+      "name": "Elfo",
+      "url": "/api/2024/species/elf"
+    }
+  },
+  {
+    "index": "gnomish-lineage-forest-gnome",
+    "name": "Linhagem Gnômica: Gnomo da Floresta",
+    "traits": [
+      {
+        "index": "gnomish-lineage-forest-gnome",
+        "url": "/api/2024/traits/gnomish-lineage-forest-gnome",
+        "name": "Linhagem Gnômica: Gnomo da Floresta",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-minor-illusion",
+        "url": "/api/2024/traits/lineage-spell-minor-illusion",
+        "name": "Ilusão Menor",
+        "level": 1
+      }
+    ],
+    "species": {
+      "index": "gnome",
+      "name": "Gnomo",
+      "url": "/api/2024/species/gnome"
+    }
+  },
+  {
+    "index": "gnomish-lineage-rock-gnome",
+    "name": "Linhagem Gnômica: Gnomo das Rochas",
+    "traits": [
+      {
+        "index": "gnomish-lineage-rock-gnome",
+        "url": "/api/2024/traits/gnomish-lineage-rock-gnome",
+        "name": "Linhagem Gnômica: Gnomo das Rochas",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-mending",
+        "url": "/api/2024/traits/lineage-spell-mending",
+        "name": "Consertar",
+        "level": 1
+      }
+    ],
+    "species": {
+      "index": "gnome",
+      "name": "Gnomo",
+      "url": "/api/2024/species/gnome"
+    }
+  },
+  {
+    "index": "giant-ancestry-clouds-jaunt",
+    "name": "Ancestral Gigante: Salto das Nuvens",
+    "traits": [
+      {
+        "index": "giant-ancestry-clouds-jaunt",
+        "url": "/api/2024/traits/giant-ancestry-clouds-jaunt",
+        "name": "Ancestral Gigante: Salto das Nuvens",
+        "level": 1
+      }
+    ],
+    "species": {
+      "index": "goliath",
+      "name": "Golias",
+      "url": "/api/2024/species/goliath"
+    }
+  },
+  {
+    "index": "giant-ancestry-fires-burn",
+    "name": "Ancestral Gigante: Queimadura do Fogo",
+    "traits": [
+      {
+        "index": "giant-ancestry-fires-burn",
+        "url": "/api/2024/traits/giant-ancestry-fires-burn",
+        "name": "Ancestral Gigante: Queimadura do Fogo",
+        "level": 1
+      }
+    ],
+    "species": {
+      "index": "goliath",
+      "name": "Golias",
+      "url": "/api/2024/species/goliath"
+    }
+  },
+  {
+    "index": "giant-ancestry-frosts-chill",
+    "name": "Ancestral Gigante: Calafrio do Gelo",
+    "traits": [
+      {
+        "index": "giant-ancestry-frosts-chill",
+        "url": "/api/2024/traits/giant-ancestry-frosts-chill",
+        "name": "Ancestral Gigante: Calafrio do Gelo",
+        "level": 1
+      }
+    ],
+    "species": {
+      "index": "goliath",
+      "name": "Golias",
+      "url": "/api/2024/species/goliath"
+    }
+  },
+  {
+    "index": "giant-ancestry-hills-tumble",
+    "name": "Ancestral Gigante: Tombo da Colina",
+    "traits": [
+      {
+        "index": "giant-ancestry-hills-tumble",
+        "url": "/api/2024/traits/giant-ancestry-hills-tumble",
+        "name": "Ancestral Gigante: Tombo da Colina",
+        "level": 1
+      }
+    ],
+    "species": {
+      "index": "goliath",
+      "name": "Golias",
+      "url": "/api/2024/species/goliath"
+    }
+  },
+  {
+    "index": "giant-ancestry-stones-endurance",
+    "name": "Ancestral Gigante: Resistência da Pedra",
+    "traits": [
+      {
+        "index": "giant-ancestry-stones-endurance",
+        "url": "/api/2024/traits/giant-ancestry-stones-endurance",
+        "name": "Ancestral Gigante: Resistência da Pedra",
+        "level": 1
+      }
+    ],
+    "species": {
+      "index": "goliath",
+      "name": "Golias",
+      "url": "/api/2024/species/goliath"
+    }
+  },
+  {
+    "index": "giant-ancestry-storms-thunder",
+    "name": "Ancestral Gigante: Trovão da Tempestade",
+    "traits": [
+      {
+        "index": "giant-ancestry-storms-thunder",
+        "url": "/api/2024/traits/giant-ancestry-storms-thunder",
+        "name": "Ancestral Gigante: Trovão da Tempestade",
+        "level": 1
+      }
+    ],
+    "species": {
+      "index": "goliath",
+      "name": "Golias",
+      "url": "/api/2024/species/goliath"
+    }
+  },
+  {
+    "index": "fiendish-legacy-abyssal",
+    "name": "Legado Corruptor: Abissal",
+    "traits": [
+      {
+        "index": "lineage-resistance-poison",
+        "url": "/api/2024/traits/lineage-resistance-poison",
+        "name": "Resistência a Dano: Veneno",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-poison-spray",
+        "url": "/api/2024/traits/lineage-spell-poison-spray",
+        "name": "Rajada de Veneno",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-ray-of-sickness",
+        "url": "/api/2024/traits/lineage-spell-ray-of-sickness",
+        "name": "Raio Nauseante",
+        "level": 3
+      },
+      {
+        "index": "lineage-spell-hold-person",
+        "url": "/api/2024/traits/lineage-spell-hold-person",
+        "name": "Imobilizar Pessoa",
+        "level": 5
+      }
+    ],
+    "species": {
+      "index": "tiefling",
+      "name": "Tiefling",
+      "url": "/api/2024/species/tiefling"
+    }
+  },
+  {
+    "index": "fiendish-legacy-chthonic",
+    "name": "Legado Corruptor: Ctônico",
+    "traits": [
+      {
+        "index": "lineage-resistance-necrotic",
+        "url": "/api/2024/traits/lineage-resistance-necrotic",
+        "name": "Resistência a Dano: Necrótico",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-chill-touch",
+        "url": "/api/2024/traits/lineage-spell-chill-touch",
+        "name": "Toque Arrepiante",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-false-life",
+        "url": "/api/2024/traits/lineage-spell-false-life",
+        "name": "Vitalidade Falsa",
+        "level": 3
+      },
+      {
+        "index": "lineage-spell-ray-of-enfeeblement",
+        "url": "/api/2024/traits/lineage-spell-ray-of-enfeeblement",
+        "name": "Raio do Enfraquecimento",
+        "level": 5
+      }
+    ],
+    "species": {
+      "index": "tiefling",
+      "name": "Tiefling",
+      "url": "/api/2024/species/tiefling"
+    }
+  },
+  {
+    "index": "fiendish-legacy-infernal",
+    "name": "Legado Corruptor: Infernal",
+    "traits": [
+      {
+        "index": "lineage-resistance-fire",
+        "url": "/api/2024/traits/lineage-resistance-fire",
+        "name": "Resistência a Dano: Fogo",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-fire-bolt",
+        "url": "/api/2024/traits/lineage-spell-fire-bolt",
+        "name": "Raio de Fogo",
+        "level": 1
+      },
+      {
+        "index": "lineage-spell-hellish-rebuke",
+        "url": "/api/2024/traits/lineage-spell-hellish-rebuke",
+        "name": "Repreensão Infernal",
+        "level": 3
+      },
+      {
+        "index": "lineage-spell-darkness",
+        "url": "/api/2024/traits/lineage-spell-darkness",
+        "name": "Escuridão",
+        "level": 5
+      }
+    ],
+    "species": {
+      "index": "tiefling",
+      "name": "Tiefling",
+      "url": "/api/2024/species/tiefling"
+    }
+  }
+]

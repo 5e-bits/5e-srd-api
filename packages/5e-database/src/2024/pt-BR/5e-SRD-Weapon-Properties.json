@@ -1,0 +1,52 @@
+[
+  {
+    "index": "ammunition",
+    "name": "Munição",
+    "description": "Você pode usar uma arma com a propriedade Munição para realizar um ataque à distância somente se tiver munição para disparar com ela. O tipo de munição necessária é especificado junto à distância da arma. Cada ataque gasta uma peça de munição. Sacar a munição faz parte do ataque (você precisa de uma mão livre para carregar uma arma de uma mão). Após um combate, você pode gastar 1 minuto para recuperar metade da munição (arredondada para baixo) que usou no combate; o restante é perdido."
+  },
+  {
+    "index": "finesse",
+    "name": "Acuidade",
+    "description": "Ao realizar um ataque com uma arma com Acuidade, use à sua escolha o modificador de Força ou de Destreza nas jogadas de ataque e de dano. Você deve usar o mesmo modificador em ambas as jogadas."
+  },
+  {
+    "index": "heavy",
+    "name": "Pesada",
+    "description": "Você tem Desvantagem nas jogadas de ataque com uma arma Pesada se ela for uma arma Corpo a Corpo e seu valor de Força não for pelo menos 13, ou se ela for uma arma À Distância e seu valor de Destreza não for pelo menos 13."
+  },
+  {
+    "index": "light",
+    "name": "Leve",
+    "description": "Quando você realiza a ação Ataque no seu turno e ataca com uma arma Leve, pode realizar um ataque extra como uma Ação Bônus mais tarde no mesmo turno. Esse ataque extra deve ser feito com uma arma Leve diferente, e você não adiciona seu modificador de habilidade ao dano do ataque extra, a menos que o modificador seja negativo. Por exemplo, você pode atacar com uma Espada Curta em uma mão e uma Adaga na outra usando a ação Ataque e uma Ação Bônus, mas não adiciona seu modificador de Força ou de Destreza à jogada de dano da Ação Bônus, a menos que o modificador seja negativo."
+  },
+  {
+    "index": "loading",
+    "name": "Recarga",
+    "description": "Você pode disparar apenas uma peça de munição com uma arma com Recarga quando usar uma ação, uma Ação Bônus ou uma Reação para dispará-la, independentemente do número de ataques que você normalmente possa realizar."
+  },
+  {
+    "index": "range",
+    "name": "Distância",
+    "description": "Uma arma com Distância tem uma distância entre parênteses após a propriedade Munição ou Arremesso. A distância apresenta dois números. O primeiro é a distância normal da arma em metros, e o segundo é a distância longa da arma. Ao atacar um alvo além da distância normal, você tem Desvantagem na jogada de ataque. Você não pode atacar um alvo além da distância longa."
+  },
+  {
+    "index": "reach",
+    "name": "Alcance",
+    "description": "Uma arma com Alcance adiciona 1,5 metro ao seu alcance quando você ataca com ela, bem como ao determinar seu alcance para Ataques de Oportunidade com ela."
+  },
+  {
+    "index": "thrown",
+    "name": "Arremesso",
+    "description": "Se uma arma tiver a propriedade Arremesso, você pode arremessá-la para realizar um ataque à distância, e pode sacar essa arma como parte do ataque. Se a arma for uma arma Corpo a Corpo, use nas jogadas de ataque e de dano o mesmo modificador de habilidade que você usa em um ataque corpo a corpo com essa arma."
+  },
+  {
+    "index": "two-handed",
+    "name": "Duas Mãos",
+    "description": "Uma arma de Duas Mãos requer as duas mãos quando você ataca com ela."
+  },
+  {
+    "index": "versatile",
+    "name": "Versátil",
+    "description": "Uma arma Versátil pode ser usada com uma ou duas mãos. Um valor de dano entre parênteses acompanha a propriedade. A arma causa esse dano quando usada com as duas mãos para realizar um ataque corpo a corpo."
+  }
+]

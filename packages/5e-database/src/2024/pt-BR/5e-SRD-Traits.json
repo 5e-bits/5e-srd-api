@@ -1,0 +1,1552 @@
+[
+  {
+    "index": "adrenaline-rush",
+    "name": "Surto de Adrenalina",
+    "description": "Você pode realizar a ação Disparada como uma Ação Bônus. Quando fizer isso, você ganha uma quantidade de Pontos de Vida Temporários igual ao seu Bônus de Proficiência.\nVocê pode usar este traço um número de vezes igual ao seu Bônus de Proficiência e recupera todos os usos gastos ao terminar um Descanso Curto ou Longo.",
+    "species": [
+      {
+        "index": "orc",
+        "url": "/api/2024/species/orc",
+        "name": "Orc"
+      }
+    ]
+  },
+  {
+    "index": "brave",
+    "name": "Bravura",
+    "description": "Você tem Vantagem em testes de resistência que realizar para evitar ou encerrar a condição Amedrontado.",
+    "species": [
+      {
+        "index": "halfling",
+        "url": "/api/2024/species/halfling",
+        "name": "Halfling"
+      }
+    ]
+  },
+  {
+    "index": "draconic-breath-weapon-acid",
+    "name": "Arma de Sopro: Ácido",
+    "description": "Quando realizar a ação Ataque no seu turno, você pode substituir um dos seus ataques por uma exalação de energia mágica em um Cone de 4,5 metros ou em uma Linha de 9 metros com 1,5 metro de largura (escolha o formato a cada vez). Cada criatura nessa área deve realizar um teste de resistência de Destreza (CD 8 mais seu modificador de Constituição e Bônus de Proficiência). Se falhar na resistência, a criatura sofre 1d10 de dano ácido. Se for bem-sucedida, a criatura sofre metade desse dano. Esse dano aumenta em 1d10 quando você alcança os níveis de personagem 5 (2d10), 11 (3d10) e 17 (4d10).\nVocê pode usar esta Arma de Sopro um número de vezes igual ao seu Bônus de Proficiência e recupera todos os usos gastos ao terminar um Descanso Longo.",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "draconic-ancestor-black",
+        "url": "/api/2024/subspecies/draconic-ancestor-black",
+        "name": "Ancestral Dracônico: Negro"
+      },
+      {
+        "index": "draconic-ancestor-copper",
+        "url": "/api/2024/subspecies/draconic-ancestor-copper",
+        "name": "Ancestral Dracônico: Cobre"
+      }
+    ]
+  },
+  {
+    "index": "draconic-breath-weapon-cold",
+    "name": "Arma de Sopro: Frio",
+    "description": "Quando realizar a ação Ataque no seu turno, você pode substituir um dos seus ataques por uma exalação de energia mágica em um Cone de 4,5 metros ou em uma Linha de 9 metros com 1,5 metro de largura (escolha o formato a cada vez). Cada criatura nessa área deve realizar um teste de resistência de Destreza (CD 8 mais seu modificador de Constituição e Bônus de Proficiência). Se falhar na resistência, a criatura sofre 1d10 de dano de frio. Se for bem-sucedida, a criatura sofre metade desse dano. Esse dano aumenta em 1d10 quando você alcança os níveis de personagem 5 (2d10), 11 (3d10) e 17 (4d10).\nVocê pode usar esta Arma de Sopro um número de vezes igual ao seu Bônus de Proficiência e recupera todos os usos gastos ao terminar um Descanso Longo.",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "draconic-ancestor-silver",
+        "url": "/api/2024/subspecies/draconic-ancestor-silver",
+        "name": "Ancestral Dracônico: Prata"
+      },
+      {
+        "index": "draconic-ancestor-white",
+        "url": "/api/2024/subspecies/draconic-ancestor-white",
+        "name": "Ancestral Dracônico: Branco"
+      }
+    ]
+  },
+  {
+    "index": "draconic-breath-weapon-fire",
+    "name": "Arma de Sopro: Fogo",
+    "description": "Quando realizar a ação Ataque no seu turno, você pode substituir um dos seus ataques por uma exalação de energia mágica em um Cone de 4,5 metros ou em uma Linha de 9 metros com 1,5 metro de largura (escolha o formato a cada vez). Cada criatura nessa área deve realizar um teste de resistência de Destreza (CD 8 mais seu modificador de Constituição e Bônus de Proficiência). Se falhar na resistência, a criatura sofre 1d10 de dano de fogo. Se for bem-sucedida, a criatura sofre metade desse dano. Esse dano aumenta em 1d10 quando você alcança os níveis de personagem 5 (2d10), 11 (3d10) e 17 (4d10).\nVocê pode usar esta Arma de Sopro um número de vezes igual ao seu Bônus de Proficiência e recupera todos os usos gastos ao terminar um Descanso Longo.",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "draconic-ancestor-brass",
+        "url": "/api/2024/subspecies/draconic-ancestor-brass",
+        "name": "Ancestral Dracônico: Latão"
+      },
+      {
+        "index": "draconic-ancestor-gold",
+        "url": "/api/2024/subspecies/draconic-ancestor-gold",
+        "name": "Ancestral Dracônico: Ouro"
+      },
+      {
+        "index": "draconic-ancestor-red",
+        "url": "/api/2024/subspecies/draconic-ancestor-red",
+        "name": "Ancestral Dracônico: Vermelho"
+      }
+    ]
+  },
+  {
+    "index": "draconic-breath-weapon-lightning",
+    "name": "Arma de Sopro: Elétrico",
+    "description": "Quando realizar a ação Ataque no seu turno, você pode substituir um dos seus ataques por uma exalação de energia mágica em um Cone de 4,5 metros ou em uma Linha de 9 metros com 1,5 metro de largura (escolha o formato a cada vez). Cada criatura nessa área deve realizar um teste de resistência de Destreza (CD 8 mais seu modificador de Constituição e Bônus de Proficiência). Se falhar na resistência, a criatura sofre 1d10 de dano elétrico. Se for bem-sucedida, a criatura sofre metade desse dano. Esse dano aumenta em 1d10 quando você alcança os níveis de personagem 5 (2d10), 11 (3d10) e 17 (4d10).\nVocê pode usar esta Arma de Sopro um número de vezes igual ao seu Bônus de Proficiência e recupera todos os usos gastos ao terminar um Descanso Longo.",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "draconic-ancestor-blue",
+        "url": "/api/2024/subspecies/draconic-ancestor-blue",
+        "name": "Ancestral Dracônico: Azul"
+      },
+      {
+        "index": "draconic-ancestor-bronze",
+        "url": "/api/2024/subspecies/draconic-ancestor-bronze",
+        "name": "Ancestral Dracônico: Bronze"
+      }
+    ]
+  },
+  {
+    "index": "draconic-breath-weapon-poison",
+    "name": "Arma de Sopro: Veneno",
+    "description": "Quando realizar a ação Ataque no seu turno, você pode substituir um dos seus ataques por uma exalação de energia mágica em um Cone de 4,5 metros ou em uma Linha de 9 metros com 1,5 metro de largura (escolha o formato a cada vez). Cada criatura nessa área deve realizar um teste de resistência de Destreza (CD 8 mais seu modificador de Constituição e Bônus de Proficiência). Se falhar na resistência, a criatura sofre 1d10 de dano de veneno. Se for bem-sucedida, a criatura sofre metade desse dano. Esse dano aumenta em 1d10 quando você alcança os níveis de personagem 5 (2d10), 11 (3d10) e 17 (4d10).\nVocê pode usar esta Arma de Sopro um número de vezes igual ao seu Bônus de Proficiência e recupera todos os usos gastos ao terminar um Descanso Longo.",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "draconic-ancestor-green",
+        "url": "/api/2024/subspecies/draconic-ancestor-green",
+        "name": "Ancestral Dracônico: Verde"
+      }
+    ]
+  },
+  {
+    "index": "draconic-damage-resistance-acid",
+    "name": "Resistência a Dano: Ácido",
+    "description": "Você tem Resistência a dano ácido, conforme determinado pelo seu traço Ancestral Dracônico.",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "draconic-ancestor-black",
+        "url": "/api/2024/subspecies/draconic-ancestor-black",
+        "name": "Ancestral Dracônico: Negro"
+      },
+      {
+        "index": "draconic-ancestor-copper",
+        "url": "/api/2024/subspecies/draconic-ancestor-copper",
+        "name": "Ancestral Dracônico: Cobre"
+      }
+    ]
+  },
+  {
+    "index": "draconic-damage-resistance-cold",
+    "name": "Resistência a Dano: Frio",
+    "description": "Você tem Resistência a dano de frio, conforme determinado pelo seu traço Ancestral Dracônico.",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "draconic-ancestor-silver",
+        "url": "/api/2024/subspecies/draconic-ancestor-silver",
+        "name": "Ancestral Dracônico: Prata"
+      },
+      {
+        "index": "draconic-ancestor-white",
+        "url": "/api/2024/subspecies/draconic-ancestor-white",
+        "name": "Ancestral Dracônico: Branco"
+      }
+    ]
+  },
+  {
+    "index": "draconic-damage-resistance-fire",
+    "name": "Resistência a Dano: Fogo",
+    "description": "Você tem Resistência a dano de fogo, conforme determinado pelo seu traço Ancestral Dracônico.",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "draconic-ancestor-brass",
+        "url": "/api/2024/subspecies/draconic-ancestor-brass",
+        "name": "Ancestral Dracônico: Latão"
+      },
+      {
+        "index": "draconic-ancestor-gold",
+        "url": "/api/2024/subspecies/draconic-ancestor-gold",
+        "name": "Ancestral Dracônico: Ouro"
+      },
+      {
+        "index": "draconic-ancestor-red",
+        "url": "/api/2024/subspecies/draconic-ancestor-red",
+        "name": "Ancestral Dracônico: Vermelho"
+      }
+    ]
+  },
+  {
+    "index": "draconic-damage-resistance-lightning",
+    "name": "Resistência a Dano: Elétrico",
+    "description": "Você tem Resistência a dano elétrico, conforme determinado pelo seu traço Ancestral Dracônico.",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      }
+    ]
+  },
+  {
+    "index": "draconic-damage-resistance-poison",
+    "name": "Resistência a Dano: Veneno",
+    "description": "Você tem Resistência a dano de veneno, conforme determinado pelo seu traço Ancestral Dracônico.",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      }
+    ]
+  },
+  {
+    "index": "darkvision-60",
+    "name": "Visão no Escuro (18 metros)",
+    "description": "Você tem Visão no Escuro com alcance de 18 metros.",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      },
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      },
+      {
+        "index": "gnome",
+        "url": "/api/2024/species/gnome",
+        "name": "Gnomo"
+      },
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ]
+  },
+  {
+    "index": "darkvision-120",
+    "name": "Visão no Escuro (36 metros)",
+    "description": "Você tem Visão no Escuro com alcance de 36 metros.",
+    "species": [
+      {
+        "index": "dwarf",
+        "url": "/api/2024/species/dwarf",
+        "name": "Anão"
+      },
+      {
+        "index": "orc",
+        "url": "/api/2024/species/orc",
+        "name": "Orc"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "elven-lineage-drow",
+        "url": "/api/2024/subspecies/elven-lineage-drow",
+        "name": "Linhagem Élfica: Drow"
+      }
+    ]
+  },
+  {
+    "index": "draconic-ancestry",
+    "name": "Ancestral Dracônico",
+    "description": "Sua linhagem provém de um progenitor dracônico. Escolha o tipo de dragão na tabela Ancestrais Dracônicos. Sua escolha afeta seus traços Arma de Sopro e Resistência a Dano, assim como sua aparência.\nAncestrais Dracônicos\nDragão / Tipo de Dano\nNegro / Ácido\nAzul / Elétrico\nLatão / Fogo\nBronze / Elétrico\nCobre / Ácido\nVerde / Veneno\nOuro / Fogo\nVermelho / Fogo\nPrata / Frio\nBranco / Frio",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      }
+    ]
+  },
+  {
+    "index": "draconic-flight",
+    "name": "Voo Dracônico",
+    "description": "Quando alcança o nível de personagem 5, você pode canalizar magia dracônica para conceder a si mesmo voo temporário. Como uma Ação Bônus, você faz brotar asas espectrais nas costas, que duram 10 minutos, até você recolher as asas (nenhuma ação é necessária) ou até ter a condição Incapacitado. Durante esse tempo, você tem um Deslocamento de Voo igual ao seu Deslocamento. Suas asas parecem ser feitas da mesma energia que sua Arma de Sopro. Depois de usar este traço, você não pode usá-lo novamente até terminar um Descanso Longo.",
+    "species": [
+      {
+        "index": "dragonborn",
+        "url": "/api/2024/species/dragonborn",
+        "name": "Draconato"
+      }
+    ]
+  },
+  {
+    "index": "dwarven-resilience",
+    "name": "Resiliência Anã",
+    "description": "Você tem Resistência a dano de veneno. Você também tem Vantagem em testes de resistência que realizar para evitar ou encerrar a condição Envenenado.",
+    "species": [
+      {
+        "index": "dwarf",
+        "url": "/api/2024/species/dwarf",
+        "name": "Anão"
+      }
+    ]
+  },
+  {
+    "index": "dwarven-toughness",
+    "name": "Robustez Anã",
+    "description": "Seu máximo de Pontos de Vida aumenta em 1, e aumenta em 1 novamente sempre que você sobe de nível.",
+    "species": [
+      {
+        "index": "dwarf",
+        "url": "/api/2024/species/dwarf",
+        "name": "Anão"
+      }
+    ]
+  },
+  {
+    "index": "elven-lineage",
+    "name": "Linhagem Élfica",
+    "description": "Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais. Escolha uma linhagem na tabela Linhagens Élficas. Você ganha o benefício de nível 1 dessa linhagem.\nQuando alcança os níveis de personagem 3 e 5, você aprende uma magia de nível superior, como mostrado na tabela.\nVocê sempre tem essa magia preparada. Você pode conjurá-la uma vez sem um espaço de magia e recupera a capacidade de conjurá-la dessa forma ao terminar um Descanso Longo. Você também pode conjurar a magia usando qualquer espaço de magia que tenha do nível apropriado.\nLinhagens Élficas\nDrow\nNível 1. O alcance da sua Visão no Escuro aumenta para 36 metros. Você também conhece o truque Globos de Luz.\nNível 3. Fogo das Fadas\nNível 5. Escuridão\nAlto Elfo\nNível 1. Você conhece o truque Prestidigitação. Sempre que terminar um Descanso Longo, você pode substituir esse truque por um truque diferente da lista de magias de Mago.\nNível 3. Detectar Magia\nNível 5. Passo Nebuloso\nElfo da Floresta\nNível 1. Seu Deslocamento aumenta para 10,5 metros. Você também conhece o truque Druidismo.\nNível 3. Passos Longos\nNível 5. Passos sem Pegadas\nInteligência, Sabedoria ou Carisma é a sua habilidade de conjuração para as magias que conjurar com este traço (escolha a habilidade quando selecionar a linhagem).",
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ]
+  },
+  {
+    "index": "fey-ancestry",
+    "name": "Ancestral Feérico",
+    "description": "Você tem Vantagem em testes de resistência que realizar para evitar ou encerrar a condição Enfeitiçado.",
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ]
+  },
+  {
+    "index": "fiendish-legacy",
+    "name": "Legado Corruptor",
+    "description": "Você é o herdeiro de um legado que lhe concede habilidades sobrenaturais. Escolha um legado na tabela Legados Corruptores. Você ganha o benefício de nível 1 do legado escolhido.\nQuando alcança os níveis de personagem 3 e 5, você aprende uma magia de nível superior, como mostrado na tabela.\nVocê sempre tem essa magia preparada. Você pode conjurá-la uma vez sem um espaço de magia e recupera a capacidade de conjurá-la dessa forma ao terminar um Descanso Longo. Você também pode conjurar a magia usando qualquer espaço de magia que tenha do nível apropriado.\nInteligência, Sabedoria ou Carisma é a sua habilidade de conjuração para as magias que conjurar com este traço (escolha a habilidade quando selecionar o legado).\nLegados Corruptores\nAbissal.\nNível 1. Você tem Resistência a dano de veneno. Você também conhece o truque Rajada de Veneno.\nNível 3. Raio Nauseante\nNível 5. Imobilizar Pessoa\nCtônico.\nNível 1. Você tem Resistência a dano necrótico. Você também conhece o truque Toque Arrepiante.\nNível 3. Vitalidade Falsa\nNível 5. Raio do Enfraquecimento\nInfernal.\nNível 1. Você tem Resistência a dano de fogo. Você também conhece o truque Raio de Fogo.\nNível 3. Repreensão Infernal\nNível 5. Escuridão",
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ]
+  },
+  {
+    "index": "giant-ancestry",
+    "name": "Ancestral Gigante",
+    "description": "Você descende de Gigantes. Escolha um dos seguintes benefícios, uma dádiva sobrenatural da sua ancestralidade; você pode usar o benefício escolhido um número de vezes igual ao seu Bônus de Proficiência e recupera todos os usos gastos ao terminar um Descanso Longo:\nSalto das Nuvens (Gigante das Nuvens). Como uma Ação Bônus, você se teletransporta magicamente até 9 metros para um espaço desocupado que possa ver.\nQueimadura do Fogo (Gigante do Fogo). Quando atingir um alvo com uma jogada de ataque e causar dano a ele, você também pode causar 1d10 de dano de fogo a esse alvo.\nCalafrio do Gelo (Gigante do Gelo). Quando atingir um alvo com uma jogada de ataque e causar dano a ele, você também pode causar 1d6 de dano de frio a esse alvo e reduzir o Deslocamento dele em 3 metros até o início do seu próximo turno.\nTombo da Colina (Gigante da Colina). Quando atingir uma criatura Grande ou menor com uma jogada de ataque e causar dano a ela, você pode impor a esse alvo a condição Caído.\nResistência da Pedra (Gigante de Pedra). Quando sofrer dano, você pode usar uma Reação para jogar 1d12. Adicione seu modificador de Constituição ao número obtido e reduza o dano nesse total.\nTrovão da Tempestade (Gigante da Tempestade). Quando sofrer dano de uma criatura a até 18 metros de você, você pode usar uma Reação para causar 1d8 de dano trovejante a essa criatura.",
+    "species": [
+      {
+        "index": "goliath",
+        "url": "/api/2024/species/goliath",
+        "name": "Golias"
+      }
+    ]
+  },
+  {
+    "index": "giant-ancestry-clouds-jaunt",
+    "name": "Ancestral Gigante: Salto das Nuvens",
+    "description": "Como uma Ação Bônus, você se teletransporta magicamente até 9 metros para um espaço desocupado que possa ver.",
+    "species": [
+      {
+        "index": "goliath",
+        "name": "Golias",
+        "url": "/api/2024/species/goliath"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "giant-ancestry-clouds-jaunt",
+        "url": "/api/2024/subspecies/giant-ancestry-clouds-jaunt",
+        "name": "Ancestral Gigante: Salto das Nuvens"
+      }
+    ]
+  },
+  {
+    "index": "giant-ancestry-fires-burn",
+    "name": "Ancestral Gigante: Queimadura do Fogo",
+    "description": "Quando atingir um alvo com uma jogada de ataque e causar dano a ele, você também pode causar 1d10 de dano de fogo a esse alvo.",
+    "species": [
+      {
+        "index": "goliath",
+        "name": "Golias",
+        "url": "/api/2024/species/goliath"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "giant-ancestry-fires-burn",
+        "url": "/api/2024/subspecies/giant-ancestry-fires-burn",
+        "name": "Ancestral Gigante: Queimadura do Fogo"
+      }
+    ]
+  },
+  {
+    "index": "giant-ancestry-frosts-chill",
+    "name": "Ancestral Gigante: Calafrio do Gelo",
+    "description": "Quando atingir um alvo com uma jogada de ataque e causar dano a ele, você também pode causar 1d6 de dano de frio a esse alvo e reduzir o Deslocamento dele em 3 metros até o início do seu próximo turno.",
+    "species": [
+      {
+        "index": "goliath",
+        "name": "Golias",
+        "url": "/api/2024/species/goliath"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "giant-ancestry-frosts-chill",
+        "url": "/api/2024/subspecies/giant-ancestry-frosts-chill",
+        "name": "Ancestral Gigante: Calafrio do Gelo"
+      }
+    ]
+  },
+  {
+    "index": "giant-ancestry-hills-tumble",
+    "name": "Ancestral Gigante: Tombo da Colina",
+    "description": "Quando atingir uma criatura Grande ou menor com uma jogada de ataque e causar dano a ela, você pode impor a esse alvo a condição Caído.",
+    "species": [
+      {
+        "index": "goliath",
+        "name": "Golias",
+        "url": "/api/2024/species/goliath"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "giant-ancestry-hills-tumble",
+        "url": "/api/2024/subspecies/giant-ancestry-hills-tumble",
+        "name": "Ancestral Gigante: Tombo da Colina"
+      }
+    ]
+  },
+  {
+    "index": "giant-ancestry-stones-endurance",
+    "name": "Ancestral Gigante: Resistência da Pedra",
+    "description": "Quando sofrer dano, você pode usar uma Reação para jogar 1d12. Adicione seu modificador de Constituição ao número obtido e reduza o dano nesse total.",
+    "species": [
+      {
+        "index": "goliath",
+        "name": "Golias",
+        "url": "/api/2024/species/goliath"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "giant-ancestry-stones-endurance",
+        "url": "/api/2024/subspecies/giant-ancestry-stones-endurance",
+        "name": "Ancestral Gigante: Resistência da Pedra"
+      }
+    ]
+  },
+  {
+    "index": "giant-ancestry-storms-thunder",
+    "name": "Ancestral Gigante: Trovão da Tempestade",
+    "description": "Quando sofrer dano de uma criatura a até 18 metros de você, você pode usar uma Reação para causar 1d8 de dano trovejante a essa criatura.",
+    "species": [
+      {
+        "index": "goliath",
+        "name": "Golias",
+        "url": "/api/2024/species/goliath"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "giant-ancestry-storms-thunder",
+        "url": "/api/2024/subspecies/giant-ancestry-storms-thunder",
+        "name": "Ancestral Gigante: Trovão da Tempestade"
+      }
+    ]
+  },
+  {
+    "index": "gnomish-cunning",
+    "name": "Esperteza Gnômica",
+    "description": "Você tem Vantagem em testes de resistência de Inteligência, Sabedoria e Carisma.",
+    "species": [
+      {
+        "index": "gnome",
+        "url": "/api/2024/species/gnome",
+        "name": "Gnomo"
+      }
+    ]
+  },
+  {
+    "index": "gnomish-lineage",
+    "name": "Linhagem Gnômica",
+    "description": "Você faz parte de uma linhagem que lhe concede habilidades sobrenaturais. Escolha uma das seguintes opções; qualquer que seja a escolhida, Inteligência, Sabedoria ou Carisma é a sua habilidade de conjuração para as magias que conjurar com este traço (escolha a habilidade quando selecionar a linhagem):\nGnomo da Floresta. Você conhece o truque Ilusão Menor. Você também sempre tem a magia Falar com Animais preparada. Você pode conjurá-la sem um espaço de magia um número de vezes igual ao seu Bônus de Proficiência e recupera todos os usos gastos ao terminar um Descanso Longo. Você também pode usar qualquer espaço de magia que tenha para conjurar a magia.\nGnomo das Rochas. Você conhece os truques Consertar e Prestidigitação. Além disso, você pode gastar 10 minutos conjurando Prestidigitação para criar um dispositivo mecânico Miúdo (CA 5, 1 PV), como um brinquedo, um acendedor ou uma caixa de música. Quando cria o dispositivo, você determina sua função escolhendo um efeito de Prestidigitação; o dispositivo produz esse efeito sempre que você ou outra criatura usar uma Ação Bônus para ativá-lo com um toque. Se o efeito escolhido tiver opções, você escolhe uma delas para o dispositivo ao criá-lo.\nPor exemplo, se escolher o efeito de acender ou apagar da magia, você determina se o dispositivo acende ou apaga fogo; o dispositivo não faz as duas coisas. Você pode ter três desses dispositivos existindo ao mesmo tempo, e cada um se desfaz 8 horas após sua criação ou quando você o desmonta com um toque usando a ação Utilizar.",
+    "species": [
+      {
+        "index": "gnome",
+        "url": "/api/2024/species/gnome",
+        "name": "Gnomo"
+      }
+    ]
+  },
+  {
+    "index": "gnomish-lineage-forest-gnome",
+    "name": "Linhagem Gnômica: Gnomo da Floresta",
+    "description": "Você sempre tem a magia Falar com Animais preparada. Você pode conjurá-la sem um espaço de magia um número de vezes igual ao seu Bônus de Proficiência e recupera todos os usos gastos ao terminar um Descanso Longo. Você também pode usar qualquer espaço de magia que tenha para conjurar a magia.",
+    "spells": [
+      {
+        "spell": {
+          "index": "speak-with-animals",
+          "name": "Falar com Animais",
+          "url": "/api/2024/spells/speak-with-animals"
+        },
+        "uses": "Bônus de Proficiência",
+        "recovery": "Descanso Longo"
+      }
+    ],
+    "species": [
+      {
+        "index": "gnome",
+        "name": "Gnomo",
+        "url": "/api/2024/species/gnome"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "gnomish-lineage-forest-gnome",
+        "url": "/api/2024/subspecies/gnomish-lineage-forest-gnome",
+        "name": "Linhagem Gnômica: Gnomo da Floresta"
+      }
+    ]
+  },
+  {
+    "index": "gnomish-lineage-rock-gnome",
+    "name": "Linhagem Gnômica: Gnomo das Rochas",
+    "description": "Você conhece o truque Prestidigitação. Além disso, você pode gastar 10 minutos conjurando Prestidigitação para criar um dispositivo mecânico Miúdo (CA 5, 1 PV), como um brinquedo, um acendedor ou uma caixa de música. Quando cria o dispositivo, você determina sua função escolhendo um efeito de Prestidigitação; o dispositivo produz esse efeito sempre que você ou outra criatura usar uma Ação Bônus para ativá-lo com um toque. Se o efeito escolhido tiver opções, você escolhe uma delas para o dispositivo ao criá-lo. Por exemplo, se escolher o efeito de acender ou apagar da magia, você determina se o dispositivo acende ou apaga fogo; o dispositivo não faz as duas coisas. Você pode ter três desses dispositivos existindo ao mesmo tempo, e cada um se desfaz 8 horas após sua criação ou quando você o desmonta com um toque usando a ação Utilizar.",
+    "spells": [
+      {
+        "spell": {
+          "index": "prestidigitation",
+          "name": "Prestidigitação",
+          "url": "/api/2024/spells/prestidigitation"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "gnome",
+        "name": "Gnomo",
+        "url": "/api/2024/species/gnome"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "gnomish-lineage-rock-gnome",
+        "url": "/api/2024/subspecies/gnomish-lineage-rock-gnome",
+        "name": "Linhagem Gnômica: Gnomo das Rochas"
+      }
+    ]
+  },
+  {
+    "index": "halfling-nimbleness",
+    "name": "Agilidade Halfling",
+    "description": "Você pode se mover através do espaço de qualquer criatura que seja um tamanho maior que você, mas não pode parar no mesmo espaço.",
+    "species": [
+      {
+        "index": "halfling",
+        "url": "/api/2024/species/halfling",
+        "name": "Halfling"
+      }
+    ]
+  },
+  {
+    "index": "high-elf-cantrip-versatility",
+    "name": "Alto Elfo: Versatilidade de Truques",
+    "description": "Você conhece o truque Prestidigitação. Sempre que terminar um Descanso Longo, você pode substituir esse truque por um truque diferente da lista de magias de Mago.",
+    "spells": [
+      {
+        "spell": {
+          "index": "prestidigitation",
+          "name": "Prestidigitação",
+          "url": "/api/2024/spells/prestidigitation"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "elven-lineage-high-elf",
+        "url": "/api/2024/subspecies/elven-lineage-high-elf",
+        "name": "Linhagem Élfica: Alto Elfo"
+      }
+    ]
+  },
+  {
+    "index": "keen-senses",
+    "name": "Sentidos Aguçados",
+    "description": "Você tem proficiência na perícia Intuição, Percepção ou Sobrevivência.",
+    "proficiency_choices": {
+      "desc": "Escolha uma das seguintes perícias: Intuição, Percepção ou Sobrevivência.",
+      "choose": 1,
+      "type": "proficiencies",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "insight",
+              "name": "Intuição",
+              "url": "/api/2024/skills/insight"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "perception",
+              "name": "Percepção",
+              "url": "/api/2024/skills/perception"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "survival",
+              "name": "Sobrevivência",
+              "url": "/api/2024/skills/survival"
+            }
+          }
+        ]
+      }
+    },
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ]
+  },
+  {
+    "index": "large-form",
+    "name": "Forma Grande",
+    "description": "A partir do nível de personagem 5, você pode mudar seu tamanho para Grande como uma Ação Bônus se estiver em um espaço grande o suficiente. Essa transformação dura 10 minutos ou até você encerrá-la (nenhuma ação é necessária). Durante esse período, você tem Vantagem em testes de Força e seu Deslocamento aumenta em 3 metros. Depois de usar este traço, você não pode usá-lo novamente até terminar um Descanso Longo.",
+    "species": [
+      {
+        "index": "goliath",
+        "url": "/api/2024/species/goliath",
+        "name": "Golias"
+      }
+    ]
+  },
+  {
+    "index": "lineage-resistance-fire",
+    "name": "Resistência a Dano: Fogo",
+    "description": "Você tem Resistência a dano de fogo.",
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "fiendish-legacy-infernal",
+        "url": "/api/2024/subspecies/fiendish-legacy-infernal",
+        "name": "Legado Corruptor: Infernal"
+      }
+    ]
+  },
+  {
+    "index": "lineage-resistance-necrotic",
+    "name": "Resistência a Dano: Necrótico",
+    "description": "Você tem Resistência a dano necrótico.",
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "fiendish-legacy-chthonic",
+        "url": "/api/2024/subspecies/fiendish-legacy-chthonic",
+        "name": "Legado Corruptor: Ctônico"
+      }
+    ]
+  },
+  {
+    "index": "lineage-resistance-poison",
+    "name": "Resistência a Dano: Veneno",
+    "description": "Você tem Resistência a dano de veneno.",
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "fiendish-legacy-abyssal",
+        "url": "/api/2024/subspecies/fiendish-legacy-abyssal",
+        "name": "Legado Corruptor: Abissal"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-chill-touch",
+    "name": "Toque Arrepiante",
+    "description": "Você conhece a magia Toque Arrepiante.",
+    "spells": [
+      {
+        "spell": {
+          "index": "chill-touch",
+          "name": "Toque Arrepiante",
+          "url": "/api/2024/spells/chill-touch"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "fiendish-legacy-chthonic",
+        "url": "/api/2024/subspecies/fiendish-legacy-chthonic",
+        "name": "Legado Corruptor: Ctônico"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-dancing-lights",
+    "name": "Globos de Luz",
+    "description": "Você conhece a magia Globos de Luz.",
+    "spells": [
+      {
+        "spell": {
+          "index": "dancing-lights",
+          "name": "Globos de Luz",
+          "url": "/api/2024/spells/dancing-lights"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "elven-lineage-drow",
+        "url": "/api/2024/subspecies/elven-lineage-drow",
+        "name": "Linhagem Élfica: Drow"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-darkness",
+    "name": "Escuridão",
+    "description": "Você conhece a magia Escuridão.",
+    "spells": [
+      {
+        "spell": {
+          "index": "darkness",
+          "name": "Escuridão",
+          "url": "/api/2024/spells/darkness"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      },
+      {
+        "index": "tiefling",
+        "name": "Tiefling",
+        "url": "/api/2024/species/tiefling"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "elven-lineage-drow",
+        "url": "/api/2024/subspecies/elven-lineage-drow",
+        "name": "Linhagem Élfica: Drow"
+      },
+      {
+        "index": "fiendish-legacy-infernal",
+        "url": "/api/2024/subspecies/fiendish-legacy-infernal",
+        "name": "Legado Corruptor: Infernal"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-druidcraft",
+    "name": "Druidismo",
+    "description": "Você conhece o truque Druidismo.",
+    "spells": [
+      {
+        "spell": {
+          "index": "druidcraft",
+          "name": "Druidismo",
+          "url": "/api/2024/spells/druidcraft"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "elven-lineage-wood-elf",
+        "url": "/api/2024/subspecies/elven-lineage-wood-elf",
+        "name": "Linhagem Élfica: Elfo da Floresta"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-detect-magic",
+    "name": "Detectar Magia",
+    "description": "Você conhece a magia Detectar Magia.",
+    "spells": [
+      {
+        "spell": {
+          "index": "detect-magic",
+          "name": "Detectar Magia",
+          "url": "/api/2024/spells/detect-magic"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "elven-lineage-high-elf",
+        "url": "/api/2024/subspecies/elven-lineage-high-elf",
+        "name": "Linhagem Élfica: Alto Elfo"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-faerie-fire",
+    "name": "Fogo das Fadas",
+    "description": "Você conhece a magia Fogo das Fadas.",
+    "spells": [
+      {
+        "spell": {
+          "index": "faerie-fire",
+          "name": "Fogo das Fadas",
+          "url": "/api/2024/spells/faerie-fire"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "elven-lineage-drow",
+        "url": "/api/2024/subspecies/elven-lineage-drow",
+        "name": "Linhagem Élfica: Drow"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-false-life",
+    "name": "Vitalidade Falsa",
+    "description": "Você conhece a magia Vitalidade Falsa.",
+    "spells": [
+      {
+        "spell": {
+          "index": "false-life",
+          "name": "Vitalidade Falsa",
+          "url": "/api/2024/spells/false-life"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "fiendish-legacy-chthonic",
+        "url": "/api/2024/subspecies/fiendish-legacy-chthonic",
+        "name": "Legado Corruptor: Ctônico"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-fire-bolt",
+    "name": "Raio de Fogo",
+    "description": "Você conhece a magia Raio de Fogo.",
+    "spells": [
+      {
+        "spell": {
+          "index": "fire-bolt",
+          "name": "Raio de Fogo",
+          "url": "/api/2024/spells/fire-bolt"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "fiendish-legacy-infernal",
+        "url": "/api/2024/subspecies/fiendish-legacy-infernal",
+        "name": "Legado Corruptor: Infernal"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-hellish-rebuke",
+    "name": "Repreensão Infernal",
+    "description": "Você conhece a magia Repreensão Infernal.",
+    "spells": [
+      {
+        "spell": {
+          "index": "hellish-rebuke",
+          "name": "Repreensão Infernal",
+          "url": "/api/2024/spells/hellish-rebuke"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "fiendish-legacy-infernal",
+        "url": "/api/2024/subspecies/fiendish-legacy-infernal",
+        "name": "Legado Corruptor: Infernal"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-hold-person",
+    "name": "Imobilizar Pessoa",
+    "description": "Você conhece a magia Imobilizar Pessoa.",
+    "spells": [
+      {
+        "spell": {
+          "index": "hold-person",
+          "name": "Imobilizar Pessoa",
+          "url": "/api/2024/spells/hold-person"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "fiendish-legacy-abyssal",
+        "url": "/api/2024/subspecies/fiendish-legacy-abyssal",
+        "name": "Legado Corruptor: Abissal"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-longstrider",
+    "name": "Passos Longos",
+    "description": "Você aprende a magia Passos Longos.",
+    "spells": [
+      {
+        "spell": {
+          "index": "longstrider",
+          "name": "Passos Longos",
+          "url": "/api/2024/spells/longstrider"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "elven-lineage-wood-elf",
+        "url": "/api/2024/subspecies/elven-lineage-wood-elf",
+        "name": "Linhagem Élfica: Elfo da Floresta"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-mending",
+    "name": "Consertar",
+    "description": "Você conhece o truque Consertar.",
+    "spells": [
+      {
+        "spell": {
+          "index": "mending",
+          "name": "Consertar",
+          "url": "/api/2024/spells/mending"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "gnome",
+        "url": "/api/2024/species/gnome",
+        "name": "Gnomo"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "gnomish-lineage-rock-gnome",
+        "url": "/api/2024/subspecies/gnomish-lineage-rock-gnome",
+        "name": "Linhagem Gnômica: Gnomo das Rochas"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-minor-illusion",
+    "name": "Ilusão Menor",
+    "description": "Você conhece a magia Ilusão Menor.",
+    "spells": [
+      {
+        "spell": {
+          "index": "minor-illusion",
+          "name": "Ilusão Menor",
+          "url": "/api/2024/spells/minor-illusion"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "gnome",
+        "url": "/api/2024/species/gnome",
+        "name": "Gnomo"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "gnomish-lineage-forest-gnome",
+        "url": "/api/2024/subspecies/gnomish-lineage-forest-gnome",
+        "name": "Linhagem Gnômica: Gnomo da Floresta"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-misty-step",
+    "name": "Passo Nebuloso",
+    "description": "Você conhece a magia Passo Nebuloso.",
+    "spells": [
+      {
+        "spell": {
+          "index": "misty-step",
+          "name": "Passo Nebuloso",
+          "url": "/api/2024/spells/misty-step"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "elven-lineage-high-elf",
+        "url": "/api/2024/subspecies/elven-lineage-high-elf",
+        "name": "Linhagem Élfica: Alto Elfo"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-pass-without-trace",
+    "name": "Passos sem Pegadas",
+    "description": "Você aprende a magia Passos sem Pegadas.",
+    "spells": [
+      {
+        "spell": {
+          "index": "pass-without-trace",
+          "name": "Passos sem Pegadas",
+          "url": "/api/2024/spells/pass-without-trace"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "elven-lineage-wood-elf",
+        "url": "/api/2024/subspecies/elven-lineage-wood-elf",
+        "name": "Linhagem Élfica: Elfo da Floresta"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-poison-spray",
+    "name": "Rajada de Veneno",
+    "description": "Você conhece a magia Rajada de Veneno.",
+    "spells": [
+      {
+        "spell": {
+          "index": "poison-spray",
+          "name": "Rajada de Veneno",
+          "url": "/api/2024/spells/poison-spray"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "fiendish-legacy-abyssal",
+        "url": "/api/2024/subspecies/fiendish-legacy-abyssal",
+        "name": "Legado Corruptor: Abissal"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-ray-of-enfeeblement",
+    "name": "Raio do Enfraquecimento",
+    "description": "Você conhece a magia Raio do Enfraquecimento.",
+    "spells": [
+      {
+        "spell": {
+          "index": "ray-of-enfeeblement",
+          "name": "Raio do Enfraquecimento",
+          "url": "/api/2024/spells/ray-of-enfeeblement"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "fiendish-legacy-chthonic",
+        "url": "/api/2024/subspecies/fiendish-legacy-chthonic",
+        "name": "Legado Corruptor: Ctônico"
+      }
+    ]
+  },
+  {
+    "index": "lineage-spell-ray-of-sickness",
+    "name": "Raio Nauseante",
+    "description": "Você conhece a magia Raio Nauseante.",
+    "spells": [
+      {
+        "spell": {
+          "index": "ray-of-sickness",
+          "name": "Raio Nauseante",
+          "url": "/api/2024/spells/ray-of-sickness"
+        }
+      }
+    ],
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "fiendish-legacy-abyssal",
+        "url": "/api/2024/subspecies/fiendish-legacy-abyssal",
+        "name": "Legado Corruptor: Abissal"
+      }
+    ]
+  },
+  {
+    "index": "luck",
+    "name": "Sorte",
+    "description": "Quando obtiver um 1 no d20 de um Teste de D20, você pode jogar o dado novamente e deve usar o novo resultado.",
+    "species": [
+      {
+        "index": "halfling",
+        "url": "/api/2024/species/halfling",
+        "name": "Halfling"
+      }
+    ]
+  },
+  {
+    "index": "naturally-stealthy",
+    "name": "Furtividade Natural",
+    "description": "Você pode realizar a ação Esconder mesmo quando estiver obscurecido apenas por uma criatura que seja pelo menos um tamanho maior que você.",
+    "species": [
+      {
+        "index": "halfling",
+        "url": "/api/2024/species/halfling",
+        "name": "Halfling"
+      }
+    ]
+  },
+  {
+    "index": "otherworldly-presence",
+    "name": "Presença Transcendental",
+    "description": "Você conhece o truque Taumaturgia. Quando o conjura com este traço, a magia usa a mesma habilidade de conjuração que você usa para seu traço Legado Corruptor.",
+    "species": [
+      {
+        "index": "tiefling",
+        "url": "/api/2024/species/tiefling",
+        "name": "Tiefling"
+      }
+    ]
+  },
+  {
+    "index": "powerful-build",
+    "name": "Compleição Poderosa",
+    "description": "Você tem Vantagem em qualquer teste de habilidade que realizar para encerrar a condição Agarrado. Você também conta como um tamanho maior ao determinar sua capacidade de carga.",
+    "species": [
+      {
+        "index": "goliath",
+        "url": "/api/2024/species/goliath",
+        "name": "Golias"
+      }
+    ]
+  },
+  {
+    "index": "relentless-endurance",
+    "name": "Resistência Implacável",
+    "description": "Quando for reduzido a 0 Pontos de Vida, mas não for morto imediatamente, você pode cair para 1 Ponto de Vida em vez disso. Depois de usar este traço, você não pode fazer isso novamente até terminar um Descanso Longo.",
+    "species": [
+      {
+        "index": "orc",
+        "url": "/api/2024/species/orc",
+        "name": "Orc"
+      }
+    ]
+  },
+  {
+    "index": "resourceful",
+    "name": "Engenhoso",
+    "description": "Você ganha Inspiração Heroica sempre que terminar um Descanso Longo.",
+    "species": [
+      {
+        "index": "human",
+        "url": "/api/2024/species/human",
+        "name": "Humano"
+      }
+    ]
+  },
+  {
+    "index": "skillful",
+    "name": "Habilidoso",
+    "description": "Você ganha proficiência em uma perícia à sua escolha.",
+    "proficiency_choices": {
+      "desc": "Escolha qualquer perícia.",
+      "choose": 1,
+      "type": "proficiencies",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "acrobatics",
+              "name": "Acrobacia",
+              "url": "/api/2024/skills/acrobatics"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "animal-handling",
+              "name": "Adestrar Animais",
+              "url": "/api/2024/skills/animal-handling"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "arcana",
+              "name": "Arcanismo",
+              "url": "/api/2024/skills/arcana"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "athletics",
+              "name": "Atletismo",
+              "url": "/api/2024/skills/athletics"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "deception",
+              "name": "Enganação",
+              "url": "/api/2024/skills/deception"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "history",
+              "name": "História",
+              "url": "/api/2024/skills/history"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "insight",
+              "name": "Intuição",
+              "url": "/api/2024/skills/insight"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "intimidation",
+              "name": "Intimidação",
+              "url": "/api/2024/skills/intimidation"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "investigation",
+              "name": "Investigação",
+              "url": "/api/2024/skills/investigation"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "medicine",
+              "name": "Medicina",
+              "url": "/api/2024/skills/medicine"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "nature",
+              "name": "Natureza",
+              "url": "/api/2024/skills/nature"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "perception",
+              "name": "Percepção",
+              "url": "/api/2024/skills/perception"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "performance",
+              "name": "Atuação",
+              "url": "/api/2024/skills/performance"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "persuasion",
+              "name": "Persuasão",
+              "url": "/api/2024/skills/persuasion"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "religion",
+              "name": "Religião",
+              "url": "/api/2024/skills/religion"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "sleight-of-hand",
+              "name": "Prestidigitação",
+              "url": "/api/2024/skills/sleight-of-hand"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "stealth",
+              "name": "Furtividade",
+              "url": "/api/2024/skills/stealth"
+            }
+          },
+          {
+            "option_type": "reference",
+            "item": {
+              "index": "survival",
+              "name": "Sobrevivência",
+              "url": "/api/2024/skills/survival"
+            }
+          }
+        ]
+      }
+    },
+    "species": [
+      {
+        "index": "human",
+        "url": "/api/2024/species/human",
+        "name": "Humano"
+      }
+    ]
+  },
+  {
+    "index": "stonecunning",
+    "name": "Especialização em Rochas",
+    "description": "Como uma Ação Bônus, você ganha Sentido Sísmico com alcance de 18 metros por 10 minutos. Você precisa estar sobre uma superfície de pedra ou tocando uma superfície de pedra para usar esse Sentido Sísmico. A pedra pode ser natural ou trabalhada.\nVocê pode usar essa Ação Bônus um número de vezes igual ao seu Bônus de Proficiência e recupera todos os usos gastos ao terminar um Descanso Longo.",
+    "species": [
+      {
+        "index": "dwarf",
+        "url": "/api/2024/species/dwarf",
+        "name": "Anão"
+      }
+    ]
+  },
+  {
+    "index": "trance",
+    "name": "Transe",
+    "description": "Você não precisa dormir, e magia não pode colocá-lo para dormir. Você pode terminar um Descanso Longo em 4 horas se passar essas horas em uma meditação semelhante a um transe, durante a qual mantém a consciência.",
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ]
+  },
+  {
+    "index": "versatile",
+    "name": "Versátil",
+    "description": "Você ganha um talento de Origem à sua escolha (veja \"Talentos\"). Habilidoso é recomendado.",
+    "species": [
+      {
+        "index": "human",
+        "url": "/api/2024/species/human",
+        "name": "Humano"
+      }
+    ]
+  },
+  {
+    "index": "wood-elf-speed-increase",
+    "name": "Elfo da Floresta: Aumento de Deslocamento",
+    "description": "Seu Deslocamento aumenta para 10,5 metros.",
+    "species": [
+      {
+        "index": "elf",
+        "url": "/api/2024/species/elf",
+        "name": "Elfo"
+      }
+    ],
+    "subspecies": [
+      {
+        "index": "elven-lineage-wood-elf",
+        "url": "/api/2024/subspecies/elven-lineage-wood-elf",
+        "name": "Linhagem Élfica: Elfo da Floresta"
+      }
+    ]
+  }
+]
