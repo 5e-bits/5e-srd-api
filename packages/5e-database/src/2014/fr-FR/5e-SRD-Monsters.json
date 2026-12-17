@@ -854,7 +854,7 @@
   },
   {
     "index": "adult-brass-dragon",
-    "name": "Dragon de cuivre, adulte",
+    "name": "Dragon d'airain, adulte",
     "size": "Très grande",
     "type": "dragon",
     "alignment": "chaotique bon",
@@ -1065,7 +1065,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de feu",
                 "dc": {
                   "dc_type": {
@@ -1088,7 +1088,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de sommeil",
                 "dc": {
                   "dc_type": {
@@ -1350,7 +1350,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de foudre",
                 "dc": {
                   "dc_type": {
@@ -1373,7 +1373,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle répulsif",
                 "dc": {
                   "dc_type": {
@@ -1631,7 +1631,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle d'acide",
                 "dc": {
                   "dc_type": {
@@ -1654,7 +1654,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de ralentissement",
                 "dc": {
                   "dc_type": {
@@ -1924,7 +1924,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de feu",
                 "dc": {
                   "dc_type": {
@@ -1947,7 +1947,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle affaiblissant",
                 "dc": {
                   "dc_type": {
@@ -2756,7 +2756,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de froid",
                 "dc": {
                   "dc_type": {
@@ -2779,7 +2779,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle paralysant",
                 "dc": {
                   "dc_type": {
@@ -3951,7 +3951,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de feu",
                 "dc": {
                   "dc_type": {
@@ -3974,7 +3974,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Sleep Breath",
                 "dc": {
                   "dc_type": {
@@ -4240,7 +4240,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de foudre",
                 "dc": {
                   "dc_type": {
@@ -4263,7 +4263,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle répulsif",
                 "dc": {
                   "dc_type": {
@@ -4525,7 +4525,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle d'acide",
                 "dc": {
                   "dc_type": {
@@ -4548,7 +4548,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de ralentissement",
                 "dc": {
                   "dc_type": {
@@ -4822,7 +4822,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de feu",
                 "dc": {
                   "dc_type": {
@@ -4845,7 +4845,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle affaiblissant",
                 "dc": {
                   "dc_type": {
@@ -5658,7 +5658,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de froid",
                 "dc": {
                   "dc_type": {
@@ -5681,7 +5681,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle paralysant",
                 "dc": {
                   "dc_type": {
@@ -9813,7 +9813,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de feu",
                 "dc": {
                   "dc_type": {
@@ -9836,7 +9836,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle soporifique",
                 "dc": {
                   "dc_type": {
@@ -9984,7 +9984,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de foudre",
                 "dc": {
                   "dc_type": {
@@ -10007,7 +10007,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle répulsif",
                 "dc": {
                   "dc_type": {
@@ -11916,7 +11916,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle d'acide",
                 "dc": {
                   "dc_type": {
@@ -11939,7 +11939,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de ralentissement",
                 "dc": {
                   "dc_type": {
@@ -20902,7 +20902,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de feu",
                 "dc": {
                   "dc_type": {
@@ -20925,7 +20925,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle affaiblissant",
                 "dc": {
                   "dc_type": {
@@ -34500,7 +34500,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de froid",
                 "dc": {
                   "dc_type": {
@@ -34523,7 +34523,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle paralysant",
                 "dc": {
                   "dc_type": {
@@ -44116,7 +44116,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de feu",
                 "dc": {
                   "dc_type": {
@@ -44139,7 +44139,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle soporifique",
                 "dc": {
                   "dc_type": {
@@ -44327,7 +44327,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de foudre",
                 "dc": {
                   "dc_type": {
@@ -44350,7 +44350,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle répulsif",
                 "dc": {
                   "dc_type": {
@@ -44532,7 +44532,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle d'acide",
                 "dc": {
                   "dc_type": {
@@ -44555,7 +44555,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de ralentissement",
                 "dc": {
                   "dc_type": {
@@ -44751,7 +44751,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de feu",
                 "dc": {
                   "dc_type": {
@@ -44774,7 +44774,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle affaiblissant",
                 "dc": {
                   "dc_type": {
@@ -45341,7 +45341,7 @@
             "option_set_type": "options_array",
             "options": [
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle de froid",
                 "dc": {
                   "dc_type": {
@@ -45364,7 +45364,7 @@
                 ]
               },
               {
-                "option_type": "souffle",
+                "option_type": "breath",
                 "name": "Souffle paralysant",
                 "dc": {
                   "dc_type": {
