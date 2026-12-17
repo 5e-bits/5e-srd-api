@@ -2,10 +2,11 @@ import { FieldResolver, Resolver, Root } from 'type-graphql'
 
 import { SubclassSpellPrerequisiteUnion } from '@/graphql/2014/types/subclassTypes'
 import { createResolver } from '@/graphql/common/createResolver'
-import { resolveSingleReference } from '@/graphql/utils/resolvers'
+import { resolveMultipleReferences, resolveSingleReference } from '@/graphql/utils/resolvers'
 import ClassModel, { Class } from '@/models/2014/class'
 import FeatureModel, { Feature } from '@/models/2014/feature'
 import LevelModel, { Level } from '@/models/2014/level'
+import ProficiencyModel, { Proficiency } from '@/models/2014/proficiency'
 import SpellModel, { Spell } from '@/models/2014/spell'
 import SubclassModel, { Subclass, SubclassSpell } from '@/models/2014/subclass'
 
@@ -26,6 +27,11 @@ export class SubclassResolver extends createResolver({
   @FieldResolver(() => Class, { nullable: true })
   async class(@Root() subclass: Subclass): Promise<Class | null> {
     return resolveSingleReference(subclass.class, ClassModel)
+  }
+
+  @FieldResolver(() => [Proficiency])
+  async proficiencies(@Root() subclass: Subclass): Promise<Proficiency[]> {
+    return resolveMultipleReferences(subclass.proficiencies, ProficiencyModel)
   }
 
   @FieldResolver(() => [Level], { nullable: true })

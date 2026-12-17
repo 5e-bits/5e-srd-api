@@ -8,6 +8,7 @@ import { srdModelOptions } from '@/util/modelOptions'
 
 import { Class } from './class'
 import { Level } from './level'
+import { Proficiency } from './proficiency'
 import { Spell } from './spell'
 
 @ObjectType({ description: 'Prerequisite for a subclass spell' })
@@ -63,6 +64,13 @@ export class Subclass {
 
   @field(T.String, { description: 'Name of the subclass', required: true, index: true })
   public name!: string
+
+  @field(T.RefList(() => Proficiency), {
+    description: 'Fixed proficiencies granted by this subclass.',
+    gql: { nullable: true },
+    db: { default: undefined }
+  })
+  public proficiencies?: APIReference[]
 
   @field(T.List(() => SubclassSpell), {
     description: 'Spells specific to this subclass.',

@@ -54,6 +54,24 @@ describe('/api/2014/subclasses', () => {
   })
 
   describe('/api/2014/subclasses/:index', () => {
+    it('links Life to the Heavy Armor proficiency', async () => {
+      const res = await request(server).get('/api/2014/subclasses/life').expect(200)
+      const heavyArmor = {
+        index: 'heavy-armor',
+        name: 'Heavy Armor',
+        url: '/api/2014/proficiencies/heavy-armor'
+      }
+      expect(res.body.proficiencies).toEqual([heavyArmor])
+
+      const proficiency = await request(server).get(res.body.proficiencies[0].url).expect(200)
+      expect(proficiency.body).toMatchObject({ ...heavyArmor, type: 'Armor' })
+    })
+
+    it.each(['berserker', 'lore'])('returns no fixed proficiencies for %s', async (index) => {
+      const res = await request(server).get(`/api/2014/subclasses/${index}`).expect(200)
+      expect(res.body.proficiencies ?? []).toEqual([])
+    })
+
     it('should return one object', async () => {
       const indexRes = await request(server).get('/api/2014/subclasses')
       const index = indexRes.body.results[0].index
@@ -100,5 +118,25 @@ describe('/api/2014/subclasses', () => {
         })
       })
     })
+  })
+})
+
+describe('/graphql/2014', () => {
+  it('resolves fixed subclass proficiencies', async () => {
+    const res = await request(server)
+      .post('/graphql/2014')
+      .send({
+        query: `{
+          life: subclass(index: "life") { proficiencies { index name type } }
+          lore: subclass(index: "lore") { proficiencies { index name type } }
+        }`
+      })
+      .expect(200)
+
+    expect(res.body.errors).toBeUndefined()
+    expect(res.body.data.life.proficiencies).toEqual([
+      { index: 'heavy-armor', name: 'Heavy Armor', type: 'Armor' }
+    ])
+    expect(res.body.data.lore.proficiencies).toEqual([])
   })
 })

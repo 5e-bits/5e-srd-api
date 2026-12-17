@@ -25,6 +25,11 @@ subclass-model:
         subclass_levels:
           description: Resource url that shows the subclass level progression.
           type: string
+        proficiencies:
+          description: Fixed proficiencies granted by this subclass.
+          type: array
+          items:
+            $ref: './combined.yml#/APIReference'
         spells:
           type: array
           items:
