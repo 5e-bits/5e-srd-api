@@ -20,6 +20,7 @@ export const SubclassSchema = z.strictObject({
   subclass_flavor: z.string(),
   desc: z.array(z.string()),
   subclass_levels: z.string(),
+  proficiencies: z.array(APIReferenceSchema).optional(),
   spells: z.array(SubclassSpellSchema).optional(),
   url: z.string(),
 });
