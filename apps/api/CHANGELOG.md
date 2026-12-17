@@ -5,6 +5,68 @@
 
 * **api:** set up Sentry releases ([#1337](https://github.com/5e-bits/5e-srd-api/issues/1337)) ([0d07384](https://github.com/5e-bits/5e-srd-api/commit/0d073848f9378bc711c412e87184377ab864c141))
 
+## [7.3.13](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.12...5e-srd-api-v7.3.13) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** bump @as-integrations/express5 from 1.1.2 to 2.0.0 ([#1583](https://github.com/5e-bits/5e-srd-api/issues/1583)) ([396bcc3](https://github.com/5e-bits/5e-srd-api/commit/396bcc345268406b978cf5b355d9563ab922ddbb))
+* **deps:** bump @sentry/node from 11.25.0 to 11.27.0 in the sentry group ([#1576](https://github.com/5e-bits/5e-srd-api/issues/1576)) ([e77de6d](https://github.com/5e-bits/5e-srd-api/commit/e77de6daa9538b7755e1dba9139a1cad687e7ac5))
+* **deps:** bump express-rate-limit from 8.7.5 to 8.7.6 ([#1582](https://github.com/5e-bits/5e-srd-api/issues/1582)) ([8c2577a](https://github.com/5e-bits/5e-srd-api/commit/8c2577a70324407f5dfab34d6753cf85d4b449ec))
+* **deps:** bump mongoose from 9.13.3 to 9.13.4 ([#1584](https://github.com/5e-bits/5e-srd-api/issues/1584)) ([0775135](https://github.com/5e-bits/5e-srd-api/commit/0775135e81f8252c32d05b8b7b3502e2a217eafa))
+
+## [7.3.12](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.11...5e-srd-api-v7.3.12) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** patch vulnerable transitive dependencies ([#1574](https://github.com/5e-bits/5e-srd-api/issues/1574)) ([5324f35](https://github.com/5e-bits/5e-srd-api/commit/5324f35090d0631e77597f8dc1f55bf2f131f8d5))
+
+## [7.3.11](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.10...5e-srd-api-v7.3.11) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump @sentry/node from 11.24.0 to 11.25.0 in the sentry group ([#1561](https://github.com/5e-bits/5e-srd-api/issues/1561)) ([1c0134a](https://github.com/5e-bits/5e-srd-api/commit/1c0134a209119b3cb6bbc0152dbcebbba6d75ec6))
+* **deps:** bump @typegoose/typegoose from 13.5.0 to 13.6.0 ([#1566](https://github.com/5e-bits/5e-srd-api/issues/1566)) ([c80d924](https://github.com/5e-bits/5e-srd-api/commit/c80d9248e6b46e219664251963f622711039c5db))
+* **deps:** bump mongoose from 9.13.1 to 9.13.2 ([#1552](https://github.com/5e-bits/5e-srd-api/issues/1552)) ([191b581](https://github.com/5e-bits/5e-srd-api/commit/191b581ffd28498cb238d2a1504cf2835ae28097))
+* **deps:** bump mongoose from 9.13.2 to 9.13.3 ([#1564](https://github.com/5e-bits/5e-srd-api/issues/1564)) ([72b48bb](https://github.com/5e-bits/5e-srd-api/commit/72b48bb8531956ed9cdc51ab1fdf185fc79545e3))
+
+## [7.3.10](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.9...5e-srd-api-v7.3.10) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump @apollo/server from 5.5.2 to 5.5.4 ([#1538](https://github.com/5e-bits/5e-srd-api/issues/1538)) ([16e187a](https://github.com/5e-bits/5e-srd-api/commit/16e187aafa3d0a83f5dcfe5a0c3debd38d906709))
+* **deps:** bump @sentry/node from 11.19.0 to 11.23.0 in the sentry group ([#1535](https://github.com/5e-bits/5e-srd-api/issues/1535)) ([38c6329](https://github.com/5e-bits/5e-srd-api/commit/38c63291f6be3c3c51f08938d677e0ada5238f23))
+
+## [7.3.9](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.8...5e-srd-api-v7.3.9) (2026-11-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @sentry/node from 11.14.0 to 11.17.0 in the sentry group ([#1509](https://github.com/5e-bits/5e-srd-api/issues/1509)) ([9650084](https://github.com/5e-bits/5e-srd-api/commit/96500841e903edf194ebeab14ee6fb4c712d3d79))
+* **deps:** bump express-rate-limit from 8.7.4 to 8.7.5 ([#1519](https://github.com/5e-bits/5e-srd-api/issues/1519)) ([ba32a1b](https://github.com/5e-bits/5e-srd-api/commit/ba32a1ba2acfeba97e7d635f0c1342e07ac1a055))
+* **deps:** bump mongoose from 9.12.2 to 9.13.1 ([#1517](https://github.com/5e-bits/5e-srd-api/issues/1517)) ([9188915](https://github.com/5e-bits/5e-srd-api/commit/918891528aa46dc5b82dd5487dd0d57884852b78))
+* **deps:** bump redis from 6.3.1 to 6.4.0 ([#1518](https://github.com/5e-bits/5e-srd-api/issues/1518)) ([529ac72](https://github.com/5e-bits/5e-srd-api/commit/529ac729fbe911d9c1c3df11a810a40a3b24c21d))
+* **deps:** update dependencies within existing ranges ([#1527](https://github.com/5e-bits/5e-srd-api/issues/1527)) ([950f7db](https://github.com/5e-bits/5e-srd-api/commit/950f7db3125aea0f63923103c35c9494aca63097))
+
+## [7.3.8](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.7...5e-srd-api-v7.3.8) (2026-11-28)
+
+
+### Bug Fixes
+
+* **spells:** Add missing damage, aoe and dc to Spells and fix some typos ([#1464](https://github.com/5e-bits/5e-srd-api/issues/1464)) ([daa4ee7](https://github.com/5e-bits/5e-srd-api/commit/daa4ee7dddb5c5b9bb89c023b6af35b06cc9af71))
+
+## [7.3.7](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.6...5e-srd-api-v7.3.7) (2026-11-21)
+
+
+### Bug Fixes
+
+* **deps:** bump @apollo/server from 5.5.1 to 5.5.2 ([#1489](https://github.com/5e-bits/5e-srd-api/issues/1489)) ([c8a35b8](https://github.com/5e-bits/5e-srd-api/commit/c8a35b8b1cbd0ebab413e3ef6e94f4cce6c6680d))
+* **deps:** bump @sentry/node from 11.12.0 to 11.14.0 in the sentry group ([#1488](https://github.com/5e-bits/5e-srd-api/issues/1488)) ([b6106a8](https://github.com/5e-bits/5e-srd-api/commit/b6106a85459fcefdca8f6e67423667c82fb38200))
+* **deps:** bump mongoose from 9.12.1 to 9.12.2 ([#1491](https://github.com/5e-bits/5e-srd-api/issues/1491)) ([78b710b](https://github.com/5e-bits/5e-srd-api/commit/78b710b8e1af1129109171cc3ce5dbd435be9010))
+
 ## [7.3.6](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.5...5e-srd-api-v7.3.6) (2026-11-18)
 
 

@@ -1,0 +1,6318 @@
+[
+  {
+    "index": "acid",
+    "name": "Ácido",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Quando você realiza a ação Ataque, pode substituir um dos seus ataques por arremessar um frasco de Ácido. Escolha como alvo uma criatura ou objeto que você possa ver a até 6 metros de você. O alvo deve ser bem-sucedido em um teste de resistência de Destreza (CD 8 mais seu modificador de Destreza e Bônus de Proficiência) ou sofrerá 2d6 de dano ácido."
+  },
+  {
+    "index": "alchemists-fire",
+    "name": "Fogo Alquímico",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Quando você realiza a ação Ataque, pode substituir um dos seus ataques por arremessar um frasco de Fogo Alquímico. Escolha como alvo uma criatura ou objeto que você possa ver a até 6 metros de você. O alvo deve ser bem-sucedido em um teste de resistência de Destreza (CD 8 mais seu modificador de Destreza e Bônus de Proficiência) ou sofrerá 1d4 de dano de fogo e começará a queimar (veja “Glossário de Regras”)."
+  },
+  {
+    "index": "alchemists-supplies",
+    "name": "Suprimentos de Alquimista",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "int",
+      "name": "INT",
+      "url": "/api/2024/ability-scores/int"
+    },
+    "craft": [
+      {
+        "index": "acid",
+        "name": "Ácido",
+        "url": "/api/2024/equipment/acid"
+      },
+      {
+        "index": "alchemists-fire",
+        "name": "Fogo Alquímico",
+        "url": "/api/2024/equipment/alchemists-fire"
+      },
+      {
+        "index": "component-pouch",
+        "name": "Bolsa de Componentes",
+        "url": "/api/2024/equipment/component-pouch"
+      },
+      {
+        "index": "oil",
+        "name": "Óleo",
+        "url": "/api/2024/equipment/oil"
+      },
+      {
+        "index": "paper",
+        "name": "Papel",
+        "url": "/api/2024/equipment/paper"
+      },
+      {
+        "index": "perfume",
+        "name": "Perfume",
+        "url": "/api/2024/equipment/perfume"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Identificar uma substância",
+        "dc": {
+          "dc_type": {
+            "index": "int",
+            "name": "INT",
+            "url": "/api/2024/ability-scores/int"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Acender uma fogueira",
+        "dc": {
+          "dc_type": {
+            "index": "int",
+            "name": "INT",
+            "url": "/api/2024/ability-scores/int"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "amulet",
+    "name": "Amuleto",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      },
+      {
+        "index": "holy-symbols",
+        "name": "Símbolo Sagrado",
+        "url": "/api/2024/equipment-categories/holy-symbols"
+      }
+    ],
+    "description": "Um Símbolo Sagrado assume uma das formas da tabela de Símbolo Sagrado e é adornado com joias ou pintado para canalizar magia divina. Um Clérigo ou Paladino pode usar um Símbolo Sagrado como Foco de Conjuração.\nA tabela indica se um Símbolo Sagrado precisa ser segurado, usado junto ao corpo ou ostentado em um tecido (como um tabardo ou estandarte) ou em um Escudo."
+  },
+  {
+    "index": "antitoxin",
+    "name": "Antitoxina",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Com uma Ação Bônus, você pode beber um frasco de Antitoxina para ganhar Vantagem em testes de resistência para evitar ou encerrar a condição Envenenado por 1 hora."
+  },
+  {
+    "index": "arrows",
+    "name": "Flechas",
+    "equipment_categories": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/equipment-categories/ammunition"
+      }
+    ],
+    "storage": {
+      "index": "quiver",
+      "name": "Aljava",
+      "url": "/api/2024/equipment/quiver"
+    }
+  },
+  {
+    "index": "backpack",
+    "name": "Mochila",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Mochila comporta até 15 quilos em 30 litros. Ela também pode servir como alforje."
+  },
+  {
+    "index": "bagpipes",
+    "name": "Gaita de Foles",
+    "equipment_categories": [
+      {
+        "index": "musical-instruments",
+        "name": "Instrumentos Musicais",
+        "url": "/api/2024/equipment-categories/musical-instruments"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    },
+    "utilize": [
+      {
+        "name": "Tocar uma melodia conhecida",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Improvisar uma canção",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "ball-bearings",
+    "name": "Esferas",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Com uma ação Utilizar, você pode derramar as Esferas da algibeira. Elas se espalham para cobrir uma área quadrada e plana com 3 metros de lado a até 3 metros de você. Uma criatura que entre nesta área pela primeira vez em um turno deve ser bem-sucedida em um teste de resistência de Destreza CD 10 ou ficará Caída. Leva 10 minutos para recolher as Esferas."
+  },
+  {
+    "index": "barrel",
+    "name": "Barril",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Barril comporta até 160 litros de líquido ou até 120 litros de produtos secos."
+  },
+  {
+    "index": "basket",
+    "name": "Cesto",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Cesto comporta até 20 quilos em 60 litros."
+  },
+  {
+    "index": "battleaxe",
+    "name": "Machado de Batalha",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "slashing",
+        "name": "Cortante",
+        "url": "/api/2024/damage-types/slashing"
+      }
+    },
+    "properties": [
+      {
+        "index": "versatile",
+        "name": "Versátil",
+        "url": "/api/2024/weapon-properties/versatile"
+      }
+    ],
+    "mastery": {
+      "index": "topple",
+      "name": "Derrubar",
+      "url": "/api/2024/weapon-mastery-properties/topple"
+    },
+    "two_handed_damage": {
+      "damage_dice": "1d10",
+      "damage_type": {
+        "index": "slashing",
+        "name": "Cortante",
+        "url": "/api/2024/damage-types/slashing"
+      }
+    }
+  },
+  {
+    "index": "bedroll",
+    "name": "Saco de dormir",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Saco de Dormir acomoda uma criatura Pequena ou Média. Enquanto estiver em um Saco de Dormir, você é automaticamente bem-sucedido em testes de resistência contra frio extremo (veja “Ferramentas de Jogo”)."
+  },
+  {
+    "index": "bell",
+    "name": "Sino",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Quando tocado com uma ação Utilizar, um Sino produz um som que pode ser ouvido a até 18 metros de distância."
+  },
+  {
+    "index": "blanket",
+    "name": "Cobertor",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Enquanto estiver enrolado em um cobertor, você tem Vantagem em testes de resistência contra frio extremo (veja “Ferramentas de Jogo”)."
+  },
+  {
+    "index": "block-and-tackle",
+    "name": "Roldanas e Polias",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "As Roldanas e Polias permitem que você erga até quatro vezes o peso que normalmente consegue levantar."
+  },
+  {
+    "index": "blowgun",
+    "name": "Zarabatana",
+    "equipment_categories": [
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "martial-ranged-weapons",
+        "name": "Armas Marciais à Distância",
+        "url": "/api/2024/equipment-categories/martial-ranged-weapons"
+      },
+      {
+        "index": "ranged-weapons",
+        "name": "Armas à Distância",
+        "url": "/api/2024/equipment-categories/ranged-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "ammunition": {
+      "index": "needles",
+      "name": "Agulhas",
+      "url": "/api/2024/equipment/needles"
+    },
+    "damage": {
+      "damage_dice": "1",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/weapon-properties/ammunition"
+      },
+      {
+        "index": "loading",
+        "name": "Recarga",
+        "url": "/api/2024/weapon-properties/loading"
+      }
+    ],
+    "mastery": {
+      "index": "vex",
+      "name": "Afligir",
+      "url": "/api/2024/weapon-mastery-properties/vex"
+    }
+  },
+  {
+    "index": "book",
+    "name": "Livro",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Livro contém ficção ou não ficção. Se você consultar um Livro de não ficção preciso sobre o tema dele, ganha um bônus de +5 em testes de Inteligência (Arcanismo, História, Natureza ou Religião) que fizer sobre esse tema."
+  },
+  {
+    "index": "bolts",
+    "name": "Virotes",
+    "equipment_categories": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/equipment-categories/ammunition"
+      }
+    ],
+    "storage": {
+      "index": "case-crossbow-bolt",
+      "name": "Estojo, Virotes de Besta",
+      "url": "/api/2024/equipment/case-crossbow-bolt"
+    }
+  },
+  {
+    "index": "bottle-glass",
+    "name": "Garrafa, de vidro",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Garrafa de Vidro comporta até 0,75 litro."
+  },
+  {
+    "index": "breastplate",
+    "name": "Peitoral",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "medium-armor",
+        "name": "Armaduras Médias",
+        "url": "/api/2024/equipment-categories/medium-armor"
+      }
+    ],
+    "don_time": "5 minutos",
+    "doff_time": "1 minuto"
+  },
+  {
+    "index": "brewers-supplies",
+    "name": "Suprimentos de Cervejeiro",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "int",
+      "name": "INT",
+      "url": "/api/2024/ability-scores/int"
+    },
+    "craft": [
+      {
+        "index": "antitoxin",
+        "name": "Antitoxina",
+        "url": "/api/2024/equipment/antitoxin"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Detectar bebida envenenada",
+        "dc": {
+          "dc_type": {
+            "index": "int",
+            "name": "INT",
+            "url": "/api/2024/ability-scores/int"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Identificar álcool",
+        "dc": {
+          "dc_type": {
+            "index": "int",
+            "name": "INT",
+            "url": "/api/2024/ability-scores/int"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "bucket",
+    "name": "Balde",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Balde comporta até 15 litros de conteúdo."
+  },
+  {
+    "index": "bullets-firearm",
+    "name": "Balas, Arma de Fogo",
+    "equipment_categories": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/equipment-categories/ammunition"
+      }
+    ],
+    "storage": {
+      "index": "pouch",
+      "name": "Algibeira",
+      "url": "/api/2024/equipment/pouch"
+    }
+  },
+  {
+    "index": "bullets-sling",
+    "name": "Balas, Funda",
+    "equipment_categories": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/equipment-categories/ammunition"
+      }
+    ],
+    "storage": {
+      "index": "pouch",
+      "name": "Algibeira",
+      "url": "/api/2024/equipment/pouch"
+    }
+  },
+  {
+    "index": "burglars-pack",
+    "name": "Pacote de Assaltante",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      },
+      {
+        "index": "equipment-packs",
+        "name": "Pacotes de Equipamento",
+        "url": "/api/2024/equipment-categories/equipment-packs"
+      }
+    ],
+    "contents": [
+      {
+        "item": {
+          "index": "backpack",
+          "name": "Mochila",
+          "url": "/api/2024/equipment/backpack"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "ball-bearings",
+          "name": "Esferas",
+          "url": "/api/2024/equipment/ball-bearings"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "bell",
+          "name": "Sino",
+          "url": "/api/2024/equipment/bell"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "candle",
+          "name": "Vela",
+          "url": "/api/2024/equipment/candle"
+        },
+        "quantity": 10
+      },
+      {
+        "item": {
+          "index": "crowbar",
+          "name": "Pé de cabra",
+          "url": "/api/2024/equipment/crowbar"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "lantern-hooded",
+          "name": "Lanterna, Coberta",
+          "url": "/api/2024/equipment/lantern-hooded"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "oil",
+          "name": "Óleo",
+          "url": "/api/2024/equipment/oil"
+        },
+        "quantity": 7
+      },
+      {
+        "item": {
+          "index": "rations",
+          "name": "Rações",
+          "url": "/api/2024/equipment/rations"
+        },
+        "quantity": 5
+      },
+      {
+        "item": {
+          "index": "rope",
+          "name": "Corda",
+          "url": "/api/2024/equipment/rope"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "tinderbox",
+          "name": "Caixa de fogo",
+          "url": "/api/2024/equipment/tinderbox"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "waterskin",
+          "name": "Odre",
+          "url": "/api/2024/equipment/waterskin"
+        },
+        "quantity": 1
+      }
+    ],
+    "description": "Um Pacote de Assaltante contém os seguintes itens: Mochila, Esferas, Sino, 10 Velas, Pé de Cabra, Lanterna Coberta, 7 frascos de Óleo, 5 dias de Rações, Corda, Caixa de Fogo e Odre."
+  },
+  {
+    "index": "calligraphers-supplies",
+    "name": "Suprimentos de Calígrafo",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "dex",
+      "name": "DES",
+      "url": "/api/2024/ability-scores/dex"
+    },
+    "craft": [
+      {
+        "index": "ink",
+        "name": "Tinta",
+        "url": "/api/2024/equipment/ink"
+      },
+      {
+        "index": "spell-scroll-cantrip",
+        "name": "Pergaminho de Magia, Truque",
+        "url": "/api/2024/equipment/spell-scroll-cantrip"
+      },
+      {
+        "index": "spell-scroll-level-1",
+        "name": "Pergaminho de Magia, Nível 1",
+        "url": "/api/2024/equipment/spell-scroll-level-1"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Escrever um texto com floreios impressionantes que protegem contra falsificação",
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2024/ability-scores/dex"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "caltrops",
+    "name": "Estrepes",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Com uma ação Utilizar, você pode espalhar os Estrepes do saco para cobrir uma área quadrada de 1,5 metro a até 1,5 metro de você. Uma criatura que entre nesta área pela primeira vez em um turno deve ser bem-sucedida em um teste de resistência de Destreza CD 15 ou sofrerá 1 de dano perfurante e terá o Deslocamento reduzido a 0 até o início do próximo turno dela. Leva 10 minutos para recolher os Estrepes."
+  },
+  {
+    "index": "candle",
+    "name": "Vela",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Por 1 hora, uma Vela acesa emite Luz Plena em um raio de 1,5 metro e Penumbra por mais 1,5 metro."
+  },
+  {
+    "index": "carpenters-tools",
+    "name": "Ferramentas de Carpinteiro",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "str",
+      "name": "FOR",
+      "url": "/api/2024/ability-scores/str"
+    },
+    "craft": [
+      {
+        "index": "club",
+        "name": "Clava",
+        "url": "/api/2024/equipment/club"
+      },
+      {
+        "index": "greatclub",
+        "name": "Clava Grande",
+        "url": "/api/2024/equipment/greatclub"
+      },
+      {
+        "index": "quarterstaff",
+        "name": "Bordão",
+        "url": "/api/2024/equipment/quarterstaff"
+      },
+      {
+        "index": "barrel",
+        "name": "Barril",
+        "url": "/api/2024/equipment/barrel"
+      },
+      {
+        "index": "chest",
+        "name": "Baú",
+        "url": "/api/2024/equipment/chest"
+      },
+      {
+        "index": "ladder",
+        "name": "Escada",
+        "url": "/api/2024/equipment/ladder"
+      },
+      {
+        "index": "pole",
+        "name": "Vara",
+        "url": "/api/2024/equipment/pole"
+      },
+      {
+        "index": "ram-portable",
+        "name": "Aríete, Portátil",
+        "url": "/api/2024/equipment/ram-portable"
+      },
+      {
+        "index": "torch",
+        "name": "Tocha",
+        "url": "/api/2024/equipment/torch"
+      }
+    ],
+    "utilize": [
+      {
+        "name": ": Selar ou arrombar uma porta ou recipiente",
+        "dc": {
+          "dc_type": {
+            "index": "str",
+            "name": "FOR",
+            "url": "/api/2024/ability-scores/str"
+          },
+          "dc_value": 20,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "cartographer-tools",
+    "name": "Ferramentas de Cartógrafo",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    },
+    "craft": [
+      {
+        "index": "map",
+        "name": "Mapa",
+        "url": "/api/2024/equipment/map"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Desenhar um mapa de uma área pequena",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "case-crossbow-bolt",
+    "name": "Estojo, Virotes de Besta",
+    "description": "Um Estojo de Virotes de Besta comporta até 20 Virotes.",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ]
+  },
+  {
+    "index": "case-map-or-scroll",
+    "name": "Estojo, Mapa ou Pergaminho",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Estojo de Mapas ou Pergaminhos comporta até 10 folhas de papel ou 5 folhas de pergaminho."
+  },
+  {
+    "index": "chain",
+    "name": "Corrente",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Com uma ação Utilizar, você pode enrolar uma Corrente em uma criatura não voluntária a até 1,5 metro de você que esteja com a condição Agarrado, Incapacitado ou Impedido, se for bem-sucedido em um teste de Força (Atletismo) CD 13. Se as pernas da criatura estiverem presas, ela fica com a condição Impedido até escapar. Escapar da Corrente exige que a criatura seja bem-sucedida em um teste de Destreza (Acrobacia) CD 18 com uma ação. Romper a Corrente exige um teste de Força (Atletismo) CD 20 bem-sucedido com uma ação."
+  },
+  {
+    "index": "chain-mail",
+    "name": "Cota de Malha",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "heavy-armor",
+        "name": "Armaduras Pesadas",
+        "url": "/api/2024/equipment-categories/heavy-armor"
+      }
+    ],
+    "don_time": "10 minutos",
+    "doff_time": "5 minutos"
+  },
+  {
+    "index": "chain-shirt",
+    "name": "Camisão de Malha",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "medium-armor",
+        "name": "Armaduras Médias",
+        "url": "/api/2024/equipment-categories/medium-armor"
+      }
+    ],
+    "don_time": "5 minutos",
+    "doff_time": "1 minuto"
+  },
+  {
+    "index": "chest",
+    "name": "Baú",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Baú comporta até 360 litros de conteúdo."
+  },
+  {
+    "index": "climbers-kit",
+    "name": "Kit de Escalada",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Kit de Escalada inclui ponteiras para botas, luvas, pítons e um arnês. Com uma ação Utilizar, você pode usar o Kit de Escalada para se ancorar; quando o fizer, não poderá cair mais de 7,5 metros do ponto de ancoragem e não poderá se mover mais de 7,5 metros dali sem desfazer a ancoragem com uma Ação Bônus."
+  },
+  {
+    "index": "clothes-fine",
+    "name": "Roupas, finas",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Roupas Finas são feitas de tecidos caros e adornadas com detalhes habilmente elaborados. Alguns eventos e locais só admitem pessoas vestindo essas roupas."
+  },
+  {
+    "index": "clothes-travelers",
+    "name": "Roupas, de viajante",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Roupas de Viajante são vestimentas resistentes projetadas para viagens em diversos ambientes."
+  },
+  {
+    "index": "club",
+    "name": "Clava",
+    "equipment_categories": [
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "simple-melee-weapons",
+        "name": "Armas Simples Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/simple-melee-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d4",
+      "damage_type": {
+        "index": "bludgeoning",
+        "name": "Concussão",
+        "url": "/api/2024/damage-types/bludgeoning"
+      }
+    },
+    "properties": [
+      {
+        "index": "light",
+        "name": "Leve",
+        "url": "/api/2024/weapon-properties/light"
+      }
+    ],
+    "mastery": {
+      "index": "slow",
+      "name": "Lentidão",
+      "url": "/api/2024/weapon-mastery-properties/slow"
+    }
+  },
+  {
+    "index": "cobblers-tools",
+    "name": "Ferramentas de Sapateiro",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "dex",
+      "name": "DES",
+      "url": "/api/2024/ability-scores/dex"
+    },
+    "craft": [
+      {
+        "index": "climbers-kit",
+        "name": "Kit de Escalada",
+        "url": "/api/2024/equipment/climbers-kit"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Modificar um calçado para conceder Vantagem no próximo teste de Destreza (Acrobacia) de quem o usar",
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2024/ability-scores/dex"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "component-pouch",
+    "name": "Bolsa de Componentes",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Bolsa de Componentes é impermeável e cheia de compartimentos que guardam todos os componentes Materiais sem custo das suas magias."
+  },
+  {
+    "index": "cooks-utensils",
+    "name": "Utensílios de Cozinheiro",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    },
+    "craft": [
+      {
+        "index": "rations",
+        "name": "Rações",
+        "url": "/api/2024/equipment/rations"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Melhorar o sabor da comida",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Detectar comida estragada ou envenenada",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "costume",
+    "name": "Fantasia",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Enquanto estiver usando uma Fantasia, você tem Vantagem em qualquer teste de habilidade que fizer para se passar pela pessoa ou pelo tipo de pessoa que ela representa."
+  },
+  {
+    "index": "crowbar",
+    "name": "Pé de cabra",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Usar um Pé de Cabra concede Vantagem em testes de Força nos quais a alavanca do Pé de Cabra possa ser aplicada."
+  },
+  {
+    "index": "crystal",
+    "name": "Cristal",
+    "equipment_categories": [
+      {
+        "index": "arcane-foci",
+        "name": "Focos Arcanos",
+        "url": "/api/2024/equipment-categories/arcane-foci"
+      },
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ]
+  },
+  {
+    "index": "dagger",
+    "name": "Adaga",
+    "equipment_categories": [
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "simple-melee-weapons",
+        "name": "Armas Simples Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/simple-melee-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d4",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "mastery": {
+      "index": "nick",
+      "name": "Talho",
+      "url": "/api/2024/weapon-mastery-properties/nick"
+    },
+    "properties": [
+      {
+        "index": "finesse",
+        "name": "Acuidade",
+        "url": "/api/2024/weapon-properties/finesse"
+      },
+      {
+        "index": "light",
+        "name": "Leve",
+        "url": "/api/2024/weapon-properties/light"
+      },
+      {
+        "index": "thrown",
+        "name": "Arremesso",
+        "url": "/api/2024/weapon-properties/thrown"
+      }
+    ]
+  },
+  {
+    "index": "dart",
+    "name": "Dardo",
+    "equipment_categories": [
+      {
+        "index": "ranged-weapons",
+        "name": "Armas à Distância",
+        "url": "/api/2024/equipment-categories/ranged-weapons"
+      },
+      {
+        "index": "simple-ranged-weapons",
+        "name": "Armas Simples à Distância",
+        "url": "/api/2024/equipment-categories/simple-ranged-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d4",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "finesse",
+        "name": "Acuidade",
+        "url": "/api/2024/weapon-properties/finesse"
+      },
+      {
+        "index": "thrown",
+        "name": "Arremesso",
+        "url": "/api/2024/weapon-properties/thrown"
+      }
+    ],
+    "mastery": {
+      "index": "vex",
+      "name": "Afligir",
+      "url": "/api/2024/weapon-mastery-properties/vex"
+    }
+  },
+  {
+    "index": "dice",
+    "name": "Dados",
+    "equipment_categories": [
+      {
+        "index": "gaming-sets",
+        "name": "Conjuntos de Jogo",
+        "url": "/api/2024/equipment-categories/gaming-sets"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    },
+    "utilize": [
+      {
+        "name": "Discernir se alguém está trapaceando",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Vencer o jogo",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 20,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "diplomat-pack",
+    "name": "Pacote de Diplomata",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      },
+      {
+        "index": "equipment-packs",
+        "name": "Pacotes de Equipamento",
+        "url": "/api/2024/equipment-categories/equipment-packs"
+      }
+    ],
+    "contents": [
+      {
+        "item": {
+          "index": "chest",
+          "name": "Baú",
+          "url": "/api/2024/equipment/chest"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "clothes-fine",
+          "name": "Roupas, finas",
+          "url": "/api/2024/equipment/clothes-fine"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "ink",
+          "name": "Tinta",
+          "url": "/api/2024/equipment/ink"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "ink-pen",
+          "name": "Caneta Tinteiro",
+          "url": "/api/2024/equipment/ink-pen"
+        },
+        "quantity": 5
+      },
+      {
+        "item": {
+          "index": "lamp",
+          "name": "Lâmpada",
+          "url": "/api/2024/equipment/lamp"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "case-map-or-scroll",
+          "name": "Estojo, Mapa ou Pergaminho",
+          "url": "/api/2024/equipment/case-map-or-scroll"
+        },
+        "quantity": 2
+      },
+      {
+        "item": {
+          "index": "oil",
+          "name": "Óleo",
+          "url": "/api/2024/equipment/oil"
+        },
+        "quantity": 4
+      },
+      {
+        "item": {
+          "index": "paper",
+          "name": "Papel",
+          "url": "/api/2024/equipment/paper"
+        },
+        "quantity": 5
+      },
+      {
+        "item": {
+          "index": "parchment",
+          "name": "Pergaminho",
+          "url": "/api/2024/equipment/parchment"
+        },
+        "quantity": 5
+      },
+      {
+        "item": {
+          "index": "perfume",
+          "name": "Perfume",
+          "url": "/api/2024/equipment/perfume"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "tinderbox",
+          "name": "Caixa de fogo",
+          "url": "/api/2024/equipment/tinderbox"
+        },
+        "quantity": 1
+      }
+    ],
+    "description": "Um Pacote de Diplomata contém os seguintes itens: Baú, Roupas Finas, Tinta, 5 Canetas Tinteiro, Lâmpada, 2 Estojos de Mapas ou Pergaminhos, 4 frascos de Óleo, 5 folhas de Papel, 5 folhas de Pergaminho, Perfume e Caixa de Fogo."
+  },
+  {
+    "index": "disguise-kit",
+    "name": "Kit de Disfarce",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      },
+      {
+        "index": "other-tools",
+        "name": "Outras Ferramentas",
+        "url": "/api/2024/equipment-categories/other-tools"
+      }
+    ],
+    "ability": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    },
+    "craft": [
+      {
+        "index": "costume",
+        "name": "Fantasia",
+        "url": "/api/2024/equipment/costume"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Aplicar maquiagem",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "dragonchess",
+    "name": "Xadrez Dracônico",
+    "equipment_categories": [
+      {
+        "index": "gaming-sets",
+        "name": "Conjuntos de Jogo",
+        "url": "/api/2024/equipment-categories/gaming-sets"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    },
+    "utilize": [
+      {
+        "name": "Discernir se alguém está trapaceando",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Vencer o jogo",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 20,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "drum",
+    "name": "Tambor",
+    "equipment_categories": [
+      {
+        "index": "musical-instruments",
+        "name": "Instrumentos Musicais",
+        "url": "/api/2024/equipment-categories/musical-instruments"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    },
+    "utilize": [
+      {
+        "name": "Tocar uma melodia conhecida",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Improvisar uma canção",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "dulcimer",
+    "name": "Dulcimer",
+    "equipment_categories": [
+      {
+        "index": "musical-instruments",
+        "name": "Instrumentos Musicais",
+        "url": "/api/2024/equipment-categories/musical-instruments"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    },
+    "utilize": [
+      {
+        "name": "Tocar uma melodia conhecida",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Improvisar uma canção",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "dungeoneer-pack",
+    "name": "Pacote de Explorador",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      },
+      {
+        "index": "equipment-packs",
+        "name": "Pacotes de Equipamento",
+        "url": "/api/2024/equipment-categories/equipment-packs"
+      }
+    ],
+    "contents": [
+      {
+        "item": {
+          "index": "backpack",
+          "name": "Mochila",
+          "url": "/api/2024/equipment/backpack"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "caltrops",
+          "name": "Estrepes",
+          "url": "/api/2024/equipment/caltrops"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "crowbar",
+          "name": "Pé de cabra",
+          "url": "/api/2024/equipment/crowbar"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "oil",
+          "name": "Óleo",
+          "url": "/api/2024/equipment/oil"
+        },
+        "quantity": 2
+      },
+      {
+        "item": {
+          "index": "rations",
+          "name": "Rações",
+          "url": "/api/2024/equipment/rations"
+        },
+        "quantity": 10
+      },
+      {
+        "item": {
+          "index": "rope",
+          "name": "Corda",
+          "url": "/api/2024/equipment/rope"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "tinderbox",
+          "name": "Caixa de fogo",
+          "url": "/api/2024/equipment/tinderbox"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "torch",
+          "name": "Tocha",
+          "url": "/api/2024/equipment/torch"
+        },
+        "quantity": 10
+      },
+      {
+        "item": {
+          "index": "waterskin",
+          "name": "Odre",
+          "url": "/api/2024/equipment/waterskin"
+        },
+        "quantity": 1
+      }
+    ],
+    "description": "Um Pacote de Explorador contém os seguintes itens: Mochila, Estrepes, Pé de Cabra, 2 frascos de Óleo, 10 dias de Rações, Corda, Caixa de Fogo, 10 Tochas e Odre."
+  },
+  {
+    "index": "emblem",
+    "name": "Emblema",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      },
+      {
+        "index": "holy-symbols",
+        "name": "Símbolo Sagrado",
+        "url": "/api/2024/equipment-categories/holy-symbols"
+      }
+    ],
+    "description": "Um Símbolo Sagrado assume uma das formas da tabela de Símbolo Sagrado e é adornado com joias ou pintado para canalizar magia divina. Um Clérigo ou Paladino pode usar um Símbolo Sagrado como Foco de Conjuração.\nA tabela indica se um Símbolo Sagrado precisa ser segurado, usado junto ao corpo ou ostentado em um tecido (como um tabardo ou estandarte) ou em um Escudo."
+  },
+  {
+    "index": "entertainers-pack",
+    "name": "Pacote de Artista",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      },
+      {
+        "index": "equipment-packs",
+        "name": "Pacotes de Equipamento",
+        "url": "/api/2024/equipment-categories/equipment-packs"
+      }
+    ],
+    "contents": [
+      {
+        "item": {
+          "index": "backpack",
+          "name": "Mochila",
+          "url": "/api/2024/equipment/backpack"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "bedroll",
+          "name": "Saco de dormir",
+          "url": "/api/2024/equipment/bedroll"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "bell",
+          "name": "Sino",
+          "url": "/api/2024/equipment/bell"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "lantern-bullseye",
+          "name": "Lanterna, Furta-fogo",
+          "url": "/api/2024/equipment/lantern-bullseye"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "costume",
+          "name": "Fantasia",
+          "url": "/api/2024/equipment/costume"
+        },
+        "quantity": 3
+      },
+      {
+        "item": {
+          "index": "mirror",
+          "name": "Espelho",
+          "url": "/api/2024/equipment/mirror"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "oil",
+          "name": "Óleo",
+          "url": "/api/2024/equipment/oil"
+        },
+        "quantity": 8
+      },
+      {
+        "item": {
+          "index": "rations",
+          "name": "Rações",
+          "url": "/api/2024/equipment/rations"
+        },
+        "quantity": 9
+      },
+      {
+        "item": {
+          "index": "tinderbox",
+          "name": "Caixa de fogo",
+          "url": "/api/2024/equipment/tinderbox"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "waterskin",
+          "name": "Odre",
+          "url": "/api/2024/equipment/waterskin"
+        },
+        "quantity": 1
+      }
+    ],
+    "description": "Um Pacote de Artista contém os seguintes itens: Mochila, Saco de Dormir, Sino, Lanterna Furta-fogo, 3 Fantasias, Espelho, 8 frascos de Óleo, 9 dias de Rações, Caixa de Fogo e Odre."
+  },
+  {
+    "index": "explorers-pack",
+    "name": "Pacote de Aventureiro",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      },
+      {
+        "index": "equipment-packs",
+        "name": "Pacotes de Equipamento",
+        "url": "/api/2024/equipment-categories/equipment-packs"
+      }
+    ],
+    "contents": [
+      {
+        "item": {
+          "index": "backpack",
+          "name": "Mochila",
+          "url": "/api/2024/equipment/backpack"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "bedroll",
+          "name": "Saco de dormir",
+          "url": "/api/2024/equipment/bedroll"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "oil",
+          "name": "Óleo",
+          "url": "/api/2024/equipment/oil"
+        },
+        "quantity": 2
+      },
+      {
+        "item": {
+          "index": "rations",
+          "name": "Rações",
+          "url": "/api/2024/equipment/rations"
+        },
+        "quantity": 10
+      },
+      {
+        "item": {
+          "index": "rope",
+          "name": "Corda",
+          "url": "/api/2024/equipment/rope"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "tinderbox",
+          "name": "Caixa de fogo",
+          "url": "/api/2024/equipment/tinderbox"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "torch",
+          "name": "Tocha",
+          "url": "/api/2024/equipment/torch"
+        },
+        "quantity": 10
+      },
+      {
+        "item": {
+          "index": "waterskin",
+          "name": "Odre",
+          "url": "/api/2024/equipment/waterskin"
+        },
+        "quantity": 1
+      }
+    ],
+    "description": "Um Pacote de Aventureiro contém os seguintes itens: Mochila, Saco de Dormir, 2 frascos de Óleo, 10 dias de Rações, Corda, Caixa de Fogo, 10 Tochas e Odre."
+  },
+  {
+    "index": "flail",
+    "name": "Mangual",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "bludgeoning",
+        "name": "Concussão",
+        "url": "/api/2024/damage-types/bludgeoning"
+      }
+    },
+    "mastery": {
+      "index": "sap",
+      "name": "Drenar",
+      "url": "/api/2024/weapon-mastery-properties/sap"
+    }
+  },
+  {
+    "index": "flask",
+    "name": "Frasco",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Frasco comporta até 0,5 litro."
+  },
+  {
+    "index": "flute",
+    "name": "Flauta",
+    "equipment_categories": [
+      {
+        "index": "musical-instruments",
+        "name": "Instrumentos Musicais",
+        "url": "/api/2024/equipment-categories/musical-instruments"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    },
+    "utilize": [
+      {
+        "name": "Tocar uma melodia conhecida",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Improvisar uma canção",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "forgery-kit",
+    "name": "Kit de Falsificação",
+    "equipment_categories": [
+      {
+        "index": "other-tools",
+        "name": "Outras Ferramentas",
+        "url": "/api/2024/equipment-categories/other-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "dex",
+      "name": "DES",
+      "url": "/api/2024/ability-scores/dex"
+    },
+    "utilize": [
+      {
+        "name": "Imitar 10 palavras ou menos da caligrafia de outra pessoa",
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2024/ability-scores/dex"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Duplicar um selo de cera",
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2024/ability-scores/dex"
+          },
+          "dc_value": 20,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "glaive",
+    "name": "Glaive",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d10",
+      "damage_type": {
+        "index": "slashing",
+        "name": "Cortante",
+        "url": "/api/2024/damage-types/slashing"
+      }
+    },
+    "properties": [
+      {
+        "index": "heavy",
+        "name": "Pesada",
+        "url": "/api/2024/weapon-properties/heavy"
+      },
+      {
+        "index": "reach",
+        "name": "Alcance",
+        "url": "/api/2024/weapon-properties/reach"
+      },
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "mastery": {
+      "index": "graze",
+      "name": "Raspão",
+      "url": "/api/2024/weapon-mastery-properties/graze"
+    }
+  },
+  {
+    "index": "glassblowers-tools",
+    "name": "Ferramentas de Vidreiro",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "int",
+      "name": "INT",
+      "url": "/api/2024/ability-scores/int"
+    },
+    "craft": [
+      {
+        "index": "bottle-glass",
+        "name": "Garrafa, de vidro",
+        "url": "/api/2024/equipment/bottle-glass"
+      },
+      {
+        "index": "magnifying-glass",
+        "name": "Lente de Aumento",
+        "url": "/api/2024/equipment/magnifying-glass"
+      },
+      {
+        "index": "spyglass",
+        "name": "Luneta",
+        "url": "/api/2024/equipment/spyglass"
+      },
+      {
+        "index": "vial",
+        "name": "Ampola",
+        "url": "/api/2024/equipment/vial"
+      }
+    ]
+  },
+  {
+    "index": "grappling-hook",
+    "name": "Arpéu",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Com uma ação Utilizar, você pode arremessar o Arpéu em um parapeito, uma saliência ou outro apoio a até 15 metros de você, e o gancho se prende se você for bem-sucedido em um teste de Destreza (Acrobacia) CD 13. Se você tiver amarrado uma Corda ao gancho, poderá então escalá-la."
+  },
+  {
+    "index": "greataxe",
+    "name": "Machado Grande",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d12",
+      "damage_type": {
+        "index": "slashing",
+        "name": "Cortante",
+        "url": "/api/2024/damage-types/slashing"
+      }
+    },
+    "properties": [
+      {
+        "index": "heavy",
+        "name": "Pesada",
+        "url": "/api/2024/weapon-properties/heavy"
+      },
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "mastery": {
+      "index": "cleave",
+      "name": "Trespassar",
+      "url": "/api/2024/weapon-mastery-properties/cleave"
+    }
+  },
+  {
+    "index": "greatclub",
+    "name": "Clava Grande",
+    "equipment_categories": [
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "simple-melee-weapons",
+        "name": "Armas Simples Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/simple-melee-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "bludgeoning",
+        "name": "Concussão",
+        "url": "/api/2024/damage-types/bludgeoning"
+      }
+    },
+    "properties": [
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "mastery": {
+      "index": "push",
+      "name": "Empurrar",
+      "url": "/api/2024/weapon-mastery-properties/push"
+    }
+  },
+  {
+    "index": "greatsword",
+    "name": "Montante",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "2d6",
+      "damage_type": {
+        "index": "slashing",
+        "name": "Cortante",
+        "url": "/api/2024/damage-types/slashing"
+      }
+    },
+    "properties": [
+      {
+        "index": "heavy",
+        "name": "Pesada",
+        "url": "/api/2024/weapon-properties/heavy"
+      },
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "mastery": {
+      "index": "graze",
+      "name": "Raspão",
+      "url": "/api/2024/weapon-mastery-properties/graze"
+    }
+  },
+  {
+    "index": "halberd",
+    "name": "Alabarda",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d10",
+      "damage_type": {
+        "index": "slashing",
+        "name": "Cortante",
+        "url": "/api/2024/damage-types/slashing"
+      }
+    },
+    "properties": [
+      {
+        "index": "heavy",
+        "name": "Pesada",
+        "url": "/api/2024/weapon-properties/heavy"
+      },
+      {
+        "index": "reach",
+        "name": "Alcance",
+        "url": "/api/2024/weapon-properties/reach"
+      },
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "mastery": {
+      "index": "cleave",
+      "name": "Trespassar",
+      "url": "/api/2024/weapon-mastery-properties/cleave"
+    }
+  },
+  {
+    "index": "half-plate-armor",
+    "name": "Meia-Armadura",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "medium-armor",
+        "name": "Armaduras Médias",
+        "url": "/api/2024/equipment-categories/medium-armor"
+      }
+    ],
+    "don_time": "5 minutos",
+    "doff_time": "1 minuto"
+  },
+  {
+    "index": "hand-crossbow",
+    "name": "Besta de Mão",
+    "equipment_categories": [
+      {
+        "index": "martial-ranged-weapons",
+        "name": "Armas Marciais à Distância",
+        "url": "/api/2024/equipment-categories/martial-ranged-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "ranged-weapons",
+        "name": "Armas à Distância",
+        "url": "/api/2024/equipment-categories/ranged-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d6",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/weapon-properties/ammunition"
+      },
+      {
+        "index": "light",
+        "name": "Leve",
+        "url": "/api/2024/weapon-properties/light"
+      },
+      {
+        "index": "loading",
+        "name": "Recarga",
+        "url": "/api/2024/weapon-properties/loading"
+      }
+    ],
+    "ammunition": {
+      "index": "bolts",
+      "name": "Virotes",
+      "url": "/api/2024/equipment/bolts"
+    },
+    "mastery": {
+      "index": "vex",
+      "name": "Afligir",
+      "url": "/api/2024/weapon-mastery-properties/vex"
+    }
+  },
+  {
+    "index": "handaxe",
+    "name": "Machadinha",
+    "equipment_categories": [
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "simple-melee-weapons",
+        "name": "Armas Simples Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/simple-melee-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d6",
+      "damage_type": {
+        "index": "slashing",
+        "name": "Cortante",
+        "url": "/api/2024/damage-types/slashing"
+      }
+    },
+    "properties": [
+      {
+        "index": "light",
+        "name": "Leve",
+        "url": "/api/2024/weapon-properties/light"
+      },
+      {
+        "index": "thrown",
+        "name": "Arremesso",
+        "url": "/api/2024/weapon-properties/thrown"
+      }
+    ],
+    "mastery": {
+      "index": "vex",
+      "name": "Afligir",
+      "url": "/api/2024/weapon-mastery-properties/vex"
+    }
+  },
+  {
+    "index": "healers-kit",
+    "name": "Kit de Curandeiro",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Kit de Curandeiro tem dez usos. Com uma ação Utilizar, você pode gastar um dos usos para estabilizar uma criatura Inconsciente com 0 Pontos de Vida sem precisar fazer um teste de Sabedoria (Medicina)."
+  },
+  {
+    "index": "heavy-crossbow",
+    "name": "Besta Pesada",
+    "equipment_categories": [
+      {
+        "index": "martial-ranged-weapons",
+        "name": "Armas Marciais à Distância",
+        "url": "/api/2024/equipment-categories/martial-ranged-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "ranged-weapons",
+        "name": "Armas à Distância",
+        "url": "/api/2024/equipment-categories/ranged-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d10",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/weapon-properties/ammunition"
+      },
+      {
+        "index": "heavy",
+        "name": "Pesada",
+        "url": "/api/2024/weapon-properties/heavy"
+      },
+      {
+        "index": "loading",
+        "name": "Recarga",
+        "url": "/api/2024/weapon-properties/loading"
+      },
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "ammunition": {
+      "index": "bolts",
+      "name": "Virotes",
+      "url": "/api/2024/equipment/bolts"
+    },
+    "mastery": {
+      "index": "push",
+      "name": "Empurrar",
+      "url": "/api/2024/weapon-mastery-properties/push"
+    }
+  },
+  {
+    "index": "herbalism-kit",
+    "name": "Kit de Herbalismo",
+    "equipment_categories": [
+      {
+        "index": "other-tools",
+        "name": "Outras Ferramentas",
+        "url": "/api/2024/equipment-categories/other-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "int",
+      "name": "INT",
+      "url": "/api/2024/ability-scores/int"
+    },
+    "craft": [
+      {
+        "index": "antitoxin",
+        "name": "Antitoxina",
+        "url": "/api/2024/equipment/antitoxin"
+      },
+      {
+        "index": "candle",
+        "name": "Vela",
+        "url": "/api/2024/equipment/candle"
+      },
+      {
+        "index": "healers-kit",
+        "name": "Kit de Curandeiro",
+        "url": "/api/2024/equipment/healers-kit"
+      },
+      {
+        "index": "potion-of-healing",
+        "name": "Poção de Cura",
+        "url": "/api/2024/equipment/potion-of-healing"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Identificar uma planta",
+        "dc": {
+          "dc_type": {
+            "index": "int",
+            "name": "INT",
+            "url": "/api/2024/ability-scores/int"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "hide-armor",
+    "name": "Gibão de Peles",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "light-armor",
+        "name": "Armaduras Leves",
+        "url": "/api/2024/equipment-categories/light-armor"
+      }
+    ],
+    "don_time": "5 minutos",
+    "doff_time": "1 minuto"
+  },
+  {
+    "index": "holy-water",
+    "name": "Água Benta",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Quando você realiza a ação Ataque, pode substituir um dos seus ataques por arremessar um frasco de Água Benta. Escolha como alvo uma criatura que você possa ver a até 6 metros de você. O alvo deve ser bem-sucedido em um teste de resistência de Destreza (CD 8 mais seu modificador de Destreza e Bônus de Proficiência) ou sofrerá 2d8 de dano radiante se for um Corruptor ou um Morto-vivo."
+  },
+  {
+    "index": "horn",
+    "name": "Trompa",
+    "equipment_categories": [
+      {
+        "index": "musical-instruments",
+        "name": "Instrumentos Musicais",
+        "url": "/api/2024/equipment-categories/musical-instruments"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    },
+    "utilize": [
+      {
+        "name": "Tocar uma melodia conhecida",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Improvisar uma canção",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "hunting-trap",
+    "name": "Armadilha de Caça",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Com uma ação Utilizar, você pode armar uma Armadilha de Caça, que é um anel de aço serrilhado que se fecha quando uma criatura pisa em uma placa de pressão no centro. A armadilha é presa por uma corrente pesada a um objeto imóvel, como uma árvore ou uma estaca cravada no chão. Uma criatura que pise na placa deve ser bem-sucedida em um teste de resistência de Destreza CD 13 ou sofrerá 1d4 de dano perfurante e terá o Deslocamento reduzido a 0 até o início do próximo turno dela. Depois disso, até que a criatura se liberte da armadilha, seu movimento é limitado pelo comprimento da corrente (normalmente 90 centímetros). Uma criatura pode usar a ação dela para realizar um teste de Força (Atletismo) CD 13, libertando a si mesma ou outra criatura ao seu alcance com um sucesso. Cada teste que falhar causa 1 de dano perfurante à criatura presa."
+  },
+  {
+    "index": "ink",
+    "name": "Tinta",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "A Tinta vem em um frasco de 30 mililitros, que fornece tinta suficiente para escrever cerca de 500 páginas."
+  },
+  {
+    "index": "ink-pen",
+    "name": "Caneta Tinteiro",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Usando Tinta, uma Caneta Tinteiro serve para escrever ou desenhar."
+  },
+  {
+    "index": "javelin",
+    "name": "Azagaia",
+    "equipment_categories": [
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "simple-melee-weapons",
+        "name": "Armas Simples Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/simple-melee-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d6",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "thrown",
+        "name": "Arremesso",
+        "url": "/api/2024/weapon-properties/thrown"
+      }
+    ],
+    "mastery": {
+      "index": "slow",
+      "name": "Lentidão",
+      "url": "/api/2024/weapon-mastery-properties/slow"
+    }
+  },
+  {
+    "index": "jewelers-tools",
+    "name": "Ferramentas de Joalheiro",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "int",
+      "name": "INT",
+      "url": "/api/2024/ability-scores/int"
+    },
+    "craft": [
+      {
+        "index": "crystal",
+        "name": "Cristal",
+        "url": "/api/2024/equipment/crystal"
+      },
+      {
+        "index": "orb",
+        "name": "Orbe",
+        "url": "/api/2024/equipment/orb"
+      },
+      {
+        "index": "quarterstaff",
+        "name": "Bordão",
+        "url": "/api/2024/equipment/quarterstaff"
+      },
+      {
+        "index": "rod",
+        "name": "Bastão",
+        "url": "/api/2024/equipment/rod"
+      },
+      {
+        "index": "staff",
+        "name": "Cajado",
+        "url": "/api/2024/equipment/staff"
+      },
+      {
+        "index": "wand",
+        "name": "Varinha",
+        "url": "/api/2024/equipment/wand"
+      },
+      {
+        "index": "amulet",
+        "name": "Amuleto",
+        "url": "/api/2024/equipment/amulet"
+      },
+      {
+        "index": "emblem",
+        "name": "Emblema",
+        "url": "/api/2024/equipment/emblem"
+      },
+      {
+        "index": "reliquary",
+        "name": "Relicário",
+        "url": "/api/2024/equipment/reliquary"
+      }
+    ],
+    "utilize": [
+      {
+        "name": " Discernir o valor de uma gema",
+        "dc": {
+          "dc_type": {
+            "index": "int",
+            "name": "INT",
+            "url": "/api/2024/ability-scores/int"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "jug",
+    "name": "Jarra",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Jarra comporta até 4 litros."
+  },
+  {
+    "index": "ladder",
+    "name": "Escada",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Escada tem 3 metros de altura. Você precisa escalar para subir ou descer por ela. Lâmpada (5 pp)"
+  },
+  {
+    "index": "lamp",
+    "name": "Lâmpada",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Lâmpada queima Óleo como combustível para emitir Luz Plena em um raio de 4,5 metros e Penumbra por mais 9 metros"
+  },
+  {
+    "index": "lance",
+    "name": "Lança de Montaria",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d10",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "notes": ["Duas mãos, a menos que esteja montado"],
+    "properties": [
+      {
+        "index": "heavy",
+        "name": "Pesada",
+        "url": "/api/2024/weapon-properties/heavy"
+      },
+      {
+        "index": "reach",
+        "name": "Alcance",
+        "url": "/api/2024/weapon-properties/reach"
+      },
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "mastery": {
+      "index": "topple",
+      "name": "Derrubar",
+      "url": "/api/2024/weapon-mastery-properties/topple"
+    }
+  },
+  {
+    "index": "lantern-bullseye",
+    "name": "Lanterna, Furta-fogo",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Lanterna Furta-fogo queima Óleo como combustível para emitir Luz Plena em um Cone de 18 metros e Penumbra por mais 18 metros."
+  },
+  {
+    "index": "lantern-hooded",
+    "name": "Lanterna, Coberta",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Lanterna Coberta queima Óleo como combustível para emitir Luz Plena em um raio de 9 metros e Penumbra por mais 9 metros. Com uma Ação Bônus, você pode baixar a cobertura, reduzindo a luz a Penumbra em um raio de 1,5 metro, ou levantá-la novamente."
+  },
+  {
+    "index": "leather-armor",
+    "name": "Armadura de Couro",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "light-armor",
+        "name": "Armaduras Leves",
+        "url": "/api/2024/equipment-categories/light-armor"
+      }
+    ],
+    "don_time": "1 minuto",
+    "doff_time": "1 minuto"
+  },
+  {
+    "index": "leatherworkers-tools",
+    "name": "Ferramentas de Coureiro",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "dex",
+      "name": "DES",
+      "url": "/api/2024/ability-scores/dex"
+    },
+    "craft": [
+      {
+        "index": "sling",
+        "name": "Funda",
+        "url": "/api/2024/equipment/sling"
+      },
+      {
+        "index": "whip",
+        "name": "Chicote",
+        "url": "/api/2024/equipment/whip"
+      },
+      {
+        "index": "hide-armor",
+        "name": "Gibão de Peles",
+        "url": "/api/2024/equipment/hide-armor"
+      },
+      {
+        "index": "leather-armor",
+        "name": "Armadura de Couro",
+        "url": "/api/2024/equipment/leather-armor"
+      },
+      {
+        "index": "studded-leather-armor",
+        "name": "Armadura de Couro Batido",
+        "url": "/api/2024/equipment/studded-leather-armor"
+      },
+      {
+        "index": "backpack",
+        "name": "Mochila",
+        "url": "/api/2024/equipment/backpack"
+      },
+      {
+        "index": "case-crossbow-bolt",
+        "name": "Estojo, Virotes de Besta",
+        "url": "/api/2024/equipment/case-crossbow-bolt"
+      },
+      {
+        "index": "case-map-or-scroll",
+        "name": "Estojo, Mapa ou Pergaminho",
+        "url": "/api/2024/equipment/case-map-or-scroll"
+      },
+      {
+        "index": "parchment",
+        "name": "Pergaminho",
+        "url": "/api/2024/equipment/parchment"
+      },
+      {
+        "index": "pouch",
+        "name": "Algibeira",
+        "url": "/api/2024/equipment/pouch"
+      },
+      {
+        "index": "quiver",
+        "name": "Aljava",
+        "url": "/api/2024/equipment/quiver"
+      },
+      {
+        "index": "waterskin",
+        "name": "Odre",
+        "url": "/api/2024/equipment/waterskin"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Adicionar um desenho a um item de couro",
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2024/ability-scores/dex"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "light-crossbow",
+    "name": "Besta Leve",
+    "equipment_categories": [
+      {
+        "index": "ranged-weapons",
+        "name": "Armas à Distância",
+        "url": "/api/2024/equipment-categories/ranged-weapons"
+      },
+      {
+        "index": "simple-ranged-weapons",
+        "name": "Armas Simples à Distância",
+        "url": "/api/2024/equipment-categories/simple-ranged-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/weapon-properties/ammunition"
+      },
+      {
+        "index": "loading",
+        "name": "Recarga",
+        "url": "/api/2024/weapon-properties/loading"
+      },
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "ammunition": {
+      "index": "bolts",
+      "name": "Virotes",
+      "url": "/api/2024/equipment/bolts"
+    },
+    "mastery": {
+      "index": "slow",
+      "name": "Lentidão",
+      "url": "/api/2024/weapon-mastery-properties/slow"
+    }
+  },
+  {
+    "index": "light-hammer",
+    "name": "Martelo Leve",
+    "equipment_categories": [
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "simple-melee-weapons",
+        "name": "Armas Simples Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/simple-melee-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d4",
+      "damage_type": {
+        "index": "bludgeoning",
+        "name": "Concussão",
+        "url": "/api/2024/damage-types/bludgeoning"
+      }
+    },
+    "properties": [
+      {
+        "index": "light",
+        "name": "Leve",
+        "url": "/api/2024/weapon-properties/light"
+      },
+      {
+        "index": "thrown",
+        "name": "Arremesso",
+        "url": "/api/2024/weapon-properties/thrown"
+      }
+    ],
+    "mastery": {
+      "index": "nick",
+      "name": "Talho",
+      "url": "/api/2024/weapon-mastery-properties/nick"
+    }
+  },
+  {
+    "index": "lock",
+    "name": "Fechadura",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Fechadura vem com uma chave. Sem a chave, uma criatura pode usar Ferramentas de Ladrão para abrir esta Fechadura com um teste de Destreza (Prestidigitação) CD 15 bem-sucedido."
+  },
+  {
+    "index": "longbow",
+    "name": "Arco Longo",
+    "equipment_categories": [
+      {
+        "index": "martial-ranged-weapons",
+        "name": "Armas Marciais à Distância",
+        "url": "/api/2024/equipment-categories/martial-ranged-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "ranged-weapons",
+        "name": "Armas à Distância",
+        "url": "/api/2024/equipment-categories/ranged-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/weapon-properties/ammunition"
+      },
+      {
+        "index": "heavy",
+        "name": "Pesada",
+        "url": "/api/2024/weapon-properties/heavy"
+      },
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "ammunition": {
+      "index": "arrows",
+      "name": "Flechas",
+      "url": "/api/2024/equipment/arrows"
+    },
+    "mastery": {
+      "index": "slow",
+      "name": "Lentidão",
+      "url": "/api/2024/weapon-mastery-properties/slow"
+    }
+  },
+  {
+    "index": "longsword",
+    "name": "Espada Longa",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "slashing",
+        "name": "Cortante",
+        "url": "/api/2024/damage-types/slashing"
+      }
+    },
+    "properties": [
+      {
+        "index": "versatile",
+        "name": "Versátil",
+        "url": "/api/2024/weapon-properties/versatile"
+      }
+    ],
+    "mastery": {
+      "index": "sap",
+      "name": "Drenar",
+      "url": "/api/2024/weapon-mastery-properties/sap"
+    },
+    "two_handed_damage": {
+      "damage_dice": "1d10",
+      "damage_type": {
+        "index": "slashing",
+        "name": "Cortante",
+        "url": "/api/2024/damage-types/slashing"
+      }
+    }
+  },
+  {
+    "index": "lute",
+    "name": "Alaúde",
+    "equipment_categories": [
+      {
+        "index": "musical-instruments",
+        "name": "Instrumentos Musicais",
+        "url": "/api/2024/equipment-categories/musical-instruments"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    },
+    "utilize": [
+      {
+        "name": "Tocar uma melodia conhecida",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Improvisar uma canção",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "lyre",
+    "name": "Lira",
+    "equipment_categories": [
+      {
+        "index": "musical-instruments",
+        "name": "Instrumentos Musicais",
+        "url": "/api/2024/equipment-categories/musical-instruments"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    },
+    "utilize": [
+      {
+        "name": "Tocar uma melodia conhecida",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Improvisar uma canção",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "mace",
+    "name": "Maça",
+    "equipment_categories": [
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "simple-melee-weapons",
+        "name": "Armas Simples Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/simple-melee-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d6",
+      "damage_type": {
+        "index": "bludgeoning",
+        "name": "Concussão",
+        "url": "/api/2024/damage-types/bludgeoning"
+      }
+    },
+    "mastery": {
+      "index": "sap",
+      "name": "Drenar",
+      "url": "/api/2024/weapon-mastery-properties/sap"
+    }
+  },
+  {
+    "index": "magnifying-glass",
+    "name": "Lente de Aumento",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Lente de Aumento concede Vantagem em qualquer teste de habilidade feito para avaliar ou inspecionar um item muito detalhado. Acender um fogo com uma Lente de Aumento exige luz tão intensa quanto a luz solar para focar, material inflamável para pegar fogo e cerca de 5 minutos para o fogo se acender."
+  },
+  {
+    "index": "manacles",
+    "name": "Grilhões",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Com uma ação Utilizar, você pode usar Grilhões para prender uma criatura não voluntária Pequena ou Média a até 1,5 metro de você que esteja com a condição Agarrado, Incapacitado ou Impedido, se for bem-sucedido em um teste de Destreza (Prestidigitação) CD 13. Enquanto presa, a criatura tem Desvantagem em jogadas de ataque e fica Impedida se os Grilhões estiverem presos a uma corrente ou gancho fixo. Escapar dos Grilhões exige um teste de Destreza (Prestidigitação) CD 20 bem-sucedido com uma ação. Rompê-los exige um teste de Força (Atletismo) CD 25 bem-sucedido com uma ação.\nCada par de Grilhões vem com uma chave. Sem a chave, uma criatura pode usar Ferramentas de Ladrão para abrir a fechadura dos Grilhões com um teste de Destreza (Prestidigitação) CD 15 bem-sucedido."
+  },
+  {
+    "index": "masons-tools",
+    "name": "Ferramentas de Pedreiro",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "str",
+      "name": "FOR",
+      "url": "/api/2024/ability-scores/str"
+    },
+    "craft": [
+      {
+        "index": "block-and-tackle",
+        "name": "Roldanas e Polias",
+        "url": "/api/2024/equipment/block-and-tackle"
+      }
+    ],
+    "utilize": [
+      {
+        "name": ": Cinzelar um símbolo ou buraco em pedra",
+        "dc": {
+          "dc_type": {
+            "index": "str",
+            "name": "FOR",
+            "url": "/api/2024/ability-scores/str"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "map",
+    "name": "Mapa",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Se você consultar um Mapa preciso, ganha um bônus de +5 em testes de Sabedoria (Sobrevivência) que fizer para encontrar o caminho no lugar representado nele."
+  },
+  {
+    "index": "mirror",
+    "name": "Espelho",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Espelho de mão de aço é útil para cuidados pessoais, mas também para espiar atrás de cantos e refletir luz como sinal."
+  },
+  {
+    "index": "maul",
+    "name": "Malho",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "2d6",
+      "damage_type": {
+        "index": "bludgeoning",
+        "name": "Concussão",
+        "url": "/api/2024/damage-types/bludgeoning"
+      }
+    },
+    "properties": [
+      {
+        "index": "heavy",
+        "name": "Pesada",
+        "url": "/api/2024/weapon-properties/heavy"
+      },
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "mastery": {
+      "index": "topple",
+      "name": "Derrubar",
+      "url": "/api/2024/weapon-mastery-properties/topple"
+    }
+  },
+  {
+    "index": "morningstar",
+    "name": "Maça Estrela",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "mastery": {
+      "index": "sap",
+      "name": "Drenar",
+      "url": "/api/2024/weapon-mastery-properties/sap"
+    }
+  },
+  {
+    "index": "musket",
+    "name": "Mosquete",
+    "equipment_categories": [
+      {
+        "index": "martial-ranged-weapons",
+        "name": "Armas Marciais à Distância",
+        "url": "/api/2024/equipment-categories/martial-ranged-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "ranged-weapons",
+        "name": "Armas à Distância",
+        "url": "/api/2024/equipment-categories/ranged-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d12",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/weapon-properties/ammunition"
+      },
+      {
+        "index": "loading",
+        "name": "Recarga",
+        "url": "/api/2024/weapon-properties/loading"
+      },
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "ammunition": {
+      "index": "bullets-firearm",
+      "name": "Balas, Arma de Fogo",
+      "url": "/api/2024/equipment/bullets-firearm"
+    },
+    "mastery": {
+      "index": "slow",
+      "name": "Lentidão",
+      "url": "/api/2024/weapon-mastery-properties/slow"
+    }
+  },
+  {
+    "index": "navigators-tools",
+    "name": "Ferramentas de Navegador",
+    "equipment_categories": [
+      {
+        "index": "other-tools",
+        "name": "Outras Ferramentas",
+        "url": "/api/2024/equipment-categories/other-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    },
+    "utilize": [
+      {
+        "name": "Traçar um curso",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Determinar a posição observando as estrelas",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "needles",
+    "name": "Agulhas",
+    "equipment_categories": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/equipment-categories/ammunition"
+      }
+    ],
+    "storage": {
+      "index": "pouch",
+      "name": "Algibeira",
+      "url": "/api/2024/equipment/pouch"
+    }
+  },
+  {
+    "index": "net",
+    "name": "Rede",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Quando você realiza a ação Ataque, pode substituir um dos seus ataques por arremessar uma Rede. Escolha como alvo uma criatura que você possa ver a até 4,5 metros de você. O alvo deve ser bem-sucedido em um teste de resistência de Destreza (CD 8 mais seu modificador de Destreza e Bônus de Proficiência) ou ficará com a condição Impedido até escapar. O alvo é automaticamente bem-sucedido se for Enorme ou maior.\nPara escapar, o alvo ou uma criatura a até 1,5 metro dele deve usar uma ação para realizar um teste de Força (Atletismo) CD 10, libertando a criatura Impedida com um sucesso. Destruir a Rede (CA 10; 5 PV; Imunidade a dano de concussão, veneno e psíquico) também liberta o alvo, encerrando o efeito."
+  },
+  {
+    "index": "oil",
+    "name": "Óleo",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Você pode encharcar uma criatura, objeto ou espaço com Óleo ou usá-lo como combustível, conforme detalhado abaixo.\n**Encharcar uma Criatura ou um Objeto.** Quando você realiza a ação Ataque, pode substituir um dos seus ataques por arremessar um frasco de Óleo. Escolha como alvo uma criatura ou objeto a até 6 metros de você. O alvo deve ser bem-sucedido em um teste de resistência de Destreza (CD 8 mais seu modificador de Destreza e Bônus de Proficiência) ou ficará coberto de óleo. Se o alvo sofrer dano de fogo antes que o óleo seque (após 1 minuto), ele sofre 5 de dano de fogo adicional do óleo em chamas.\n**Encharcar um Espaço.** Você pode realizar a ação Utilizar para despejar um frasco de Óleo em um solo plano e cobrir uma área quadrada de 1,5 metro a até 1,5 metro de você. Se aceso, o óleo queima até o final do turno 2 rodadas após ter sido aceso (ou 12 segundos) e causa 5 de dano de fogo a qualquer criatura que entre na área ou termine o turno nela. Uma criatura pode sofrer esse dano apenas uma vez por turno.\n**Combustível.**  O Óleo serve como combustível para Lâmpadas e Lanternas. Uma vez aceso, um frasco de Óleo queima por 6 horas em uma Lâmpada ou Lanterna. Essa duração não precisa ser consecutiva; você pode apagar o Óleo em chamas (com uma ação Utilizar) e reacendê-lo até que tenha queimado por um total de 6 horas"
+  },
+  {
+    "index": "orb",
+    "name": "Orbe",
+    "equipment_categories": [
+      {
+        "index": "arcane-foci",
+        "name": "Focos Arcanos",
+        "url": "/api/2024/equipment-categories/arcane-foci"
+      },
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ]
+  },
+  {
+    "index": "padded-armor",
+    "name": "Armadura Acolchoada",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "light-armor",
+        "name": "Armaduras Leves",
+        "url": "/api/2024/equipment-categories/light-armor"
+      }
+    ],
+    "don_time": "1 minuto",
+    "doff_time": "1 minuto"
+  },
+  {
+    "index": "painters-supplies",
+    "name": "Suprimentos de Pintor",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    },
+    "craft": [
+      {
+        "index": "quarterstaff",
+        "name": "Bordão",
+        "url": "/api/2024/equipment/quarterstaff"
+      },
+      {
+        "index": "sprig-of-mistletoe",
+        "name": "Ramo de Visco",
+        "url": "/api/2024/equipment/sprig-of-mistletoe"
+      },
+      {
+        "index": "staff",
+        "name": "Cajado",
+        "url": "/api/2024/equipment/staff"
+      },
+      {
+        "index": "yew-wand",
+        "name": "Varinha de Teixo",
+        "url": "/api/2024/equipment/yew-wand"
+      },
+      {
+        "index": "amulet",
+        "name": "Amuleto",
+        "url": "/api/2024/equipment/amulet"
+      },
+      {
+        "index": "emblem",
+        "name": "Emblema",
+        "url": "/api/2024/equipment/emblem"
+      },
+      {
+        "index": "reliquary",
+        "name": "Relicário",
+        "url": "/api/2024/equipment/reliquary"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Pintar uma imagem reconhecível de algo que você viu",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "pan-flute",
+    "name": "Flauta de Pã",
+    "equipment_categories": [
+      {
+        "index": "musical-instruments",
+        "name": "Instrumentos Musicais",
+        "url": "/api/2024/equipment-categories/musical-instruments"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    },
+    "utilize": [
+      {
+        "name": "Tocar uma melodia conhecida",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Improvisar uma canção",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "paper",
+    "name": "Papel",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma folha de Papel comporta cerca de 250 palavras escritas à mão."
+  },
+  {
+    "index": "parchment",
+    "name": "Pergaminho",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma folha de Pergaminho comporta cerca de 250 palavras escritas à mão."
+  },
+  {
+    "index": "perfume",
+    "name": "Perfume",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "O Perfume vem em um frasco de 120 mililitros. Por 1 hora após aplicar o Perfume em si mesmo, você tem Vantagem em testes de Carisma (Persuasão) feitos para influenciar um Humanoide Indiferente a até 1,5 metro de você."
+  },
+  {
+    "index": "pike",
+    "name": "Lança Longa",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d10",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "heavy",
+        "name": "Pesada",
+        "url": "/api/2024/weapon-properties/heavy"
+      },
+      {
+        "index": "reach",
+        "name": "Alcance",
+        "url": "/api/2024/weapon-properties/reach"
+      },
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "mastery": {
+      "index": "push",
+      "name": "Empurrar",
+      "url": "/api/2024/weapon-mastery-properties/push"
+    }
+  },
+  {
+    "index": "pistol",
+    "name": "Pistola",
+    "equipment_categories": [
+      {
+        "index": "martial-ranged-weapons",
+        "name": "Armas Marciais à Distância",
+        "url": "/api/2024/equipment-categories/martial-ranged-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "ranged-weapons",
+        "name": "Armas à Distância",
+        "url": "/api/2024/equipment-categories/ranged-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d10",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/weapon-properties/ammunition"
+      },
+      {
+        "index": "loading",
+        "name": "Recarga",
+        "url": "/api/2024/weapon-properties/loading"
+      }
+    ],
+    "ammunition": {
+      "index": "bullets-firearm",
+      "name": "Balas, Arma de Fogo",
+      "url": "/api/2024/equipment/bullets-firearm"
+    },
+    "mastery": {
+      "index": "vex",
+      "name": "Afligir",
+      "url": "/api/2024/weapon-mastery-properties/vex"
+    }
+  },
+  {
+    "index": "poisoners-kit",
+    "name": "Kit de Envenenador",
+    "equipment_categories": [
+      {
+        "index": "other-tools",
+        "name": "Outras Ferramentas",
+        "url": "/api/2024/equipment-categories/other-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "int",
+      "name": "INT",
+      "url": "/api/2024/ability-scores/int"
+    },
+    "craft": [
+      {
+        "index": "poison-basic",
+        "name": "Veneno, Básico",
+        "url": "/api/2024/equipment/poison-basic"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Detectar um objeto envenenado",
+        "dc": {
+          "dc_type": {
+            "index": "int",
+            "name": "INT",
+            "url": "/api/2024/ability-scores/int"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "plate-armor",
+    "name": "Armadura de Placas",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "heavy-armor",
+        "name": "Armaduras Pesadas",
+        "url": "/api/2024/equipment-categories/heavy-armor"
+      }
+    ],
+    "don_time": "10 minutos",
+    "doff_time": "5 minutos"
+  },
+  {
+    "index": "playing-cards",
+    "name": "Baralho",
+    "equipment_categories": [
+      {
+        "index": "gaming-sets",
+        "name": "Conjuntos de Jogo",
+        "url": "/api/2024/equipment-categories/gaming-sets"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    },
+    "utilize": [
+      {
+        "name": "Discernir se alguém está trapaceando",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Vencer o jogo",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 20,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "poison-basic",
+    "name": "Veneno, Básico",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Com uma Ação Bônus, você pode usar um frasco de Veneno Básico para revestir uma arma ou até três peças de munição. Uma criatura que sofra dano perfurante ou cortante da arma ou munição envenenada sofre 1d4 de dano de veneno adicional. Uma vez aplicado, o veneno mantém a potência por 1 minuto ou até que seu dano seja causado, o que ocorrer primeiro."
+  },
+  {
+    "index": "pole",
+    "name": "Vara",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Vara tem 3 metros de comprimento. Você pode usá-la para tocar algo a até 3 metros de distância. Se precisar fazer um teste de Força (Atletismo) como parte de um Salto em Altura ou em Distância, pode usar a Vara para saltar com apoio, concedendo a si mesmo Vantagem no teste."
+  },
+  {
+    "index": "pot-iron",
+    "name": "Panela, de Ferro",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Panela de Ferro comporta até 4 litros."
+  },
+  {
+    "index": "potion-of-healing",
+    "name": "Poção de Cura",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Esta poção é um item mágico. Com uma Ação Bônus, você pode bebê-la ou administrá-la a outra criatura a até 1,5 metro de você. A criatura que beber o líquido vermelho mágico deste frasco recupera 2d4 + 2 Pontos de Vida."
+  },
+  {
+    "index": "potters-tools",
+    "name": "Ferramentas de Oleiro",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "int",
+      "name": "INT",
+      "url": "/api/2024/ability-scores/int"
+    },
+    "craft": [
+      {
+        "index": "jug",
+        "name": "Jarra",
+        "url": "/api/2024/equipment/jug"
+      },
+      {
+        "index": "lamp",
+        "name": "Lâmpada",
+        "url": "/api/2024/equipment/lamp"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Discernir o que um objeto de cerâmica conteve nas últimas 24 horas",
+        "dc": {
+          "dc_type": {
+            "index": "int",
+            "name": "INT",
+            "url": "/api/2024/ability-scores/int"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "pouch",
+    "name": "Algibeira",
+    "description": "Uma Algibeira comporta até 3 quilos em 6 litros.",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ]
+  },
+  {
+    "index": "priests-pack",
+    "name": "Pacote de Sacerdote",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      },
+      {
+        "index": "equipment-packs",
+        "name": "Pacotes de Equipamento",
+        "url": "/api/2024/equipment-categories/equipment-packs"
+      }
+    ],
+    "contents": [
+      {
+        "item": {
+          "index": "backpack",
+          "name": "Mochila",
+          "url": "/api/2024/equipment/backpack"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "blanket",
+          "name": "Cobertor",
+          "url": "/api/2024/equipment/blanket"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "holy-water",
+          "name": "Água Benta",
+          "url": "/api/2024/equipment/holy-water"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "lamp",
+          "name": "Lâmpada",
+          "url": "/api/2024/equipment/lamp"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "rations",
+          "name": "Rações",
+          "url": "/api/2024/equipment/rations"
+        },
+        "quantity": 7
+      },
+      {
+        "item": {
+          "index": "robe",
+          "name": "Manto",
+          "url": "/api/2024/equipment/robe"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "tinderbox",
+          "name": "Caixa de fogo",
+          "url": "/api/2024/equipment/tinderbox"
+        },
+        "quantity": 1
+      }
+    ],
+    "description": "Um Pacote de Sacerdote contém os seguintes itens: Mochila, Cobertor, Água Benta, Lâmpada, 7 dias de Rações, Manto e Caixa de Fogo."
+  },
+  {
+    "index": "quarterstaff",
+    "name": "Bordão",
+    "equipment_categories": [
+      {
+        "index": "arcane-foci",
+        "name": "Focos Arcanos",
+        "url": "/api/2024/equipment-categories/arcane-foci"
+      },
+      {
+        "index": "druidic-foci",
+        "name": "Focos Druídicos",
+        "url": "/api/2024/equipment-categories/druidic-foci"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "simple-melee-weapons",
+        "name": "Armas Simples Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/simple-melee-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d6",
+      "damage_type": {
+        "index": "bludgeoning",
+        "name": "Concussão",
+        "url": "/api/2024/damage-types/bludgeoning"
+      }
+    },
+    "properties": [
+      {
+        "index": "versatile",
+        "name": "Versátil",
+        "url": "/api/2024/weapon-properties/versatile"
+      }
+    ],
+    "mastery": {
+      "index": "topple",
+      "name": "Derrubar",
+      "url": "/api/2024/weapon-mastery-properties/topple"
+    },
+    "two_handed_damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "bludgeoning",
+        "name": "Concussão",
+        "url": "/api/2024/damage-types/bludgeoning"
+      }
+    }
+  },
+  {
+    "index": "quiver",
+    "name": "Aljava",
+    "description": "Uma Aljava comporta até 20 Flechas.",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ]
+  },
+  {
+    "index": "ram-portable",
+    "name": "Aríete, Portátil",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Você pode usar um Aríete Portátil para arrombar portas. Ao fazer isso, você ganha um bônus de +4 no teste de Força. Outro personagem pode ajudá-lo a usar o aríete, concedendo-lhe Vantagem nesse teste."
+  },
+  {
+    "index": "rapier",
+    "name": "Rapieira",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "finesse",
+        "name": "Acuidade",
+        "url": "/api/2024/weapon-properties/finesse"
+      }
+    ],
+    "mastery": {
+      "index": "vex",
+      "name": "Afligir",
+      "url": "/api/2024/weapon-mastery-properties/vex"
+    }
+  },
+  {
+    "index": "rations",
+    "name": "Rações",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "As Rações consistem em alimentos prontos para viagem, incluindo carne seca, frutas desidratadas, biscoitos duros e nozes. Veja “Desnutrição” no “Glossário de Regras” para os riscos de não comer."
+  },
+  {
+    "index": "reliquary",
+    "name": "Relicário",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      },
+      {
+        "index": "holy-symbols",
+        "name": "Símbolo Sagrado",
+        "url": "/api/2024/equipment-categories/holy-symbols"
+      }
+    ],
+    "description": "Um Símbolo Sagrado assume uma das formas da tabela de Símbolo Sagrado e é adornado com joias ou pintado para canalizar magia divina. Um Clérigo ou Paladino pode usar um Símbolo Sagrado como Foco de Conjuração.\nA tabela indica se um Símbolo Sagrado precisa ser segurado, usado junto ao corpo ou ostentado em um tecido (como um tabardo ou estandarte) ou em um Escudo."
+  },
+  {
+    "index": "ring-mail",
+    "name": "Cota de Anéis",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "heavy-armor",
+        "name": "Armaduras Pesadas",
+        "url": "/api/2024/equipment-categories/heavy-armor"
+      }
+    ],
+    "don_time": "10 minutos",
+    "doff_time": "5 minutos"
+  },
+  {
+    "index": "robe",
+    "name": "Manto",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Manto tem significado profissional ou cerimonial. Alguns eventos e locais só admitem pessoas vestindo um Manto com certas cores ou símbolos."
+  },
+  {
+    "index": "rod",
+    "name": "Bastão",
+    "equipment_categories": [
+      {
+        "index": "arcane-foci",
+        "name": "Focos Arcanos",
+        "url": "/api/2024/equipment-categories/arcane-foci"
+      },
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ]
+  },
+  {
+    "index": "rope",
+    "name": "Corda",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Com uma ação Utilizar, você pode fazer um nó com a Corda se for bem-sucedido em um teste de Destreza (Prestidigitação) CD 10. A Corda pode ser rompida com um teste de Força (Atletismo) CD 20 bem-sucedido.\n Você só pode prender uma criatura não voluntária com a Corda se ela estiver com a condição Agarrado, Incapacitado ou Impedido. Se as pernas da criatura estiverem presas, ela fica com a condição Impedido até escapar. Escapar da Corda exige que a criatura seja bem-sucedida em um teste de Destreza (Acrobacia) CD 15 com uma ação."
+  },
+  {
+    "index": "sack",
+    "name": "Saco",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Saco comporta até 15 quilos em 30 litros."
+  },
+  {
+    "index": "scale-mail",
+    "name": "Brunea",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "medium-armor",
+        "name": "Armaduras Médias",
+        "url": "/api/2024/equipment-categories/medium-armor"
+      }
+    ],
+    "don_time": "5 minutos",
+    "doff_time": "1 minuto"
+  },
+  {
+    "index": "scholars-pack",
+    "name": "Pacote de Estudioso",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      },
+      {
+        "index": "equipment-packs",
+        "name": "Pacotes de Equipamento",
+        "url": "/api/2024/equipment-categories/equipment-packs"
+      }
+    ],
+    "contents": [
+      {
+        "item": {
+          "index": "backpack",
+          "name": "Mochila",
+          "url": "/api/2024/equipment/backpack"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "book",
+          "name": "Livro",
+          "url": "/api/2024/equipment/book"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "ink",
+          "name": "Tinta",
+          "url": "/api/2024/equipment/ink"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "ink-pen",
+          "name": "Caneta Tinteiro",
+          "url": "/api/2024/equipment/ink-pen"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "lamp",
+          "name": "Lâmpada",
+          "url": "/api/2024/equipment/lamp"
+        },
+        "quantity": 1
+      },
+      {
+        "item": {
+          "index": "oil",
+          "name": "Óleo",
+          "url": "/api/2024/equipment/oil"
+        },
+        "quantity": 10
+      },
+      {
+        "item": {
+          "index": "parchment",
+          "name": "Pergaminho",
+          "url": "/api/2024/equipment/parchment"
+        },
+        "quantity": 10
+      },
+      {
+        "item": {
+          "index": "tinderbox",
+          "name": "Caixa de fogo",
+          "url": "/api/2024/equipment/tinderbox"
+        },
+        "quantity": 1
+      }
+    ],
+    "description": "Um Pacote de Estudioso contém os seguintes itens: Mochila, Livro, Tinta, Caneta Tinteiro, Lâmpada, 10 frascos de Óleo, 10 folhas de Pergaminho e Caixa de Fogo."
+  },
+  {
+    "index": "scimitar",
+    "name": "Cimitarra",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d6",
+      "damage_type": {
+        "index": "slashing",
+        "name": "Cortante",
+        "url": "/api/2024/damage-types/slashing"
+      }
+    },
+    "properties": [
+      {
+        "index": "finesse",
+        "name": "Acuidade",
+        "url": "/api/2024/weapon-properties/finesse"
+      },
+      {
+        "index": "light",
+        "name": "Leve",
+        "url": "/api/2024/weapon-properties/light"
+      }
+    ],
+    "mastery": {
+      "index": "nick",
+      "name": "Talho",
+      "url": "/api/2024/weapon-mastery-properties/nick"
+    }
+  },
+  {
+    "index": "shawm",
+    "name": "Charamela",
+    "equipment_categories": [
+      {
+        "index": "musical-instruments",
+        "name": "Instrumentos Musicais",
+        "url": "/api/2024/equipment-categories/musical-instruments"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    },
+    "utilize": [
+      {
+        "name": "Tocar uma melodia conhecida",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Improvisar uma canção",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "shield",
+    "name": "Escudo",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "shields",
+        "name": "Escudos",
+        "url": "/api/2024/equipment-categories/shields"
+      }
+    ]
+  },
+  {
+    "index": "shortbow",
+    "name": "Arco Curto",
+    "equipment_categories": [
+      {
+        "index": "ranged-weapons",
+        "name": "Armas à Distância",
+        "url": "/api/2024/equipment-categories/ranged-weapons"
+      },
+      {
+        "index": "simple-ranged-weapons",
+        "name": "Armas Simples à Distância",
+        "url": "/api/2024/equipment-categories/simple-ranged-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "ammunition": {
+      "index": "arrows",
+      "name": "Flechas",
+      "url": "/api/2024/equipment/arrows"
+    },
+    "damage": {
+      "damage_dice": "1d6",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/weapon-properties/ammunition"
+      },
+      {
+        "index": "two-handed",
+        "name": "Duas Mãos",
+        "url": "/api/2024/weapon-properties/two-handed"
+      }
+    ],
+    "mastery": {
+      "index": "vex",
+      "name": "Afligir",
+      "url": "/api/2024/weapon-mastery-properties/vex"
+    }
+  },
+  {
+    "index": "shortsword",
+    "name": "Espada Curta",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d6",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "finesse",
+        "name": "Acuidade",
+        "url": "/api/2024/weapon-properties/finesse"
+      },
+      {
+        "index": "light",
+        "name": "Leve",
+        "url": "/api/2024/weapon-properties/light"
+      }
+    ],
+    "mastery": {
+      "index": "vex",
+      "name": "Afligir",
+      "url": "/api/2024/weapon-mastery-properties/vex"
+    }
+  },
+  {
+    "index": "shovel",
+    "name": "Pá",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Trabalhando por 1 hora, você pode usar uma Pá para cavar um buraco com 1,5 metro de cada lado em solo ou material semelhante."
+  },
+  {
+    "index": "sickle",
+    "name": "Foice Curta",
+    "equipment_categories": [
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "simple-melee-weapons",
+        "name": "Armas Simples Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/simple-melee-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d4",
+      "damage_type": {
+        "index": "slashing",
+        "name": "Cortante",
+        "url": "/api/2024/damage-types/slashing"
+      }
+    },
+    "properties": [
+      {
+        "index": "light",
+        "name": "Leve",
+        "url": "/api/2024/weapon-properties/light"
+      }
+    ],
+    "mastery": {
+      "index": "nick",
+      "name": "Talho",
+      "url": "/api/2024/weapon-mastery-properties/nick"
+    }
+  },
+  {
+    "index": "signal-whistle",
+    "name": "Apito",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Quando soprado com uma ação Utilizar, um Apito produz um som que pode ser ouvido a até 180 metros de distância."
+  },
+  {
+    "index": "sling",
+    "name": "Funda",
+    "equipment_categories": [
+      {
+        "index": "ranged-weapons",
+        "name": "Armas à Distância",
+        "url": "/api/2024/equipment-categories/ranged-weapons"
+      },
+      {
+        "index": "simple-ranged-weapons",
+        "name": "Armas Simples à Distância",
+        "url": "/api/2024/equipment-categories/simple-ranged-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "ammunition": {
+      "index": "bullets-sling",
+      "name": "Balas, Funda",
+      "url": "/api/2024/equipment/bullets-sling"
+    },
+    "damage": {
+      "damage_dice": "1d4",
+      "damage_type": {
+        "index": "bludgeoning",
+        "name": "Concussão",
+        "url": "/api/2024/damage-types/bludgeoning"
+      }
+    },
+    "properties": [
+      {
+        "index": "ammunition",
+        "name": "Munição",
+        "url": "/api/2024/weapon-properties/ammunition"
+      }
+    ],
+    "mastery": {
+      "index": "slow",
+      "name": "Lentidão",
+      "url": "/api/2024/weapon-mastery-properties/slow"
+    }
+  },
+  {
+    "index": "smiths-tools",
+    "name": "Ferramentas de Ferreiro",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "str",
+      "name": "FOR",
+      "url": "/api/2024/ability-scores/str"
+    },
+    "craft": [
+      {
+        "index": "battleaxe",
+        "name": "Machado de Batalha",
+        "url": "/api/2024/equipment/battleaxe"
+      },
+      {
+        "index": "dagger",
+        "name": "Adaga",
+        "url": "/api/2024/equipment/dagger"
+      },
+      {
+        "index": "flail",
+        "name": "Mangual",
+        "url": "/api/2024/equipment/flail"
+      },
+      {
+        "index": "glaive",
+        "name": "Glaive",
+        "url": "/api/2024/equipment/glaive"
+      },
+      {
+        "index": "greataxe",
+        "name": "Machado Grande",
+        "url": "/api/2024/equipment/greataxe"
+      },
+      {
+        "index": "greatsword",
+        "name": "Montante",
+        "url": "/api/2024/equipment/greatsword"
+      },
+      {
+        "index": "halberd",
+        "name": "Alabarda",
+        "url": "/api/2024/equipment/halberd"
+      },
+      {
+        "index": "handaxe",
+        "name": "Machadinha",
+        "url": "/api/2024/equipment/handaxe"
+      },
+      {
+        "index": "javelin",
+        "name": "Azagaia",
+        "url": "/api/2024/equipment/javelin"
+      },
+      {
+        "index": "lance",
+        "name": "Lança de Montaria",
+        "url": "/api/2024/equipment/lance"
+      },
+      {
+        "index": "light-hammer",
+        "name": "Martelo Leve",
+        "url": "/api/2024/equipment/light-hammer"
+      },
+      {
+        "index": "longsword",
+        "name": "Espada Longa",
+        "url": "/api/2024/equipment/longsword"
+      },
+      {
+        "index": "mace",
+        "name": "Maça",
+        "url": "/api/2024/equipment/mace"
+      },
+      {
+        "index": "maul",
+        "name": "Malho",
+        "url": "/api/2024/equipment/maul"
+      },
+      {
+        "index": "sickle",
+        "name": "Foice Curta",
+        "url": "/api/2024/equipment/sickle"
+      },
+      {
+        "index": "spear",
+        "name": "Lança",
+        "url": "/api/2024/equipment/spear"
+      },
+      {
+        "index": "trident",
+        "name": "Tridente",
+        "url": "/api/2024/equipment/trident"
+      },
+      {
+        "index": "warhammer",
+        "name": "Martelo de Guerra",
+        "url": "/api/2024/equipment/warhammer"
+      },
+      {
+        "index": "war-pick",
+        "name": "Picareta de Guerra",
+        "url": "/api/2024/equipment/war-pick"
+      },
+      {
+        "index": "breastplate",
+        "name": "Peitoral",
+        "url": "/api/2024/equipment/breastplate"
+      },
+      {
+        "index": "chain-shirt",
+        "name": "Camisão de Malha",
+        "url": "/api/2024/equipment/chain-shirt"
+      },
+      {
+        "index": "half-plate-armor",
+        "name": "Meia-Armadura",
+        "url": "/api/2024/equipment/half-plate-armor"
+      },
+      {
+        "index": "scale-mail",
+        "name": "Brunea",
+        "url": "/api/2024/equipment/scale-mail"
+      },
+      {
+        "index": "chain-mail",
+        "name": "Cota de Malha",
+        "url": "/api/2024/equipment/chain-mail"
+      },
+      {
+        "index": "plate-armor",
+        "name": "Armadura de Placas",
+        "url": "/api/2024/equipment/plate-armor"
+      },
+      {
+        "index": "ring-mail",
+        "name": "Cota de Anéis",
+        "url": "/api/2024/equipment/ring-mail"
+      },
+      {
+        "index": "splint-armor",
+        "name": "Cota de Talas",
+        "url": "/api/2024/equipment/splint-armor"
+      },
+      {
+        "index": "ball-bearings",
+        "name": "Esferas",
+        "url": "/api/2024/equipment/ball-bearings"
+      },
+      {
+        "index": "bucket",
+        "name": "Balde",
+        "url": "/api/2024/equipment/bucket"
+      },
+      {
+        "index": "caltrops",
+        "name": "Estrepes",
+        "url": "/api/2024/equipment/caltrops"
+      },
+      {
+        "index": "chain",
+        "name": "Corrente",
+        "url": "/api/2024/equipment/chain"
+      },
+      {
+        "index": "crowbar",
+        "name": "Pé de cabra",
+        "url": "/api/2024/equipment/crowbar"
+      },
+      {
+        "index": "bullets-firearm",
+        "name": "Balas, Arma de Fogo",
+        "url": "/api/2024/equipment/bullets-firearm"
+      },
+      {
+        "index": "grappling-hook",
+        "name": "Arpéu",
+        "url": "/api/2024/equipment/grappling-hook"
+      },
+      {
+        "index": "pot-iron",
+        "name": "Panela, de Ferro",
+        "url": "/api/2024/equipment/pot-iron"
+      },
+      {
+        "index": "spikes-iron",
+        "name": "Cravos, de Ferro",
+        "url": "/api/2024/equipment/spikes-iron"
+      },
+      {
+        "index": "bullets-sling",
+        "name": "Balas, Funda",
+        "url": "/api/2024/equipment/bullets-sling"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Arrombar uma porta ou recipiente",
+        "dc": {
+          "dc_type": {
+            "index": "str",
+            "name": "FOR",
+            "url": "/api/2024/ability-scores/str"
+          },
+          "dc_value": 20,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "spear",
+    "name": "Lança",
+    "equipment_categories": [
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "simple-melee-weapons",
+        "name": "Armas Simples Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/simple-melee-weapons"
+      },
+      {
+        "index": "simple-weapons",
+        "name": "Armas Simples",
+        "url": "/api/2024/equipment-categories/simple-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d6",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "thrown",
+        "name": "Arremesso",
+        "url": "/api/2024/weapon-properties/thrown"
+      },
+      {
+        "index": "versatile",
+        "name": "Versátil",
+        "url": "/api/2024/weapon-properties/versatile"
+      }
+    ],
+    "mastery": {
+      "index": "sap",
+      "name": "Drenar",
+      "url": "/api/2024/weapon-mastery-properties/sap"
+    },
+    "two_handed_damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    }
+  },
+  {
+    "index": "spellbook",
+    "name": "Grimório",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Essencial para os magos, um grimório é um tomo encadernado em couro com 100 páginas de velino em branco, próprias para registrar magias."
+  },
+  {
+    "index": "spell-scroll-cantrip",
+    "name": "Pergaminho de Magia, Truque",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um *Pergaminho de Magia* (Truque) ou *Pergaminho de Magia* (1º Nível) é um item mágico que traz as palavras de um truque ou de uma magia de 1º nível, respectivamente, determinados pelo criador do pergaminho. Se a magia estiver na lista de magias da sua classe, você pode ler o pergaminho e conjurar a magia usando o tempo de conjuração normal dela e sem fornecer quaisquer componentes Materiais.\nSe a magia exigir um teste de resistência ou uma jogada de ataque, a CD de resistência à magia é 13 e o bônus de ataque é +5. O pergaminho se desintegra quando a conjuração é concluída."
+  },
+  {
+    "index": "spell-scroll-level-1",
+    "name": "Pergaminho de Magia, Nível 1",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um *Pergaminho de Magia* (Truque) ou *Pergaminho de Magia* (1º Nível) é um item mágico que traz as palavras de um truque ou de uma magia de 1º nível, respectivamente, determinados pelo criador do pergaminho. Se a magia estiver na lista de magias da sua classe, você pode ler o pergaminho e conjurar a magia usando o tempo de conjuração normal dela e sem fornecer quaisquer componentes Materiais.\nSe a magia exigir um teste de resistência ou uma jogada de ataque, a CD de resistência à magia é 13 e o bônus de ataque é +5. O pergaminho se desintegra quando a conjuração é concluída."
+  },
+  {
+    "index": "spikes-iron",
+    "name": "Cravos, de Ferro",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Cravos de Ferro vêm em pacotes de dez. Com uma ação Utilizar, você pode usar um objeto contundente, como um Martelo Leve, para cravar um deles em madeira, terra ou material semelhante. Você pode fazer isso para travar uma porta ou para depois amarrar uma Corda ou Corrente ao Cravo."
+  },
+  {
+    "index": "splint-armor",
+    "name": "Cota de Talas",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "heavy-armor",
+        "name": "Armaduras Pesadas",
+        "url": "/api/2024/equipment-categories/heavy-armor"
+      }
+    ],
+    "don_time": "10 minutos",
+    "doff_time": "5 minutos"
+  },
+  {
+    "index": "sprig-of-mistletoe",
+    "name": "Ramo de Visco",
+    "equipment_categories": [
+      {
+        "index": "druidic-foci",
+        "name": "Focos Druídicos",
+        "url": "/api/2024/equipment-categories/druidic-foci"
+      },
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ]
+  },
+  {
+    "index": "spyglass",
+    "name": "Luneta",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Objetos vistos através de uma Luneta são ampliados para o dobro do tamanho."
+  },
+  {
+    "index": "staff",
+    "name": "Cajado",
+    "equipment_categories": [
+      {
+        "index": "arcane-foci",
+        "name": "Focos Arcanos",
+        "url": "/api/2024/equipment-categories/arcane-foci"
+      },
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      },
+      {
+        "index": "druidic-foci",
+        "name": "Focos Druídicos",
+        "url": "/api/2024/equipment-categories/druidic-foci"
+      }
+    ]
+  },
+  {
+    "index": "string",
+    "name": "Barbante",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "O Barbante tem 3 metros de comprimento. Você pode fazer um nó nele com uma ação Utilizar."
+  },
+  {
+    "index": "studded-leather-armor",
+    "name": "Armadura de Couro Batido",
+    "equipment_categories": [
+      {
+        "index": "armor",
+        "name": "Armadura",
+        "url": "/api/2024/equipment-categories/armor"
+      },
+      {
+        "index": "light-armor",
+        "name": "Armaduras Leves",
+        "url": "/api/2024/equipment-categories/light-armor"
+      }
+    ],
+    "don_time": "1 minuto",
+    "doff_time": "1 minuto"
+  },
+  {
+    "index": "tent",
+    "name": "Tenda",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Tenda acomoda até duas criaturas Pequenas ou Médias para dormir."
+  },
+  {
+    "index": "thieves-tools",
+    "name": "Ferramentas de Ladrão",
+    "equipment_categories": [
+      {
+        "index": "other-tools",
+        "name": "Outras Ferramentas",
+        "url": "/api/2024/equipment-categories/other-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "dex",
+      "name": "DES",
+      "url": "/api/2024/ability-scores/dex"
+    },
+    "utilize": [
+      {
+        "name": "Abrir uma fechadura",
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2024/ability-scores/dex"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Desarmar uma armadilha",
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2024/ability-scores/dex"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "three-dragon-ante",
+    "name": "Aposta dos Três Dragões",
+    "equipment_categories": [
+      {
+        "index": "gaming-sets",
+        "name": "Conjuntos de Jogo",
+        "url": "/api/2024/equipment-categories/gaming-sets"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "wis",
+      "name": "SAB",
+      "url": "/api/2024/ability-scores/wis"
+    },
+    "utilize": [
+      {
+        "name": "Discernir se alguém está trapaceando",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Vencer o jogo",
+        "dc": {
+          "dc_type": {
+            "index": "wis",
+            "name": "SAB",
+            "url": "/api/2024/ability-scores/wis"
+          },
+          "dc_value": 20,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "tinderbox",
+    "name": "Caixa de fogo",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Caixa de Fogo é um pequeno recipiente que contém pederneira, pedaço de aço e material inflamável (normalmente tecido seco embebido em óleo leve) usados para acender um fogo. Usá-la para acender uma Vela, Lâmpada, Lanterna ou Tocha — ou qualquer outra coisa com combustível exposto — requer uma Ação Bônus. Acender qualquer outro fogo leva 1 minuto."
+  },
+  {
+    "index": "tinkers-tools",
+    "name": "Ferramentas de Funileiro",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "dex",
+      "name": "DES",
+      "url": "/api/2024/ability-scores/dex"
+    },
+    "craft": [
+      {
+        "index": "musket",
+        "name": "Mosquete",
+        "url": "/api/2024/equipment/musket"
+      },
+      {
+        "index": "pistol",
+        "name": "Pistola",
+        "url": "/api/2024/equipment/pistol"
+      },
+      {
+        "index": "bell",
+        "name": "Sino",
+        "url": "/api/2024/equipment/bell"
+      },
+      {
+        "index": "lantern-bullseye",
+        "name": "Lanterna, Furta-fogo",
+        "url": "/api/2024/equipment/lantern-bullseye"
+      },
+      {
+        "index": "flask",
+        "name": "Frasco",
+        "url": "/api/2024/equipment/flask"
+      },
+      {
+        "index": "lantern-hooded",
+        "name": "Lanterna, Coberta",
+        "url": "/api/2024/equipment/lantern-hooded"
+      },
+      {
+        "index": "hunting-trap",
+        "name": "Armadilha de Caça",
+        "url": "/api/2024/equipment/hunting-trap"
+      },
+      {
+        "index": "lock",
+        "name": "Fechadura",
+        "url": "/api/2024/equipment/lock"
+      },
+      {
+        "index": "manacles",
+        "name": "Grilhões",
+        "url": "/api/2024/equipment/manacles"
+      },
+      {
+        "index": "mirror",
+        "name": "Espelho",
+        "url": "/api/2024/equipment/mirror"
+      },
+      {
+        "index": "shovel",
+        "name": "Pá",
+        "url": "/api/2024/equipment/shovel"
+      },
+      {
+        "index": "signal-whistle",
+        "name": "Apito",
+        "url": "/api/2024/equipment/signal-whistle"
+      },
+      {
+        "index": "tinderbox",
+        "name": "Caixa de fogo",
+        "url": "/api/2024/equipment/tinderbox"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Montar um item Miúdo composto de sucata, que se desfaz em 1 minuto",
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2024/ability-scores/dex"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "torch",
+    "name": "Tocha",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Uma Tocha queima por 1 hora, emitindo Luz Plena em um raio de 6 metros e Penumbra por mais 6 metros. Quando você realiza a ação Ataque, pode atacar com a Tocha, usando-a como uma arma Simples Corpo a Corpo. Ao ser atingido, o alvo sofre 1 de dano de fogo."
+  },
+  {
+    "index": "trident",
+    "name": "Tridente",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "thrown",
+        "name": "Arremesso",
+        "url": "/api/2024/weapon-properties/thrown"
+      },
+      {
+        "index": "versatile",
+        "name": "Versátil",
+        "url": "/api/2024/weapon-properties/versatile"
+      }
+    ],
+    "mastery": {
+      "index": "topple",
+      "name": "Derrubar",
+      "url": "/api/2024/weapon-mastery-properties/topple"
+    },
+    "two_handed_damage": {
+      "damage_dice": "1d10",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    }
+  },
+  {
+    "index": "vial",
+    "name": "Ampola",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Frasco comporta até 120 mililitros."
+  },
+  {
+    "index": "viol",
+    "name": "Viola",
+    "equipment_categories": [
+      {
+        "index": "musical-instruments",
+        "name": "Instrumentos Musicais",
+        "url": "/api/2024/equipment-categories/musical-instruments"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "cha",
+      "name": "CAR",
+      "url": "/api/2024/ability-scores/cha"
+    },
+    "utilize": [
+      {
+        "name": "Tocar uma melodia conhecida",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "Improvisar uma canção",
+        "dc": {
+          "dc_type": {
+            "index": "cha",
+            "name": "CAR",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "dc_value": 15,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "wand",
+    "name": "Varinha",
+    "equipment_categories": [
+      {
+        "index": "arcane-foci",
+        "name": "Focos Arcanos",
+        "url": "/api/2024/equipment-categories/arcane-foci"
+      },
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ]
+  },
+  {
+    "index": "warhammer",
+    "name": "Martelo de Guerra",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "bludgeoning",
+        "name": "Concussão",
+        "url": "/api/2024/damage-types/bludgeoning"
+      }
+    },
+    "properties": [
+      {
+        "index": "versatile",
+        "name": "Versátil",
+        "url": "/api/2024/weapon-properties/versatile"
+      }
+    ],
+    "mastery": {
+      "index": "push",
+      "name": "Empurrar",
+      "url": "/api/2024/weapon-mastery-properties/push"
+    },
+    "two_handed_damage": {
+      "damage_dice": "1d10",
+      "damage_type": {
+        "index": "bludgeoning",
+        "name": "Concussão",
+        "url": "/api/2024/damage-types/bludgeoning"
+      }
+    }
+  },
+  {
+    "index": "war-pick",
+    "name": "Picareta de Guerra",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d8",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    },
+    "properties": [
+      {
+        "index": "versatile",
+        "name": "Versátil",
+        "url": "/api/2024/weapon-properties/versatile"
+      }
+    ],
+    "mastery": {
+      "index": "sap",
+      "name": "Drenar",
+      "url": "/api/2024/weapon-mastery-properties/sap"
+    },
+    "two_handed_damage": {
+      "damage_dice": "1d10",
+      "damage_type": {
+        "index": "piercing",
+        "name": "Perfurante",
+        "url": "/api/2024/damage-types/piercing"
+      }
+    }
+  },
+  {
+    "index": "waterskin",
+    "name": "Odre",
+    "equipment_categories": [
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ],
+    "description": "Um Odre comporta até 2 litros. Se não beber água suficiente, você corre risco de desidratação (veja “Glossário de Regras”)."
+  },
+  {
+    "index": "weavers-tools",
+    "name": "Ferramentas de Tecelão",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "dex",
+      "name": "DES",
+      "url": "/api/2024/ability-scores/dex"
+    },
+    "craft": [
+      {
+        "index": "padded-armor",
+        "name": "Armadura Acolchoada",
+        "url": "/api/2024/equipment/padded-armor"
+      },
+      {
+        "index": "basket",
+        "name": "Cesto",
+        "url": "/api/2024/equipment/basket"
+      },
+      {
+        "index": "bedroll",
+        "name": "Saco de dormir",
+        "url": "/api/2024/equipment/bedroll"
+      },
+      {
+        "index": "blanket",
+        "name": "Cobertor",
+        "url": "/api/2024/equipment/blanket"
+      },
+      {
+        "index": "clothes-fine",
+        "name": "Roupas, finas",
+        "url": "/api/2024/equipment/clothes-fine"
+      },
+      {
+        "index": "net",
+        "name": "Rede",
+        "url": "/api/2024/equipment/net"
+      },
+      {
+        "index": "robe",
+        "name": "Manto",
+        "url": "/api/2024/equipment/robe"
+      },
+      {
+        "index": "rope",
+        "name": "Corda",
+        "url": "/api/2024/equipment/rope"
+      },
+      {
+        "index": "sack",
+        "name": "Saco",
+        "url": "/api/2024/equipment/sack"
+      },
+      {
+        "index": "string",
+        "name": "Barbante",
+        "url": "/api/2024/equipment/string"
+      },
+      {
+        "index": "tent",
+        "name": "Tenda",
+        "url": "/api/2024/equipment/tent"
+      },
+      {
+        "index": "clothes-travelers",
+        "name": "Roupas, de viajante",
+        "url": "/api/2024/equipment/clothes-travelers"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Remendar um rasgo em uma roupa",
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2024/ability-scores/dex"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      },
+      {
+        "name": "costurar um desenho Miúdo",
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2024/ability-scores/dex"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "whip",
+    "name": "Chicote",
+    "equipment_categories": [
+      {
+        "index": "martial-melee-weapons",
+        "name": "Armas Marciais Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/martial-melee-weapons"
+      },
+      {
+        "index": "martial-weapons",
+        "name": "Armas Marciais",
+        "url": "/api/2024/equipment-categories/martial-weapons"
+      },
+      {
+        "index": "melee-weapons",
+        "name": "Armas Corpo a Corpo",
+        "url": "/api/2024/equipment-categories/melee-weapons"
+      },
+      {
+        "index": "weapons",
+        "name": "Armas",
+        "url": "/api/2024/equipment-categories/weapons"
+      }
+    ],
+    "damage": {
+      "damage_dice": "1d4",
+      "damage_type": {
+        "index": "slashing",
+        "name": "Cortante",
+        "url": "/api/2024/damage-types/slashing"
+      }
+    },
+    "properties": [
+      {
+        "index": "finesse",
+        "name": "Acuidade",
+        "url": "/api/2024/weapon-properties/finesse"
+      },
+      {
+        "index": "reach",
+        "name": "Alcance",
+        "url": "/api/2024/weapon-properties/reach"
+      }
+    ],
+    "mastery": {
+      "index": "slow",
+      "name": "Lentidão",
+      "url": "/api/2024/weapon-mastery-properties/slow"
+    }
+  },
+  {
+    "index": "woodcarvers-tools",
+    "name": "Ferramentas de Entalhador",
+    "equipment_categories": [
+      {
+        "index": "artisans-tools",
+        "name": "Ferramentas de Artesão",
+        "url": "/api/2024/equipment-categories/artisans-tools"
+      },
+      {
+        "index": "tools",
+        "name": "Ferramentas",
+        "url": "/api/2024/equipment-categories/tools"
+      }
+    ],
+    "ability": {
+      "index": "dex",
+      "name": "DES",
+      "url": "/api/2024/ability-scores/dex"
+    },
+    "craft": [
+      {
+        "index": "club",
+        "name": "Clava",
+        "url": "/api/2024/equipment/club"
+      },
+      {
+        "index": "greatclub",
+        "name": "Clava Grande",
+        "url": "/api/2024/equipment/greatclub"
+      },
+      {
+        "index": "quarterstaff",
+        "name": "Bordão",
+        "url": "/api/2024/equipment/quarterstaff"
+      },
+      {
+        "index": "blowgun",
+        "name": "Zarabatana",
+        "url": "/api/2024/equipment/blowgun"
+      },
+      {
+        "index": "dart",
+        "name": "Dardo",
+        "url": "/api/2024/equipment/dart"
+      },
+      {
+        "index": "hand-crossbow",
+        "name": "Besta de Mão",
+        "url": "/api/2024/equipment/hand-crossbow"
+      },
+      {
+        "index": "heavy-crossbow",
+        "name": "Besta Pesada",
+        "url": "/api/2024/equipment/heavy-crossbow"
+      },
+      {
+        "index": "light-crossbow",
+        "name": "Besta Leve",
+        "url": "/api/2024/equipment/light-crossbow"
+      },
+      {
+        "index": "longbow",
+        "name": "Arco Longo",
+        "url": "/api/2024/equipment/longbow"
+      },
+      {
+        "index": "shortbow",
+        "name": "Arco Curto",
+        "url": "/api/2024/equipment/shortbow"
+      },
+      {
+        "index": "crystal",
+        "name": "Cristal",
+        "url": "/api/2024/equipment/crystal"
+      },
+      {
+        "index": "orb",
+        "name": "Orbe",
+        "url": "/api/2024/equipment/orb"
+      },
+      {
+        "index": "quarterstaff",
+        "name": "Bordão",
+        "url": "/api/2024/equipment/quarterstaff"
+      },
+      {
+        "index": "rod",
+        "name": "Bastão",
+        "url": "/api/2024/equipment/rod"
+      },
+      {
+        "index": "staff",
+        "name": "Cajado",
+        "url": "/api/2024/equipment/staff"
+      },
+      {
+        "index": "wand",
+        "name": "Varinha",
+        "url": "/api/2024/equipment/wand"
+      },
+      {
+        "index": "arrows",
+        "name": "Flechas",
+        "url": "/api/2024/equipment/arrows"
+      },
+      {
+        "index": "bolts",
+        "name": "Virotes",
+        "url": "/api/2024/equipment/bolts"
+      },
+      {
+        "index": "sprig-of-mistletoe",
+        "name": "Ramo de Visco",
+        "url": "/api/2024/equipment/sprig-of-mistletoe"
+      },
+      {
+        "index": "staff",
+        "name": "Cajado",
+        "url": "/api/2024/equipment/staff"
+      },
+      {
+        "index": "yew-wand",
+        "name": "Varinha de Teixo",
+        "url": "/api/2024/equipment/yew-wand"
+      },
+      {
+        "index": "ink-pen",
+        "name": "Caneta Tinteiro",
+        "url": "/api/2024/equipment/ink-pen"
+      },
+      {
+        "index": "needles",
+        "name": "Agulhas",
+        "url": "/api/2024/equipment/needles"
+      }
+    ],
+    "utilize": [
+      {
+        "name": "Entalhar um padrão em madeira",
+        "dc": {
+          "dc_type": {
+            "index": "dex",
+            "name": "DES",
+            "url": "/api/2024/ability-scores/dex"
+          },
+          "dc_value": 10,
+          "success_type": "none"
+        }
+      }
+    ]
+  },
+  {
+    "index": "yew-wand",
+    "name": "Varinha de Teixo",
+    "equipment_categories": [
+      {
+        "index": "druidic-foci",
+        "name": "Focos Druídicos",
+        "url": "/api/2024/equipment-categories/druidic-foci"
+      },
+      {
+        "index": "adventuring-gear",
+        "name": "Equipamento de Aventura",
+        "url": "/api/2024/equipment-categories/adventuring-gear"
+      }
+    ]
+  }
+]

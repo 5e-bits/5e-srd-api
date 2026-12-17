@@ -1,0 +1,134 @@
+[
+  {
+    "index": "alert",
+    "name": "Alerta",
+    "description": "Você recebe os seguintes benefícios.\n**Proficiência em Iniciativa.** Quando você rolar Iniciativa, pode adicionar seu Bônus de Proficiência à rolagem.\n**Troca de Iniciativa.** Imediatamente após rolar Iniciativa, você pode trocar sua Iniciativa com a Iniciativa de um aliado voluntário no mesmo combate. Você não pode fazer essa troca se você ou o aliado estiver com a condição Incapacitado."
+  },
+  {
+    "index": "magic-initiate",
+    "name": "Iniciado em Magia",
+    "description": "Você recebe os seguintes benefícios.\n**Dois Truques.** Você aprende dois truques à sua escolha da lista de magias de Clérigo, Druida ou Mago. Inteligência, Sabedoria ou Carisma é sua habilidade de conjuração para as magias deste talento (escolha quando selecionar este talento).\n**Magia de 1º Nível.** Escolha uma magia de 1º nível da mesma lista que você selecionou para os truques deste talento. Você sempre tem essa magia preparada. Você pode conjurá-la uma vez sem um espaço de magia, e recupera a capacidade de conjurá-la dessa forma quando terminar um Descanso Longo. Você também pode conjurar a magia usando quaisquer espaços de magia que possuir.\n**Troca de Magia.** Sempre que ganhar um novo nível, você pode substituir uma das magias escolhidas para este talento por uma magia diferente do mesmo nível da lista de magias escolhida.",
+    "repeatable": "Você pode adquirir este talento mais de uma vez, mas deve escolher uma lista de magias diferente a cada vez."
+  },
+  {
+    "index": "savage-attacker",
+    "name": "Atacante Selvagem",
+    "description": "Você treinou para desferir golpes particularmente danosos. Uma vez por turno, quando atingir um alvo com uma arma, você pode rolar os dados de dano da arma duas vezes e usar qualquer uma das rolagens contra o alvo."
+  },
+  {
+    "index": "skilled",
+    "name": "Habilidoso",
+    "description": "Você ganha proficiência em qualquer combinação de três perícias ou ferramentas à sua escolha.",
+    "repeatable": "Você pode adquirir este talento mais de uma vez."
+  },
+  {
+    "index": "ability-score-improvement",
+    "name": "Incremento no Valor de Habilidade",
+    "description": "Aumente um valor de habilidade à sua escolha em 2, ou aumente dois valores de habilidade à sua escolha em 1. Este talento não pode aumentar um valor de habilidade acima de 20.",
+    "repeatable": "Você pode adquirir este talento mais de uma vez."
+  },
+  {
+    "index": "grappler",
+    "name": "Imobilizador",
+    "prerequisite_options": {
+      "desc": "Força ou Destreza 13+",
+      "type": "ability-scores",
+      "choose": 1,
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "score_prerequisite",
+            "ability_score": {
+              "index": "str",
+              "name": "FOR",
+              "url": "/api/2024/ability-scores/str"
+            },
+            "minimum_score": 13
+          },
+          {
+            "option_type": "score_prerequisite",
+            "ability_score": {
+              "index": "dex",
+              "name": "DES",
+              "url": "/api/2024/ability-scores/dex"
+            },
+            "minimum_score": 13
+          }
+        ]
+      }
+    },
+    "description": "Você recebe os seguintes benefícios.\n**Incremento no Valor de Habilidade.** Aumente seu valor de Força ou Destreza em 1, até o máximo de 20.\n**Socar e Agarrar.** Quando você atingir uma criatura com um Ataque Desarmado como parte da ação Ataque no seu turno, pode usar tanto a opção Dano quanto a opção Agarrar. Você pode usar este benefício apenas uma vez por turno.\n**Vantagem no Ataque.** Você tem Vantagem nas jogadas de ataque contra uma criatura Agarrada por você.\n**Lutador Ágil.** Você não precisa gastar movimento extra para mover uma criatura Agarrada por você se ela for do seu tamanho ou menor."
+  },
+  {
+    "index": "archery",
+    "name": "Arquearia",
+    "prerequisites": {
+      "feature_named": "Estilo de Luta"
+    },
+    "description": "Você recebe um bônus de +2 nas jogadas de ataque que fizer com armas À Distância."
+  },
+  {
+    "index": "defense",
+    "name": "Defesa",
+    "prerequisites": {
+      "feature_named": "Estilo de Luta"
+    },
+    "description": "Enquanto estiver usando armadura Leve, Média ou Pesada, você recebe um bônus de +1 na Classe de Armadura."
+  },
+  {
+    "index": "great-weapon-fighting",
+    "name": "Combate com Armas Grandes",
+    "prerequisites": {
+      "feature_named": "Estilo de Luta"
+    },
+    "description": "Quando você rolar o dano de um ataque feito com uma arma Corpo a Corpo que esteja empunhando com as duas mãos, pode tratar qualquer 1 ou 2 em um dado de dano como um 3. A arma deve ter a propriedade Duas Mãos ou Versátil para receber este benefício."
+  },
+  {
+    "index": "two-weapon-fighting",
+    "name": "Combate com Duas Armas",
+    "prerequisites": {
+      "feature_named": "Estilo de Luta"
+    },
+    "description": "Quando você realizar um ataque extra como resultado do uso de uma arma com a propriedade Leve, pode adicionar seu modificador de habilidade ao dano desse ataque, caso ainda não o esteja adicionando ao dano."
+  },
+  {
+    "index": "boon-of-combat-prowess",
+    "name": "Dádiva da Proeza em Combate",
+    "description": "Você recebe os seguintes benefícios.\n**Incremento no Valor de Habilidade.** Aumente um valor de habilidade à sua escolha em 1, até o máximo de 30.\n**Mira Inigualável.** Quando errar uma jogada de ataque, você pode acertar em vez disso. Uma vez que use este benefício, não pode usá-lo novamente até o início do seu próximo turno."
+  },
+  {
+    "index": "boon-of-dimensional-travel",
+    "name": "Dádiva da Viagem Dimensional",
+    "description": "Você recebe os seguintes benefícios.\n**Incremento no Valor de Habilidade.** Aumente um valor de habilidade à sua escolha em 1, até o máximo de 30.\n**Passos Intermitentes.** Imediatamente após realizar a ação Ataque ou a ação Magia, você pode se teletransportar até 9 metros para um espaço desocupado que possa ver."
+  },
+  {
+    "index": "boon-of-fate",
+    "name": "Dádiva do Destino",
+    "description": "Você recebe os seguintes benefícios.\n**Incremento no Valor de Habilidade.** Aumente um valor de habilidade à sua escolha em 1, até o máximo de 30.\n**Aprimorar o Destino.** Quando você ou outra criatura a até 18 metros de você passar ou falhar em um Teste de D20, você pode rolar 2d4 e aplicar o total rolado como bônus ou penalidade à rolagem do d20. Uma vez que use este benefício, não pode usá-lo novamente até rolar Iniciativa ou terminar um Descanso Curto ou Longo."
+  },
+  {
+    "index": "boon-of-irresistible-offense",
+    "name": "Dádiva da Ofensiva Irresistível",
+    "description": "Você recebe os seguintes benefícios.\n**Incremento no Valor de Habilidade.** Aumente seu valor de Força ou Destreza em 1, até o máximo de 30.\n**Superar Defesas.** O dano de concussão, perfurante e cortante que você causa sempre ignora Resistência.\n**Golpe Esmagador.** Quando rolar um 20 no d20 em uma jogada de ataque, você pode causar ao alvo dano extra igual ao valor de habilidade aumentado por este talento. O tipo do dano extra é o mesmo do ataque."
+  },
+  {
+    "index": "boon-of-spell-recall",
+    "name": "Dádiva da Recordação Magia",
+    "prerequisites": {
+      "minimum_level": 19,
+      "feature_named": "Conjuração"
+    },
+    "description": "Você recebe os seguintes benefícios.\n**Incremento no Valor de Habilidade.** Aumente seu valor de Inteligência, Sabedoria ou Carisma em 1, até o máximo de 30.\n**Conjuração Livre.** Sempre que conjurar uma magia com um espaço de magia de 1º a 4º nível, role 1d4. Se o número rolado for igual ao nível do espaço, o espaço não é gasto."
+  },
+  {
+    "index": "boon-of-the-night-spirit",
+    "name": "Dádiva do Espírito da Noite",
+    "description": "Você recebe os seguintes benefícios.\n**Incremento no Valor de Habilidade.** Aumente um valor de habilidade à sua escolha em 1, até o máximo de 30.\n**Fundir-se às Sombras.** Enquanto estiver em Penumbra ou Escuridão, você pode conceder a si mesmo a condição Invisível como uma Ação Bônus. A condição termina em você imediatamente após realizar uma ação, uma Ação Bônus ou uma Reação.\n**Forma Sombria.** Enquanto estiver em Penumbra ou Escuridão, você tem Resistência a todos os danos, exceto Psíquico e Radiante."
+  },
+  {
+    "index": "boon-of-truesight",
+    "name": "Dádiva da Visão Verdadeira",
+    "description": "Você recebe os seguintes benefícios.\n**Incremento no Valor de Habilidade.** Aumente um valor de habilidade à sua escolha em 1, até o máximo de 30.\n**Visão Verdadeira.** Você tem Visão Verdadeira com alcance de 18 metros."
+  }
+]

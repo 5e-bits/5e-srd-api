@@ -1,0 +1,125 @@
+[
+  {
+    "index": "hill-dwarf",
+    "name": "Anão da Colina",
+    "race": {
+      "index": "dwarf",
+      "name": "Anão",
+      "url": "/api/2014/races/dwarf"
+    },
+    "desc": "Como um anão da colina, você possui sentidos aguçados, intuição profunda e uma resiliência notável.",
+    "ability_bonuses": [
+      {
+        "ability_score": {
+          "index": "wis",
+          "name": "SAB",
+          "url": "/api/2014/ability-scores/wis"
+        },
+        "bonus": 1
+      }
+    ],
+    "racial_traits": [
+      {
+        "index": "dwarven-toughness",
+        "name": "Robustez Anã",
+        "url": "/api/2014/traits/dwarven-toughness"
+      }
+    ]
+  },
+  {
+    "index": "high-elf",
+    "name": "Alto Elfo",
+    "race": {
+      "index": "elf",
+      "name": "Elfo",
+      "url": "/api/2014/races/elf"
+    },
+    "desc": "Como um alto elfo, você possui uma mente afiada e domina pelo menos os fundamentos da magia. Em muitos mundos de jogos de fantasia, existem dois tipos de altos elfos. Um tipo é arrogante e recluso, acreditando ser superior aos não elfos e até mesmo aos outros elfos. O outro tipo é mais comum e mais amigável, sendo frequentemente encontrado entre humanos e outras raças.",
+    "ability_bonuses": [
+      {
+        "ability_score": {
+          "index": "int",
+          "name": "INT",
+          "url": "/api/2014/ability-scores/int"
+        },
+        "bonus": 1
+      }
+    ],
+    "racial_traits": [
+      {
+        "index": "elf-weapon-training",
+        "name": "Treinamento Élfico com Armas",
+        "url": "/api/2014/traits/elf-weapon-training"
+      },
+      {
+        "index": "high-elf-cantrip",
+        "name": "Truque de Alto Elfo",
+        "url": "/api/2014/traits/high-elf-cantrip"
+      },
+      {
+        "index": "extra-language",
+        "name": "Idioma Adicional",
+        "url": "/api/2014/traits/extra-language"
+      }
+    ]
+  },
+  {
+    "index": "lightfoot-halfling",
+    "name": "Pés Leves",
+    "race": {
+      "index": "halfling",
+      "name": "Halfling",
+      "url": "/api/2014/races/halfling"
+    },
+    "desc": "Como um halfling pés leves, você consegue se esconder facilmente, até mesmo usando outras pessoas como cobertura. Você tende a ser afável e a se dar bem com os outros. Os pés leves são mais propensos à vontade de viajar do que os outros halflings, e costumam viver junto a outras raças ou adotar uma vida nômade.",
+    "ability_bonuses": [
+      {
+        "ability_score": {
+          "index": "cha",
+          "name": "CAR",
+          "url": "/api/2014/ability-scores/cha"
+        },
+        "bonus": 1
+      }
+    ],
+    "racial_traits": [
+      {
+        "index": "naturally-stealthy",
+        "name": "Furtividade Natural",
+        "url": "/api/2014/traits/naturally-stealthy"
+      }
+    ]
+  },
+  {
+    "index": "rock-gnome",
+    "name": "Gnomo das Rochas",
+    "race": {
+      "index": "gnome",
+      "name": "Gnomo",
+      "url": "/api/2014/races/gnome"
+    },
+    "desc": "Como um gnomo das rochas, você possui uma inventividade natural e uma robustez superiores às dos outros gnomos.",
+    "ability_bonuses": [
+      {
+        "ability_score": {
+          "index": "con",
+          "name": "CON",
+          "url": "/api/2014/ability-scores/con"
+        },
+        "bonus": 1
+      }
+    ],
+    "racial_traits": [
+      {
+        "index": "artificers-lore",
+        "name": "Conhecimento de Artífice",
+        "url": "/api/2014/traits/artificers-lore"
+      },
+      {
+        "index": "tinker",
+        "name": "Engenhoqueiro",
+        "url": "/api/2014/traits/tinker"
+      }
+    ]
+  }
+]

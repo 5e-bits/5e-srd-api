@@ -1,0 +1,42 @@
+[
+  {
+    "index": "abjuration",
+    "name": "Abjuração",
+    "description": "Previne ou reverte efeitos nocivos"
+  },
+  {
+    "index": "conjuration",
+    "name": "Conjuração",
+    "description": "Transporta criaturas ou objetos"
+  },
+  {
+    "index": "divination",
+    "name": "Adivinhação",
+    "description": "Revela informações"
+  },
+  {
+    "index": "enchantment",
+    "name": "Encantamento",
+    "description": "Influencia mentes"
+  },
+  {
+    "index": "evocation",
+    "name": "Evocação",
+    "description": "Canaliza energia para criar efeitos que costumam ser destrutivos"
+  },
+  {
+    "index": "illusion",
+    "name": "Ilusão",
+    "description": "Engana a mente ou os sentidos"
+  },
+  {
+    "index": "necromancy",
+    "name": "Necromancia",
+    "description": "Manipula a vida e a morte"
+  },
+  {
+    "index": "transmutation",
+    "name": "Transmutação",
+    "description": "Transforma criaturas ou objetos"
+  }
+]
