@@ -5,6 +5,14 @@
 
 * **api:** set up Sentry releases ([#1337](https://github.com/5e-bits/5e-srd-api/issues/1337)) ([0d07384](https://github.com/5e-bits/5e-srd-api/commit/0d073848f9378bc711c412e87184377ab864c141))
 
+## [7.4.0](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.13...5e-srd-api-v7.4.0) (2026-12-17)
+
+
+### Features
+
+* **api:** expose fixed proficiencies on 2014 subclasses ([#1591](https://github.com/5e-bits/5e-srd-api/issues/1591)) ([3d5f942](https://github.com/5e-bits/5e-srd-api/commit/3d5f942dcc53d4e3085807927fea8b4af34d09c8))
+* **database:** 2014 translation monster ([#1590](https://github.com/5e-bits/5e-srd-api/issues/1590)) ([b62dcc6](https://github.com/5e-bits/5e-srd-api/commit/b62dcc67d6b332ba70a42e7a2ef5cfa7701f20ad))
+
 ## [7.3.13](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.12...5e-srd-api-v7.3.13) (2026-12-15)
 
 

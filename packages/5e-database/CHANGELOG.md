@@ -5,6 +5,20 @@
 
 * **db:** add pt-BR translations for 2014 monsters ([#1324](https://github.com/5e-bits/5e-srd-api/issues/1324)) ([ba4f2da](https://github.com/5e-bits/5e-srd-api/commit/ba4f2dac03ef6d42520dcd3548214959fd603e47))
 
+## [7.12.0](https://github.com/5e-bits/5e-srd-api/compare/5e-database-v7.11.0...5e-database-v7.12.0) (2026-12-17)
+
+
+### Features
+
+* **api:** expose fixed proficiencies on 2014 subclasses ([#1591](https://github.com/5e-bits/5e-srd-api/issues/1591)) ([3d5f942](https://github.com/5e-bits/5e-srd-api/commit/3d5f942dcc53d4e3085807927fea8b4af34d09c8))
+* **database:** 2014 french translation of magic items ([#1593](https://github.com/5e-bits/5e-srd-api/issues/1593)) ([61e96a5](https://github.com/5e-bits/5e-srd-api/commit/61e96a59b84f300bbb8ecc68d536f10f3037b7e7))
+* **database:** 2014 translation monster ([#1590](https://github.com/5e-bits/5e-srd-api/issues/1590)) ([b62dcc6](https://github.com/5e-bits/5e-srd-api/commit/b62dcc67d6b332ba70a42e7a2ef5cfa7701f20ad))
+
+
+### Bug Fixes
+
+* **2024:** fix spell tables and stat blocks, add Giant Fly stat block ([#1595](https://github.com/5e-bits/5e-srd-api/issues/1595)) ([5bf83b7](https://github.com/5e-bits/5e-srd-api/commit/5bf83b778b9ef47e98a9a88d55d13ef9c55891c5))
+
 ## [7.11.0](https://github.com/5e-bits/5e-srd-api/compare/5e-database-v7.10.2...5e-database-v7.11.0) (2026-12-14)
 
 
