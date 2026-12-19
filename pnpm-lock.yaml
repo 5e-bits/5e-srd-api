@@ -192,7 +192,7 @@ importers:
         version: 11.27.0(webpack@5.113.0(clean-css@5.3.3)(cssnano@6.1.2(postcss@8.5.33))(csso@5.0.5)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.33)(svgo@3.3.5))
       '@typegoose/typegoose':
         specifier: ^13.6.0
-        version: 13.6.0(mongoose@9.13.4)
+        version: 13.6.0(mongoose@9.13.6)
       class-validator:
         specifier: ^0.15.1
         version: 0.15.1
@@ -215,8 +215,8 @@ importers:
         specifier: ^2.0.1
         version: 2.0.1(graphql@16.15.0)
       mongoose:
-        specifier: 9.13.4
-        version: 9.13.4
+        specifier: 9.13.6
+        version: 9.13.6
       morgan:
         specifier: ^1.12.1
         version: 1.12.1(supports-color@5.5.0)
@@ -6631,8 +6631,8 @@ packages:
       socks:
         optional: true
 
-  mongoose@9.13.4:
-    resolution: {integrity: sha512-i7SGOvBc6eFxO/aDwNH8LpxFDXqcYPsmcQYuZ65xvYW2n5HILHGjj9HRICzqa5S7eHN3aPdmY1dDP3feGMHGdw==}
+  mongoose@9.13.6:
+    resolution: {integrity: sha512-rvMnIP0Vrt17B+9HebV2SBI0KefT/3jlQpwIe5MDSWdVkpyKvS6eMWt+YA4bGdiYJYGVCR6ja/vDd9Udj0wE9w==}
     engines: {node: '>=20.19.0'}
 
   morgan@1.12.1:
@@ -12456,11 +12456,11 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@typegoose/typegoose@13.6.0(mongoose@9.13.4)':
+  '@typegoose/typegoose@13.6.0(mongoose@9.13.6)':
     dependencies:
       lodash: 4.18.1
       loglevel: 1.9.2
-      mongoose: 9.13.4
+      mongoose: 9.13.6
       reflect-metadata: 0.2.2
       semver: 7.8.6
       tslib: 2.9.1
@@ -16967,7 +16967,7 @@ snapshots:
       bson: 7.3.4
       mongodb-connection-string-url: 7.0.3
 
-  mongoose@9.13.4:
+  mongoose@9.13.6:
     dependencies:
       '@standard-schema/spec': 1.1.0
       kareem: 3.4.1
