@@ -5,6 +5,13 @@
 
 * **api:** set up Sentry releases ([#1337](https://github.com/5e-bits/5e-srd-api/issues/1337)) ([0d07384](https://github.com/5e-bits/5e-srd-api/commit/0d073848f9378bc711c412e87184377ab864c141))
 
+## [7.4.1](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.4.0...5e-srd-api-v7.4.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** bump mongoose from 9.13.4 to 9.13.6 ([#1604](https://github.com/5e-bits/5e-srd-api/issues/1604)) ([27a71cd](https://github.com/5e-bits/5e-srd-api/commit/27a71cd18269dc0bb56a64f8abe8aa5a44a4ab1e))
+
 ## [7.4.0](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.3.13...5e-srd-api-v7.4.0) (2026-12-17)
 
 
