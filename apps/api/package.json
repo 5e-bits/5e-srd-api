@@ -58,7 +58,7 @@
     "eslint-import-resolver-typescript": "^4.4.6",
     "eslint-plugin-import-x": "^4.20.4",
     "fishery": "^2.4.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "mongodb-memory-server": "^12.1.0",
     "node-mocks-http": "^1.18.1",
     "nodemon": "^3.1.14",
