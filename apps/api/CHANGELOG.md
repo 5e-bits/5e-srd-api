@@ -5,6 +5,13 @@
 
 * **api:** set up Sentry releases ([#1337](https://github.com/5e-bits/5e-srd-api/issues/1337)) ([0d07384](https://github.com/5e-bits/5e-srd-api/commit/0d073848f9378bc711c412e87184377ab864c141))
 
+## [7.4.2](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.4.1...5e-srd-api-v7.4.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** bump @sentry/node from 11.27.0 to 11.29.0 in the sentry group ([#1610](https://github.com/5e-bits/5e-srd-api/issues/1610)) ([015a1f8](https://github.com/5e-bits/5e-srd-api/commit/015a1f81cbbedba003f5f0e243425b9cae72777b))
+
 ## [7.4.1](https://github.com/5e-bits/5e-srd-api/compare/5e-srd-api-v7.4.0...5e-srd-api-v7.4.1) (2026-12-19)
 
 
